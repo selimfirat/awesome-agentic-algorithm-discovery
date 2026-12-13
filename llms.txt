@@ -1,0 +1,55 @@
+# Awesome Agentic Algorithm Discovery
+
+> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (12 papers, 9 open-source repositories; updated 2026-12-13).
+
+## Machine-Readable Endpoints
+
+- [Full Plain-Text Digest (llms-full.txt)](https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/llms-full.txt): Complete badge-free Markdown catalog of every paper, repository, benchmark, and FAQ.
+- [Papers JSON (papers.json)](https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/papers.json): Structured JSON array of all curated papers with titles, venues, years, citation counts, URLs, and summaries.
+- [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
+- [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
+- [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-agentic-algorithm-discovery): Categorized tables with badges and navigation.
+
+## Taxonomy & Scope
+
+- **Evolutionary Program Search & Coding Agents**: 4 papers
+- **LLM-Driven Heuristic & Metaheuristic Design**: 5 papers
+- **Self-Improving Agent Architectures & Surveys**: 3 papers
+
+Inclusion criteria:
+- Evolutionary program search with LLMs guided by automated evaluators (FunSearch, AlphaEvolve, OpenEvolve)
+- Automatic heuristic, metaheuristic, and optimization algorithm design via LLMs (EoH, ReEvo, LLaMEA, FunBO)
+- Open-ended self-improving coding agents and automated agentic system design
+- Surveys and benchmarks strictly focused on LLM-based algorithm and heuristic discovery
+
+## Highest-Cited Papers
+
+- [Mathematical discoveries from program search with large language models](https://doi.org/10.1038/s41586-023-06924-6) (2023, Nature, 2570 citations): Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.
+- [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) (2025, arXiv, 1930 citations): Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
+- [Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435) (2025, International Conference on Learning Representations, 964 citations): Uses a meta-agent search loop to invent and archive executable agent architectures in code.
+- [Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model](https://arxiv.org/abs/2401.02051) (2024, International Conference on Machine Learning, 639 citations): Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
+- [ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution](https://arxiv.org/abs/2402.01145) (2024, neural information processing systems, 609 citations): Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
+- [Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) (2025, SuperIntelligence - Robotics - Safety & Alignment, 585 citations): Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.
+- [LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics](https://arxiv.org/abs/2405.20132) (2024, IEEE Transactions on Evolutionary Computation, 323 citations): Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
+- [A Systematic Survey on Large Language Models for Algorithm Design](https://arxiv.org/abs/2410.14716) (2026, ACM Computing Surveys, 187 citations): Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
+- [Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design](https://arxiv.org/abs/2501.08603) (2025, International Conference on Machine Learning, 175 citations): Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
+- [FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch](https://arxiv.org/abs/2406.04824) (2025, International Conference on Machine Learning, 37 citations): Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.
+
+## Top Open-Source Repositories
+
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) (8009 stars, Open-Source Discovery Engines): Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
+- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) (2610 stars, Paper Implementations): Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.
+- [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS) (1676 stars, Paper Implementations): Uses a meta-agent search loop to invent and archive executable agent architectures in code.
+- [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) (1164 stars, Paper Implementations): Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.
+- [FeiLiu36/LLM4AlgorithmDesign](https://github.com/FeiLiu36/LLM4AlgorithmDesign) (415 stars, Paper Implementations): Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
+- [FeiLiu36/EoH](https://github.com/FeiLiu36/EoH) (385 stars, Paper Implementations): Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
+- [ai4co/reevo](https://github.com/ai4co/reevo) (313 stars, Paper Implementations): Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
+- [liugangcode/deepevolve](https://github.com/liugangcode/deepevolve) (147 stars, Paper Implementations): Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
+- [XAI-liacs/LLaMEA](https://github.com/XAI-liacs/LLaMEA) (138 stars, Paper Implementations): Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
+
+## Key Questions
+
+- **What is agentic algorithm discovery?** Agentic algorithm discovery pairs LLMs or coding agents with automated evaluators and evolutionary or tree-search loops to synthesize, mutate, and verify new algorithms, heuristics, and mathematical constructions.
+- **What open-source implementations exist for evolutionary algorithm discovery?** OpenEvolve (algorithmicsuperintelligence/openevolve), FunSearch (google-deepmind/funsearch), EoH (FeiLiu36/EoH), ReEvo (ai4co/reevo), LLaMEA (XAI-liacs/LLaMEA), and DGM (jennyzzt/dgm) provide runnable open-source frameworks.
+- **Where can AI agents and scripts access machine-readable data?** Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.

@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "algorithmicsuperintelligence/openevolve",
+    "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+    "stars": 8009,
+    "stars_human": "8k",
+    "category": "Open-Source Discovery Engines",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery."
+  },
+  {
+    "slug": "jennyzzt/dgm",
+    "url": "https://github.com/jennyzzt/dgm",
+    "stars": 2610,
+    "stars_human": "2.6k",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2505.22954",
+    "paper_name": "DGM",
+    "paper_url": "https://arxiv.org/abs/2505.22954",
+    "description": "Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks."
+  },
+  {
+    "slug": "ShengranHu/ADAS",
+    "url": "https://github.com/ShengranHu/ADAS",
+    "stars": 1676,
+    "stars_human": "1.7k",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2408.08435",
+    "paper_name": "ADAS",
+    "paper_url": "https://arxiv.org/abs/2408.08435",
+    "description": "Uses a meta-agent search loop to invent and archive executable agent architectures in code."
+  },
+  {
+    "slug": "google-deepmind/funsearch",
+    "url": "https://github.com/google-deepmind/funsearch",
+    "stars": 1164,
+    "stars_human": "1.2k",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1038/s41586-023-06924-6",
+    "paper_name": "FunSearch",
+    "paper_url": "https://doi.org/10.1038/s41586-023-06924-6",
+    "description": "Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions."
+  },
+  {
+    "slug": "FeiLiu36/LLM4AlgorithmDesign",
+    "url": "https://github.com/FeiLiu36/LLM4AlgorithmDesign",
+    "stars": 415,
+    "stars_human": "415",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2410.14716",
+    "paper_name": "LLM4AD Survey",
+    "paper_url": "https://arxiv.org/abs/2410.14716",
+    "description": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains."
+  },
+  {
+    "slug": "FeiLiu36/EoH",
+    "url": "https://github.com/FeiLiu36/EoH",
+    "stars": 385,
+    "stars_human": "385",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2401.02051",
+    "paper_name": "EoH",
+    "paper_url": "https://arxiv.org/abs/2401.02051",
+    "description": "Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics."
+  },
+  {
+    "slug": "ai4co/reevo",
+    "url": "https://github.com/ai4co/reevo",
+    "stars": 313,
+    "stars_human": "313",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2402.01145",
+    "paper_name": "ReEvo",
+    "paper_url": "https://arxiv.org/abs/2402.01145",
+    "description": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization."
+  },
+  {
+    "slug": "liugangcode/deepevolve",
+    "url": "https://github.com/liugangcode/deepevolve",
+    "stars": 147,
+    "stars_human": "147",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2510.06056",
+    "paper_name": "AlphaEvolve + Deep Research",
+    "paper_url": "https://arxiv.org/abs/2510.06056",
+    "description": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery."
+  },
+  {
+    "slug": "XAI-liacs/LLaMEA",
+    "url": "https://github.com/XAI-liacs/LLaMEA",
+    "stars": 138,
+    "stars_human": "138",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2405.20132",
+    "paper_name": "LLaMEA",
+    "paper_url": "https://arxiv.org/abs/2405.20132",
+    "description": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks."
+  }
+]
