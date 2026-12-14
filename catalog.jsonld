@@ -377,7 +377,7 @@
       "codeRepository": "https://github.com/jennyzzt/dgm",
       "url": "https://github.com/jennyzzt/dgm",
       "applicationCategory": "Paper Implementations",
-      "description": "Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.",
+      "description": "Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -391,7 +391,7 @@
       "codeRepository": "https://github.com/ShengranHu/ADAS",
       "url": "https://github.com/ShengranHu/ADAS",
       "applicationCategory": "Paper Implementations",
-      "description": "Uses a meta-agent search loop to invent and archive executable agent architectures in code.",
+      "description": "Official implementation of Automated Design of Agentic Systems (ICLR 2025).",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -405,7 +405,7 @@
       "codeRepository": "https://github.com/google-deepmind/funsearch",
       "url": "https://github.com/google-deepmind/funsearch",
       "applicationCategory": "Paper Implementations",
-      "description": "Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.",
+      "description": "Official reference repository for FunSearch mathematical discoveries via LLM program search.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -433,7 +433,7 @@
       "codeRepository": "https://github.com/FeiLiu36/EoH",
       "url": "https://github.com/FeiLiu36/EoH",
       "applicationCategory": "Paper Implementations",
-      "description": "Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.",
+      "description": "Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -447,7 +447,7 @@
       "codeRepository": "https://github.com/ai4co/reevo",
       "url": "https://github.com/ai4co/reevo",
       "applicationCategory": "Paper Implementations",
-      "description": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.",
+      "description": "Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -489,7 +489,7 @@
       "codeRepository": "https://github.com/XAI-liacs/LLaMEA",
       "url": "https://github.com/XAI-liacs/LLaMEA",
       "applicationCategory": "Paper Implementations",
-      "description": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.",
+      "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",

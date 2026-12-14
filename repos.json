@@ -19,7 +19,7 @@
     "paper_key": "arxiv:2505.22954",
     "paper_name": "DGM",
     "paper_url": "https://arxiv.org/abs/2505.22954",
-    "description": "Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks."
+    "description": "Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents."
   },
   {
     "slug": "ShengranHu/ADAS",
@@ -30,7 +30,7 @@
     "paper_key": "arxiv:2408.08435",
     "paper_name": "ADAS",
     "paper_url": "https://arxiv.org/abs/2408.08435",
-    "description": "Uses a meta-agent search loop to invent and archive executable agent architectures in code."
+    "description": "Official implementation of Automated Design of Agentic Systems (ICLR 2025)."
   },
   {
     "slug": "google-deepmind/funsearch",
@@ -41,7 +41,7 @@
     "paper_key": "doi:10.1038/s41586-023-06924-6",
     "paper_name": "FunSearch",
     "paper_url": "https://doi.org/10.1038/s41586-023-06924-6",
-    "description": "Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions."
+    "description": "Official reference repository for FunSearch mathematical discoveries via LLM program search."
   },
   {
     "slug": "FeiLiu36/LLM4AlgorithmDesign",
@@ -63,7 +63,7 @@
     "paper_key": "arxiv:2401.02051",
     "paper_name": "EoH",
     "paper_url": "https://arxiv.org/abs/2401.02051",
-    "description": "Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics."
+    "description": "Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design."
   },
   {
     "slug": "ai4co/reevo",
@@ -74,7 +74,7 @@
     "paper_key": "arxiv:2402.01145",
     "paper_name": "ReEvo",
     "paper_url": "https://arxiv.org/abs/2402.01145",
-    "description": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization."
+    "description": "Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics."
   },
   {
     "slug": "google-deepmind/alphaevolve_results",
@@ -107,7 +107,7 @@
     "paper_key": "arxiv:2405.20132",
     "paper_name": "LLaMEA",
     "paper_url": "https://arxiv.org/abs/2405.20132",
-    "description": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks."
+    "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics."
   },
   {
     "slug": "olliepro/LeanMMBound",

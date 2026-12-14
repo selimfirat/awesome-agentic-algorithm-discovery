@@ -39,15 +39,15 @@ Inclusion criteria:
 ## Top Open-Source Repositories
 
 - [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) (8009 stars, Open-Source Discovery Engines): Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
-- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) (2610 stars, Paper Implementations): Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.
-- [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS) (1676 stars, Paper Implementations): Uses a meta-agent search loop to invent and archive executable agent architectures in code.
-- [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) (1164 stars, Paper Implementations): Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.
+- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) (2610 stars, Paper Implementations): Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
+- [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS) (1676 stars, Paper Implementations): Official implementation of Automated Design of Agentic Systems (ICLR 2025).
+- [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) (1164 stars, Paper Implementations): Official reference repository for FunSearch mathematical discoveries via LLM program search.
 - [FeiLiu36/LLM4AlgorithmDesign](https://github.com/FeiLiu36/LLM4AlgorithmDesign) (415 stars, Paper Implementations): Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
-- [FeiLiu36/EoH](https://github.com/FeiLiu36/EoH) (385 stars, Paper Implementations): Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
-- [ai4co/reevo](https://github.com/ai4co/reevo) (313 stars, Paper Implementations): Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
+- [FeiLiu36/EoH](https://github.com/FeiLiu36/EoH) (385 stars, Paper Implementations): Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.
+- [ai4co/reevo](https://github.com/ai4co/reevo) (313 stars, Paper Implementations): Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics.
 - [google-deepmind/alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) (312 stars, Paper Implementations): Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 - [liugangcode/deepevolve](https://github.com/liugangcode/deepevolve) (147 stars, Paper Implementations): Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
-- [XAI-liacs/LLaMEA](https://github.com/XAI-liacs/LLaMEA) (138 stars, Paper Implementations): Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
+- [XAI-liacs/LLaMEA](https://github.com/XAI-liacs/LLaMEA) (138 stars, Paper Implementations): Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics.
 
 ## Key Questions
 
