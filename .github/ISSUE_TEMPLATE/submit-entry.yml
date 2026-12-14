@@ -44,6 +44,7 @@ body:
         - LLM-Driven Heuristic & Metaheuristic Design
         - Self-Improving Agent Architectures & Surveys
         - Open-Source Repositories
+        - Datasets & Benchmarks
     validations:
       required: true
   - type: textarea

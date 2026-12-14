@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-agentic-algorithm-discovery
 Last Updated: 2026-12-14
-Counts: 12 papers, 12 open-source repositories
+Counts: 18 papers, 17 open-source repositories
 Topics: algorithm-discovery, program-search, evolutionary-algorithms, llm-agents, hyper-heuristics, alphaevolve, funsearch, openevolve, automated-algorithm-design, awesome-list, machine-learning, research-papers, llms-txt
 
 Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery.
@@ -10,27 +10,34 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 ## Evolutionary Program Search & Coding Agents
 
 ### Mathematical discoveries from program search with large language models
-- Year: 2023 | Venue: Nature | Citations: 2570 | DOI: 10.1038/s41586-023-06924-6
+- Year: 2023 | Venue: Nature | Citations: 2570 | DOI: 10.1038/s41586-023-06924-6 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1038/s41586-023-06924-6
 - Code URL: https://github.com/google-deepmind/funsearch
 - Summary: Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.
 
 ### AlphaEvolve: A coding agent for scientific and algorithmic discovery
-- Year: 2025 | Venue: arXiv | Citations: 1930 | arXiv: 2506.13131 | DOI: 10.48550/arxiv.2506.13131
+- Year: 2025 | Venue: arXiv | Citations: 1930 | arXiv: 2506.13131 | DOI: 10.48550/arxiv.2506.13131 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2506.13131
 - PDF URL: https://arxiv.org/pdf/2506.13131
 - Code URL: https://github.com/google-deepmind/alphaevolve_results
 - Summary: Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 
+### GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning
+- Year: 2026 | Venue: International Conference on Learning Representations | Citations: 896 | arXiv: 2507.19457 | DOI: 10.48550/arxiv.2507.19457 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2507.19457
+- PDF URL: https://arxiv.org/pdf/2507.19457
+- Code URL: https://github.com/gepa-ai/gepa
+- Summary: Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
+
 ### Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research
-- Year: 2025 | Venue: arXiv | Citations: 33 | arXiv: 2510.06056 | DOI: 10.48550/arxiv.2510.06056
+- Year: 2025 | Venue: arXiv | Citations: 33 | arXiv: 2510.06056 | DOI: 10.48550/arxiv.2510.06056 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2510.06056
 - PDF URL: https://arxiv.org/pdf/2510.06056
 - Code URL: https://github.com/liugangcode/deepevolve
 - Summary: Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
 
 ### Improving the matrix multiplication exponent with modern optimization and AlphaEvolve
-- Year: 2026 | Venue: arXiv | Citations: 26 | arXiv: 2608.16884 | DOI: 10.48550/arxiv.2608.16884
+- Year: 2026 | Venue: arXiv | Citations: 26 | arXiv: 2608.16884 | DOI: 10.48550/arxiv.2608.16884 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2608.16884
 - PDF URL: https://arxiv.org/pdf/2608.16884
 - Code URL: https://github.com/olliepro/LeanMMBound
@@ -39,57 +46,91 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 ## LLM-Driven Heuristic & Metaheuristic Design
 
 ### Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model
-- Year: 2024 | Venue: International Conference on Machine Learning | Citations: 639 | arXiv: 2401.02051 | DOI: 10.48550/arxiv.2401.02051
+- Year: 2024 | Venue: International Conference on Machine Learning | Citations: 639 | arXiv: 2401.02051 | DOI: 10.48550/arxiv.2401.02051 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2401.02051
 - PDF URL: https://arxiv.org/pdf/2401.02051
 - Code URL: https://github.com/FeiLiu36/EoH
 - Summary: Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
 
 ### ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution
-- Year: 2024 | Venue: neural information processing systems | Citations: 609 | arXiv: 2402.01145 | DOI: 10.52202/079017-1381
+- Year: 2024 | Venue: neural information processing systems | Citations: 609 | arXiv: 2402.01145 | DOI: 10.52202/079017-1381 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2402.01145
 - PDF URL: https://arxiv.org/pdf/2402.01145
 - Code URL: https://github.com/ai4co/reevo
 - Summary: Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
 
 ### LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics
-- Year: 2024 | Venue: IEEE Transactions on Evolutionary Computation | Citations: 323 | arXiv: 2405.20132 | DOI: 10.1109/tevc.2024.3497793
+- Year: 2024 | Venue: IEEE Transactions on Evolutionary Computation | Citations: 323 | arXiv: 2405.20132 | DOI: 10.1109/tevc.2024.3497793 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2405.20132
 - PDF URL: https://arxiv.org/pdf/2405.20132
 - Code URL: https://github.com/XAI-liacs/LLaMEA
 - Summary: Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
 
 ### Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design
-- Year: 2025 | Venue: International Conference on Machine Learning | Citations: 175 | arXiv: 2501.08603 | DOI: 10.48550/arxiv.2501.08603
+- Year: 2025 | Venue: International Conference on Machine Learning | Citations: 175 | arXiv: 2501.08603 | DOI: 10.48550/arxiv.2501.08603 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2501.08603
 - PDF URL: https://arxiv.org/pdf/2501.08603
 - Code URL: https://github.com/kediaharshit9/test-time-compute
 - Summary: Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
 
+### Multi-Objective Evolution of Heuristic Using Large Language Model
+- Year: 2025 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 140 | arXiv: 2409.16867 | DOI: 10.1609/aaai.v39i25.34922 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2409.16867
+- PDF URL: https://arxiv.org/pdf/2409.16867
+- Summary: Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.
+
+### Understanding the Importance of Evolutionary Search in Automated Heuristic Design with Large Language Models
+- Year: 2024 | Venue: Lecture notes in computer science | Citations: 77 | arXiv: 2407.10873 | DOI: 10.1007/978-3-031-70068-2_12 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2407.10873
+- PDF URL: https://arxiv.org/pdf/2407.10873
+- Code URL: https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo
+- Summary: Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.
+
 ### FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch
-- Year: 2025 | Venue: International Conference on Machine Learning | Citations: 37 | arXiv: 2406.04824 | DOI: 10.48550/arxiv.2406.04824
+- Year: 2025 | Venue: International Conference on Machine Learning | Citations: 37 | arXiv: 2406.04824 | DOI: 10.48550/arxiv.2406.04824 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2406.04824
 - PDF URL: https://arxiv.org/pdf/2406.04824
 - Summary: Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.
 
+### Planning of Heuristics: Strategic Planning on Large Language Models with Monte Carlo Tree Search for Automating Heuristic Optimization
+- Year: 2025 | Venue: arXiv | Citations: 19 | arXiv: 2502.11422 | DOI: 10.48550/arxiv.2502.11422 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2502.11422
+- PDF URL: https://arxiv.org/pdf/2502.11422
+- Code URL: https://github.com/hacklesequine-0a/spine
+- Summary: Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.
+
 ## Self-Improving Agent Architectures & Surveys
 
+### The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery
+- Year: 2024 | Venue: arXiv | Citations: 2131 | arXiv: 2408.06292 | DOI: 10.48550/arxiv.2408.06292 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2408.06292
+- PDF URL: https://arxiv.org/pdf/2408.06292
+- Code URL: https://github.com/SakanaAI/AI-Scientist
+- Summary: Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
+
 ### Automated Design of Agentic Systems
-- Year: 2025 | Venue: International Conference on Learning Representations | Citations: 964 | arXiv: 2408.08435 | DOI: 10.48550/arxiv.2408.08435
+- Year: 2025 | Venue: International Conference on Learning Representations | Citations: 964 | arXiv: 2408.08435 | DOI: 10.48550/arxiv.2408.08435 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2408.08435
 - PDF URL: https://arxiv.org/pdf/2408.08435
 - Code URL: https://github.com/ShengranHu/ADAS
 - Summary: Uses a meta-agent search loop to invent and archive executable agent architectures in code.
 
+### Agent Laboratory: Using LLM Agents as Research Assistants
+- Year: 2025 | Venue: Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP) | Citations: 808 | arXiv: 2501.04227 | DOI: 10.18653/v1/2025.findings-emnlp.320 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2501.04227
+- PDF URL: https://arxiv.org/pdf/2501.04227
+- Code URL: https://github.com/SamuelSchmidgall/AgentLaboratory
+- Summary: Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
+
 ### Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
-- Year: 2025 | Venue: SuperIntelligence - Robotics - Safety & Alignment | Citations: 585 | arXiv: 2505.22954 | DOI: 10.70777/si.v2i3.15063
+- Year: 2025 | Venue: arXiv 2025 | Citations: 585 | arXiv: 2505.22954 | DOI: 10.70777/si.v2i3.15063 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2505.22954
 - PDF URL: https://arxiv.org/pdf/2505.22954
 - Code URL: https://github.com/jennyzzt/dgm
 - Summary: Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.
 
 ### A Systematic Survey on Large Language Models for Algorithm Design
-- Year: 2026 | Venue: ACM Computing Surveys | Citations: 187 | arXiv: 2410.14716 | DOI: 10.1145/3787585
+- Year: 2026 | Venue: ACM Computing Surveys | Citations: 187 | arXiv: 2410.14716 | DOI: 10.1145/3787585 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2410.14716
 - PDF URL: https://arxiv.org/pdf/2410.14716
 - Code URL: https://github.com/FeiLiu36/LLM4AlgorithmDesign
@@ -97,8 +138,11 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 
 ## Open-Source Repositories
 
+- SakanaAI/AI-Scientist (SakanaAI/AI-Scientist) | Stars: 15120 | Category: Paper Implementations | URL: https://github.com/SakanaAI/AI-Scientist | Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
 - algorithmicsuperintelligence/openevolve (algorithmicsuperintelligence/openevolve) | Stars: 8009 | Category: Open-Source Discovery Engines | URL: https://github.com/algorithmicsuperintelligence/openevolve | Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
-- jennyzzt/dgm (jennyzzt/dgm) | Stars: 2610 | Category: Paper Implementations | URL: https://github.com/jennyzzt/dgm | Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
+- gepa-ai/gepa (gepa-ai/gepa) | Stars: 7813 | Category: Paper Implementations | URL: https://github.com/gepa-ai/gepa | Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
+- SamuelSchmidgall/AgentLaboratory (SamuelSchmidgall/AgentLaboratory) | Stars: 5965 | Category: Paper Implementations | URL: https://github.com/SamuelSchmidgall/AgentLaboratory | Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
+- jennyzzt/dgm (jennyzzt/dgm) | Stars: 2611 | Category: Paper Implementations | URL: https://github.com/jennyzzt/dgm | Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
 - ShengranHu/ADAS (ShengranHu/ADAS) | Stars: 1676 | Category: Paper Implementations | URL: https://github.com/ShengranHu/ADAS | Official implementation of Automated Design of Agentic Systems (ICLR 2025).
 - google-deepmind/funsearch (google-deepmind/funsearch) | Stars: 1164 | Category: Paper Implementations | URL: https://github.com/google-deepmind/funsearch | Official reference repository for FunSearch mathematical discoveries via LLM program search.
 - FeiLiu36/LLM4AlgorithmDesign (FeiLiu36/LLM4AlgorithmDesign) | Stars: 415 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/LLM4AlgorithmDesign | Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
@@ -108,7 +152,14 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - liugangcode/deepevolve (liugangcode/deepevolve) | Stars: 147 | Category: Paper Implementations | URL: https://github.com/liugangcode/deepevolve | Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
 - XAI-liacs/LLaMEA (XAI-liacs/LLaMEA) | Stars: 138 | Category: Paper Implementations | URL: https://github.com/XAI-liacs/LLaMEA | Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics.
 - olliepro/LeanMMBound (olliepro/LeanMMBound) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/olliepro/LeanMMBound | Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.
+- hacklesequine-0a/spine (hacklesequine-0a/spine) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/hacklesequine-0a/spine | Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.
 - kediaharshit9/test-time-compute (kediaharshit9/test-time-compute) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/kediaharshit9/test-time-compute | Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
+- sebastian-hanisch/prioritaetsregel-evolution-demo (sebastian-hanisch/prioritaetsregel-evolution-demo) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo | Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.
+
+## Datasets & Benchmarks
+
+- COCO / BBOB (Continuous Optimization Benchmark) | URL: https://github.com/numbbo/coco | Standardized black-box optimization testbed widely used to evaluate LLM-discovered evolutionary and continuous heuristics.
+- LLM4AD (Algorithm Design Platform) | URL: https://github.com/Optima-CityU/LLM4AD | Unified benchmark and evaluation platform covering combinatorial optimization, scheduling, and scientific algorithm discovery tasks.
 
 ## Frequently Asked Questions
 

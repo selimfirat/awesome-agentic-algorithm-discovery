@@ -27,6 +27,7 @@
     "code_url": "https://github.com/google-deepmind/funsearch",
     "category": "Evolutionary Program Search & Coding Agents",
     "summary": "Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -63,6 +64,43 @@
     "code_url": "https://github.com/google-deepmind/alphaevolve_results",
     "category": "Evolutionary Program Search & Coding Agents",
     "summary": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.",
+    "date_added": "2026-12-14",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2507.19457",
+    "short_name": "GEPA",
+    "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+    "authors": [
+      "Lakshya A Agrawal",
+      "Tan, Shangyin",
+      "Dilara Soylu",
+      "Noah Ziems",
+      "Rishi Khare",
+      "Krista Opsahl-Ong",
+      "Arnav Singhvi",
+      "Herumb Shandilya",
+      "Michael J. Ryan",
+      "Meng Jiang",
+      "Christopher E. Potts",
+      "Koushik Sen",
+      "Alexandros G. Dimakis",
+      "Ion Gabriel Stoica",
+      "Dan Klein",
+      "Matei Zaharia",
+      "Omar Khattab"
+    ],
+    "year": 2026,
+    "citations": 896,
+    "venue": "International Conference on Learning Representations",
+    "arxiv_id": "2507.19457",
+    "doi": "10.48550/arxiv.2507.19457",
+    "url": "https://arxiv.org/abs/2507.19457",
+    "pdf_url": "https://arxiv.org/pdf/2507.19457",
+    "code_url": "https://github.com/gepa-ai/gepa",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -85,6 +123,7 @@
     "code_url": "https://github.com/liugangcode/deepevolve",
     "category": "Evolutionary Program Search & Coding Agents",
     "summary": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -113,6 +152,7 @@
     "code_url": "https://github.com/olliepro/LeanMMBound",
     "category": "Evolutionary Program Search & Coding Agents",
     "summary": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -139,6 +179,7 @@
     "code_url": "https://github.com/FeiLiu36/EoH",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -165,6 +206,7 @@
     "code_url": "https://github.com/ai4co/reevo",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -185,6 +227,7 @@
     "code_url": "https://github.com/XAI-liacs/LLaMEA",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -207,6 +250,57 @@
     "code_url": "https://github.com/kediaharshit9/test-time-compute",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
+    "date_added": "2026-12-14",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2409.16867",
+    "short_name": "MEoH",
+    "title": "Multi-Objective Evolution of Heuristic Using Large Language Model",
+    "authors": [
+      "Shunyu Yao",
+      "Fei Liu",
+      "Xi Lin",
+      "Zhichao Lu",
+      "Zhenkun Wang",
+      "Qingfu Zhang"
+    ],
+    "year": 2025,
+    "citations": 140,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "arxiv_id": "2409.16867",
+    "doi": "10.1609/aaai.v39i25.34922",
+    "url": "https://arxiv.org/abs/2409.16867",
+    "pdf_url": "https://arxiv.org/pdf/2409.16867",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.",
+    "date_added": "2026-12-14",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2407.10873",
+    "short_name": "Evolutionary Search in AHD",
+    "title": "Understanding the Importance of Evolutionary Search in Automated Heuristic Design with Large Language Models",
+    "authors": [
+      "Rui Zhang",
+      "Fei Liu",
+      "Xi Lin",
+      "Zhenkun Wang",
+      "Zhichao Lu",
+      "Qingfu Zhang"
+    ],
+    "year": 2024,
+    "citations": 77,
+    "venue": "Lecture notes in computer science",
+    "arxiv_id": "2407.10873",
+    "doi": "10.1007/978-3-031-70068-2_12",
+    "url": "https://arxiv.org/abs/2407.10873",
+    "pdf_url": "https://arxiv.org/pdf/2407.10873",
+    "code_url": "https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -233,6 +327,54 @@
     "code_url": "",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.",
+    "date_added": "2026-12-14",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2502.11422",
+    "short_name": "PoH",
+    "title": "Planning of Heuristics: Strategic Planning on Large Language Models with Monte Carlo Tree Search for Automating Heuristic Optimization",
+    "authors": [
+      "Hui Wang",
+      "Xufeng Zhang",
+      "Chaoxu Mu"
+    ],
+    "year": 2025,
+    "citations": 19,
+    "venue": "arXiv",
+    "arxiv_id": "2502.11422",
+    "doi": "10.48550/arxiv.2502.11422",
+    "url": "https://arxiv.org/abs/2502.11422",
+    "pdf_url": "https://arxiv.org/pdf/2502.11422",
+    "code_url": "https://github.com/hacklesequine-0a/spine",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.",
+    "date_added": "2026-12-14",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2408.06292",
+    "short_name": "The AI Scientist",
+    "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+    "authors": [
+      "Chris J. J. Lu",
+      "Cong Lu",
+      "Robert Tjarko Lange",
+      "Jakob Foerster",
+      "Jeff Clune",
+      "David Ha"
+    ],
+    "year": 2024,
+    "citations": 2131,
+    "venue": "arXiv",
+    "arxiv_id": "2408.06292",
+    "doi": "10.48550/arxiv.2408.06292",
+    "url": "https://arxiv.org/abs/2408.06292",
+    "pdf_url": "https://arxiv.org/pdf/2408.06292",
+    "code_url": "https://github.com/SakanaAI/AI-Scientist",
+    "category": "Self-Improving Agent Architectures & Surveys",
+    "summary": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -254,6 +396,36 @@
     "code_url": "https://github.com/ShengranHu/ADAS",
     "category": "Self-Improving Agent Architectures & Surveys",
     "summary": "Uses a meta-agent search loop to invent and archive executable agent architectures in code.",
+    "date_added": "2026-12-14",
+    "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2501.04227",
+    "short_name": "Agent Laboratory",
+    "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
+    "authors": [
+      "Samuel Schmidgall",
+      "Yusheng Su",
+      "Ze Wang",
+      "Ximeng Sun",
+      "Jialian Wu",
+      "Xiaodong Yu",
+      "Jiang Liu",
+      "Michael Moor",
+      "Zicheng Liu",
+      "Emad Barsoum"
+    ],
+    "year": 2025,
+    "citations": 808,
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+    "arxiv_id": "2501.04227",
+    "doi": "10.18653/v1/2025.findings-emnlp.320",
+    "url": "https://arxiv.org/abs/2501.04227",
+    "pdf_url": "https://arxiv.org/pdf/2501.04227",
+    "code_url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
+    "category": "Self-Improving Agent Architectures & Surveys",
+    "summary": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -269,7 +441,7 @@
     ],
     "year": 2025,
     "citations": 585,
-    "venue": "SuperIntelligence - Robotics - Safety & Alignment",
+    "venue": "arXiv 2025",
     "arxiv_id": "2505.22954",
     "doi": "10.70777/si.v2i3.15063",
     "url": "https://arxiv.org/abs/2505.22954",
@@ -277,6 +449,7 @@
     "code_url": "https://github.com/jennyzzt/dgm",
     "category": "Self-Improving Agent Architectures & Surveys",
     "summary": "Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   },
   {
@@ -307,6 +480,7 @@
     "code_url": "https://github.com/FeiLiu36/LLM4AlgorithmDesign",
     "category": "Self-Improving Agent Architectures & Surveys",
     "summary": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.",
+    "date_added": "2026-12-14",
     "is_core_seed": true
   }
 ]
