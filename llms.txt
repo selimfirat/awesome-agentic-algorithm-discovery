@@ -1,6 +1,6 @@
 # Awesome Agentic Algorithm Discovery
 
-> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (12 papers, 13 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (12 papers, 12 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 

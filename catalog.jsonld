@@ -267,7 +267,7 @@
       "sameAs": "https://arxiv.org/abs/2501.08603",
       "identifier": "https://doi.org/10.48550/arxiv.2501.08603",
       "publication": "International Conference on Machine Learning",
-      "codeRepository": "https://github.com/XuzhaoLi/ro-arxiv-daily"
+      "codeRepository": "https://github.com/kediaharshit9/test-time-compute"
     },
     {
       "@type": "ScholarlyArticle",
@@ -288,8 +288,7 @@
       "url": "https://arxiv.org/abs/2406.04824",
       "sameAs": "https://arxiv.org/abs/2406.04824",
       "identifier": "https://doi.org/10.48550/arxiv.2406.04824",
-      "publication": "International Conference on Machine Learning",
-      "codeRepository": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily"
+      "publication": "International Conference on Machine Learning"
     },
     {
       "@type": "ScholarlyArticle",
@@ -500,34 +499,6 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-11",
-      "name": "XuzhaoLi/ro-arxiv-daily",
-      "codeRepository": "https://github.com/XuzhaoLi/ro-arxiv-daily",
-      "url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
-      "applicationCategory": "Paper Implementations",
-      "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 36
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-12",
-      "name": "theneao/CV-SAR-Seg-arxiv-daily",
-      "codeRepository": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
-      "url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
-      "applicationCategory": "Paper Implementations",
-      "description": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 4
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-13",
       "name": "olliepro/LeanMMBound",
       "codeRepository": "https://github.com/olliepro/LeanMMBound",
       "url": "https://github.com/olliepro/LeanMMBound",
@@ -537,6 +508,20 @@
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
         "userInteractionCount": 1
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-12",
+      "name": "kediaharshit9/test-time-compute",
+      "codeRepository": "https://github.com/kediaharshit9/test-time-compute",
+      "url": "https://github.com/kediaharshit9/test-time-compute",
+      "applicationCategory": "Paper Implementations",
+      "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
       }
     }
   ]

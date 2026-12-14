@@ -110,28 +110,6 @@
     "description": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks."
   },
   {
-    "slug": "XuzhaoLi/ro-arxiv-daily",
-    "url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
-    "stars": 36,
-    "stars_human": "36",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2501.08603",
-    "paper_name": "MCTS-AHD",
-    "paper_url": "https://arxiv.org/abs/2501.08603",
-    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
-  },
-  {
-    "slug": "theneao/CV-SAR-Seg-arxiv-daily",
-    "url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
-    "stars": 4,
-    "stars_human": "4",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2406.04824",
-    "paper_name": "FunBO",
-    "paper_url": "https://arxiv.org/abs/2406.04824",
-    "description": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks."
-  },
-  {
     "slug": "olliepro/LeanMMBound",
     "url": "https://github.com/olliepro/LeanMMBound",
     "stars": 1,
@@ -141,5 +119,16 @@
     "paper_name": "AlphaEvolve-MM",
     "paper_url": "https://arxiv.org/abs/2608.16884",
     "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent."
+  },
+  {
+    "slug": "kediaharshit9/test-time-compute",
+    "url": "https://github.com/kediaharshit9/test-time-compute",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2501.08603",
+    "paper_name": "MCTS-AHD",
+    "paper_url": "https://arxiv.org/abs/2501.08603",
+    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
   }
 ]

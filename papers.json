@@ -204,7 +204,7 @@
     "doi": "10.48550/arxiv.2501.08603",
     "url": "https://arxiv.org/abs/2501.08603",
     "pdf_url": "https://arxiv.org/pdf/2501.08603",
-    "code_url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
+    "code_url": "https://github.com/kediaharshit9/test-time-compute",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
     "is_core_seed": true
@@ -230,7 +230,7 @@
     "doi": "10.48550/arxiv.2406.04824",
     "url": "https://arxiv.org/abs/2406.04824",
     "pdf_url": "https://arxiv.org/pdf/2406.04824",
-    "code_url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
+    "code_url": "",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.",
     "is_core_seed": true
