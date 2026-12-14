@@ -39,7 +39,7 @@ Inclusion criteria:
 ## Top Open-Source Repositories
 
 - [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) (15120 stars, Paper Implementations): Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
-- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) (8009 stars, Open-Source Discovery Engines): Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) (8010 stars, Open-Source Discovery Engines): Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
 - [gepa-ai/gepa](https://github.com/gepa-ai/gepa) (7813 stars, Paper Implementations): Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
 - [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) (5965 stars, Paper Implementations): Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
 - [jennyzzt/dgm](https://github.com/jennyzzt/dgm) (2611 stars, Paper Implementations): Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.

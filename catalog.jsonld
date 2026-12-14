@@ -498,7 +498,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 8009
+        "userInteractionCount": 8010
       }
     },
     {
