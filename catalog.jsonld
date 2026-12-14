@@ -513,7 +513,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 15120
+        "userInteractionCount": 15121
       }
     },
     {
@@ -527,7 +527,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 7814
+        "userInteractionCount": 7815
       }
     },
     {
