@@ -160,7 +160,7 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 ## Open-Source Repositories
 
 - SakanaAI/AI-Scientist (SakanaAI/AI-Scientist) | Stars: 15121 | Category: Paper Implementations | URL: https://github.com/SakanaAI/AI-Scientist | Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
-- algorithmicsuperintelligence/openevolve (algorithmicsuperintelligence/openevolve) | Stars: 8010 | Category: Open-Source Discovery Engines | URL: https://github.com/algorithmicsuperintelligence/openevolve | Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
+- algorithmicsuperintelligence/openevolve (algorithmicsuperintelligence/openevolve) | Stars: 8011 | Category: Open-Source Discovery Engines | URL: https://github.com/algorithmicsuperintelligence/openevolve | Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
 - gepa-ai/gepa (gepa-ai/gepa) | Stars: 7816 | Category: Paper Implementations | URL: https://github.com/gepa-ai/gepa | Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
 - SamuelSchmidgall/AgentLaboratory (SamuelSchmidgall/AgentLaboratory) | Stars: 5965 | Category: Paper Implementations | URL: https://github.com/SamuelSchmidgall/AgentLaboratory | Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
 - jennyzzt/dgm (jennyzzt/dgm) | Stars: 2611 | Category: Paper Implementations | URL: https://github.com/jennyzzt/dgm | Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
