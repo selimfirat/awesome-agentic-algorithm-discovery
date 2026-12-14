@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-agentic-algorithm-discovery
 Last Updated: 2026-12-14
-Counts: 18 papers, 17 open-source repositories
+Counts: 18 papers, 18 open-source repositories
 Topics: algorithm-discovery, program-search, evolutionary-algorithms, llm-agents, hyper-heuristics, alphaevolve, funsearch, openevolve, automated-algorithm-design, awesome-list, machine-learning, research-papers, llms-txt
 
 Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery.
@@ -70,20 +70,21 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2025 | Venue: International Conference on Machine Learning | Citations: 175 | arXiv: 2501.08603 | DOI: 10.48550/arxiv.2501.08603 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2501.08603
 - PDF URL: https://arxiv.org/pdf/2501.08603
-- Code URL: https://github.com/kediaharshit9/test-time-compute
+- Code URL: https://github.com/zz1358m/MCTS-AHD-master
 - Summary: Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
 
 ### Multi-Objective Evolution of Heuristic Using Large Language Model
 - Year: 2025 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 140 | arXiv: 2409.16867 | DOI: 10.1609/aaai.v39i25.34922 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2409.16867
 - PDF URL: https://arxiv.org/pdf/2409.16867
+- Code URL: https://github.com/Optima-CityU/LLM4AD
 - Summary: Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.
 
 ### Understanding the Importance of Evolutionary Search in Automated Heuristic Design with Large Language Models
 - Year: 2024 | Venue: Lecture notes in computer science | Citations: 77 | arXiv: 2407.10873 | DOI: 10.1007/978-3-031-70068-2_12 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2407.10873
 - PDF URL: https://arxiv.org/pdf/2407.10873
-- Code URL: https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo
+- Code URL: https://github.com/zhichao-lu/llm-eps
 - Summary: Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.
 
 ### FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch
@@ -145,16 +146,17 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - jennyzzt/dgm (jennyzzt/dgm) | Stars: 2611 | Category: Paper Implementations | URL: https://github.com/jennyzzt/dgm | Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
 - ShengranHu/ADAS (ShengranHu/ADAS) | Stars: 1676 | Category: Paper Implementations | URL: https://github.com/ShengranHu/ADAS | Official implementation of Automated Design of Agentic Systems (ICLR 2025).
 - google-deepmind/funsearch (google-deepmind/funsearch) | Stars: 1164 | Category: Paper Implementations | URL: https://github.com/google-deepmind/funsearch | Official reference repository for FunSearch mathematical discoveries via LLM program search.
+- Optima-CityU/LLM4AD (Optima-CityU/LLM4AD) | Stars: 815 | Category: Paper Implementations | URL: https://github.com/Optima-CityU/LLM4AD | Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.
 - FeiLiu36/LLM4AlgorithmDesign (FeiLiu36/LLM4AlgorithmDesign) | Stars: 415 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/LLM4AlgorithmDesign | Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
 - FeiLiu36/EoH (FeiLiu36/EoH) | Stars: 385 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/EoH | Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.
 - ai4co/reevo (ai4co/reevo) | Stars: 313 | Category: Paper Implementations | URL: https://github.com/ai4co/reevo | Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics.
 - google-deepmind/alphaevolve_results (google-deepmind/alphaevolve_results) | Stars: 312 | Category: Paper Implementations | URL: https://github.com/google-deepmind/alphaevolve_results | Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 - liugangcode/deepevolve (liugangcode/deepevolve) | Stars: 147 | Category: Paper Implementations | URL: https://github.com/liugangcode/deepevolve | Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
 - XAI-liacs/LLaMEA (XAI-liacs/LLaMEA) | Stars: 138 | Category: Paper Implementations | URL: https://github.com/XAI-liacs/LLaMEA | Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics.
+- zz1358m/MCTS-AHD-master (zz1358m/MCTS-AHD-master) | Stars: 92 | Category: Paper Implementations | URL: https://github.com/zz1358m/MCTS-AHD-master | Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
+- zhichao-lu/llm-eps (zhichao-lu/llm-eps) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/zhichao-lu/llm-eps | Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.
 - olliepro/LeanMMBound (olliepro/LeanMMBound) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/olliepro/LeanMMBound | Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.
 - hacklesequine-0a/spine (hacklesequine-0a/spine) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/hacklesequine-0a/spine | Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.
-- kediaharshit9/test-time-compute (kediaharshit9/test-time-compute) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/kediaharshit9/test-time-compute | Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
-- sebastian-hanisch/prioritaetsregel-evolution-demo (sebastian-hanisch/prioritaetsregel-evolution-demo) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo | Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.
 
 ## Datasets & Benchmarks
 

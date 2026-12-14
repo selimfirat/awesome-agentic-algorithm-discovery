@@ -289,7 +289,7 @@
       "sameAs": "https://arxiv.org/abs/2501.08603",
       "identifier": "https://doi.org/10.48550/arxiv.2501.08603",
       "publication": "International Conference on Machine Learning",
-      "codeRepository": "https://github.com/kediaharshit9/test-time-compute"
+      "codeRepository": "https://github.com/zz1358m/MCTS-AHD-master"
     },
     {
       "@type": "ScholarlyArticle",
@@ -310,7 +310,8 @@
       "url": "https://arxiv.org/abs/2409.16867",
       "sameAs": "https://arxiv.org/abs/2409.16867",
       "identifier": "https://doi.org/10.1609/aaai.v39i25.34922",
-      "publication": "Proceedings of the AAAI Conference on Artificial Intelligence"
+      "publication": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "codeRepository": "https://github.com/Optima-CityU/LLM4AD"
     },
     {
       "@type": "ScholarlyArticle",
@@ -332,7 +333,7 @@
       "sameAs": "https://arxiv.org/abs/2407.10873",
       "identifier": "https://doi.org/10.1007/978-3-031-70068-2_12",
       "publication": "Lecture notes in computer science",
-      "codeRepository": "https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo"
+      "codeRepository": "https://github.com/zhichao-lu/llm-eps"
     },
     {
       "@type": "ScholarlyArticle",
@@ -588,6 +589,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-8",
+      "name": "Optima-CityU/LLM4AD",
+      "codeRepository": "https://github.com/Optima-CityU/LLM4AD",
+      "url": "https://github.com/Optima-CityU/LLM4AD",
+      "applicationCategory": "Paper Implementations",
+      "description": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 815
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-9",
       "name": "FeiLiu36/LLM4AlgorithmDesign",
       "codeRepository": "https://github.com/FeiLiu36/LLM4AlgorithmDesign",
       "url": "https://github.com/FeiLiu36/LLM4AlgorithmDesign",
@@ -601,7 +616,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-10",
       "name": "FeiLiu36/EoH",
       "codeRepository": "https://github.com/FeiLiu36/EoH",
       "url": "https://github.com/FeiLiu36/EoH",
@@ -615,7 +630,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-11",
       "name": "ai4co/reevo",
       "codeRepository": "https://github.com/ai4co/reevo",
       "url": "https://github.com/ai4co/reevo",
@@ -629,7 +644,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-12",
       "name": "google-deepmind/alphaevolve_results",
       "codeRepository": "https://github.com/google-deepmind/alphaevolve_results",
       "url": "https://github.com/google-deepmind/alphaevolve_results",
@@ -643,7 +658,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-13",
       "name": "liugangcode/deepevolve",
       "codeRepository": "https://github.com/liugangcode/deepevolve",
       "url": "https://github.com/liugangcode/deepevolve",
@@ -657,7 +672,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-14",
       "name": "XAI-liacs/LLaMEA",
       "codeRepository": "https://github.com/XAI-liacs/LLaMEA",
       "url": "https://github.com/XAI-liacs/LLaMEA",
@@ -671,7 +686,35 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-15",
+      "name": "zz1358m/MCTS-AHD-master",
+      "codeRepository": "https://github.com/zz1358m/MCTS-AHD-master",
+      "url": "https://github.com/zz1358m/MCTS-AHD-master",
+      "applicationCategory": "Paper Implementations",
+      "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 92
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-16",
+      "name": "zhichao-lu/llm-eps",
+      "codeRepository": "https://github.com/zhichao-lu/llm-eps",
+      "url": "https://github.com/zhichao-lu/llm-eps",
+      "applicationCategory": "Paper Implementations",
+      "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 13
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-17",
       "name": "olliepro/LeanMMBound",
       "codeRepository": "https://github.com/olliepro/LeanMMBound",
       "url": "https://github.com/olliepro/LeanMMBound",
@@ -685,40 +728,12 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-18",
       "name": "hacklesequine-0a/spine",
       "codeRepository": "https://github.com/hacklesequine-0a/spine",
       "url": "https://github.com/hacklesequine-0a/spine",
       "applicationCategory": "Paper Implementations",
       "description": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 0
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-16",
-      "name": "kediaharshit9/test-time-compute",
-      "codeRepository": "https://github.com/kediaharshit9/test-time-compute",
-      "url": "https://github.com/kediaharshit9/test-time-compute",
-      "applicationCategory": "Paper Implementations",
-      "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 0
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-17",
-      "name": "sebastian-hanisch/prioritaetsregel-evolution-demo",
-      "codeRepository": "https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo",
-      "url": "https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo",
-      "applicationCategory": "Paper Implementations",
-      "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",

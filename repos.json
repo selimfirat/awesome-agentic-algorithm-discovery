@@ -77,6 +77,17 @@
     "description": "Official reference repository for FunSearch mathematical discoveries via LLM program search."
   },
   {
+    "slug": "Optima-CityU/LLM4AD",
+    "url": "https://github.com/Optima-CityU/LLM4AD",
+    "stars": 815,
+    "stars_human": "815",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2409.16867",
+    "paper_name": "MEoH",
+    "paper_url": "https://arxiv.org/abs/2409.16867",
+    "description": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime."
+  },
+  {
     "slug": "FeiLiu36/LLM4AlgorithmDesign",
     "url": "https://github.com/FeiLiu36/LLM4AlgorithmDesign",
     "stars": 415,
@@ -143,6 +154,28 @@
     "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics."
   },
   {
+    "slug": "zz1358m/MCTS-AHD-master",
+    "url": "https://github.com/zz1358m/MCTS-AHD-master",
+    "stars": 92,
+    "stars_human": "92",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2501.08603",
+    "paper_name": "MCTS-AHD",
+    "paper_url": "https://arxiv.org/abs/2501.08603",
+    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
+  },
+  {
+    "slug": "zhichao-lu/llm-eps",
+    "url": "https://github.com/zhichao-lu/llm-eps",
+    "stars": 13,
+    "stars_human": "13",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2407.10873",
+    "paper_name": "Evolutionary Search in AHD",
+    "paper_url": "https://arxiv.org/abs/2407.10873",
+    "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks."
+  },
+  {
     "slug": "olliepro/LeanMMBound",
     "url": "https://github.com/olliepro/LeanMMBound",
     "stars": 1,
@@ -163,27 +196,5 @@
     "paper_name": "PoH",
     "paper_url": "https://arxiv.org/abs/2502.11422",
     "description": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans."
-  },
-  {
-    "slug": "kediaharshit9/test-time-compute",
-    "url": "https://github.com/kediaharshit9/test-time-compute",
-    "stars": 0,
-    "stars_human": "0",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2501.08603",
-    "paper_name": "MCTS-AHD",
-    "paper_url": "https://arxiv.org/abs/2501.08603",
-    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
-  },
-  {
-    "slug": "sebastian-hanisch/prioritaetsregel-evolution-demo",
-    "url": "https://github.com/sebastian-hanisch/prioritaetsregel-evolution-demo",
-    "stars": 0,
-    "stars_human": "0",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2407.10873",
-    "paper_name": "Evolutionary Search in AHD",
-    "paper_url": "https://arxiv.org/abs/2407.10873",
-    "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks."
   }
 ]

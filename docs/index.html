@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome Agentic Algorithm Discovery</title>
+  <meta name="description" content="Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery.">
+  <style>
+    :root {
+      --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569;
+      --border: #e2e8f0; --primary: #0F766E; --doi: #1D4ED8;
+      --arxiv: #B31B1B; --pdf: #B45309; --code: #334155;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120; --surface: #111827; --text: #f1f5f9; --muted: #94a3b8;
+        --border: #1e293b; --primary: #14B8A6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .sub { margin: 0 0 0.9rem; color: var(--muted); font-size: 1rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.85rem; color: var(--muted); }
+    .meta a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    .controls {
+      display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 0.65rem;
+      margin-bottom: 1.25rem; align-items: center;
+    }
+    @media (max-width: 760px) { .controls { grid-template-columns: 1fr; } }
+    input[type="search"], select {
+      width: 100%; padding: 0.55rem 0.75rem; border: 1px solid var(--border);
+      border-radius: 6px; background: var(--surface); color: var(--text); font-size: 0.9rem;
+    }
+    label.chk { display: flex; align-items: center; gap: 0.4rem; font-size: 0.88rem; white-space: nowrap; cursor: pointer; }
+    .count { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.75rem; }
+    .list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+      padding: 1rem 1.1rem;
+    }
+    .card-top { display: flex; justify-content: space-between; gap: 0.75rem; align-items: baseline; flex-wrap: wrap; }
+    .card-title { font-weight: 700; font-size: 1rem; color: var(--text); text-decoration: none; }
+    .card-title:hover { color: var(--primary); }
+    .pills { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.55rem; align-items: center; }
+    .pill {
+      display: inline-block; padding: 0.16rem 0.5rem; border-radius: 4px;
+      font-size: 0.75rem; font-weight: 600; color: #fff; text-decoration: none;
+    }
+    .pill-doi { background: var(--doi); }
+    .pill-arxiv { background: var(--arxiv); }
+    .pill-pdf { background: var(--pdf); }
+    .pill-code { background: var(--code); }
+    .pill-meta { background: transparent; color: var(--muted); border: 1px solid var(--border); font-weight: 500; }
+    .summary { margin: 0.45rem 0 0; font-size: 0.9rem; color: var(--muted); }
+    h2 { margin: 2.25rem 0 0.9rem; font-size: 1.3rem; }
+    .repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.75rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Awesome Agentic Algorithm Discovery</h1>
+      <p class="sub">Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery.</p>
+      <div class="meta">
+        <span>Updated 2026-12-14</span>
+        <span>&middot;</span>
+        <a href="https://github.com/selimfirat/awesome-agentic-algorithm-discovery">GitHub Repository</a>
+        <span>&middot;</span>
+        <a href="../papers.json">papers.json</a>
+        <span>&middot;</span>
+        <a href="../llms.txt">llms.txt</a>
+        <span>&middot;</span>
+        <a href="../papers.bib">papers.bib</a>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search titles, summaries, venues..." aria-label="Search papers">
+      <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+      <select id="sort" aria-label="Sort papers">
+        <option value="cites">Sort: Citations</option>
+        <option value="velocity">Sort: Citations / year</option>
+        <option value="year">Sort: Newest year</option>
+      </select>
+      <label class="chk"><input id="codeOnly" type="checkbox"> Code only</label>
+    </div>
+
+    <div id="count" class="count"></div>
+    <div id="papers" class="list"></div>
+
+    <h2>Open-Source Repositories (18)</h2>
+    <div id="repos" class="repo-grid"></div>
+  </div>
+
+  <script>
+    const DATA = {"papers": [{"title": "Mathematical discoveries from program search with large language models", "year": 2023, "venue": "Nature", "citations": 2570, "citations_per_year": 642.5, "category": "Evolutionary Program Search & Coding Agents", "summary": "Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.", "arxiv_id": "", "doi": "10.1038/s41586-023-06924-6", "url": "https://doi.org/10.1038/s41586-023-06924-6", "pdf_url": "", "code_url": "https://github.com/google-deepmind/funsearch", "date_added": "2026-12-14"}, {"title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery", "year": 2025, "venue": "arXiv", "citations": 1930, "citations_per_year": 965.0, "category": "Evolutionary Program Search & Coding Agents", "summary": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.", "arxiv_id": "2506.13131", "doi": "10.48550/arxiv.2506.13131", "url": "https://arxiv.org/abs/2506.13131", "pdf_url": "https://arxiv.org/pdf/2506.13131", "code_url": "https://github.com/google-deepmind/alphaevolve_results", "date_added": "2026-12-14"}, {"title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning", "year": 2026, "venue": "International Conference on Learning Representations", "citations": 896, "citations_per_year": 896.0, "category": "Evolutionary Program Search & Coding Agents", "summary": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.", "arxiv_id": "2507.19457", "doi": "10.48550/arxiv.2507.19457", "url": "https://arxiv.org/abs/2507.19457", "pdf_url": "https://arxiv.org/pdf/2507.19457", "code_url": "https://github.com/gepa-ai/gepa", "date_added": "2026-12-14"}, {"title": "Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research", "year": 2025, "venue": "arXiv", "citations": 33, "citations_per_year": 16.5, "category": "Evolutionary Program Search & Coding Agents", "summary": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.", "arxiv_id": "2510.06056", "doi": "10.48550/arxiv.2510.06056", "url": "https://arxiv.org/abs/2510.06056", "pdf_url": "https://arxiv.org/pdf/2510.06056", "code_url": "https://github.com/liugangcode/deepevolve", "date_added": "2026-12-14"}, {"title": "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve", "year": 2026, "venue": "arXiv", "citations": 26, "citations_per_year": 26.0, "category": "Evolutionary Program Search & Coding Agents", "summary": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.", "arxiv_id": "2608.16884", "doi": "10.48550/arxiv.2608.16884", "url": "https://arxiv.org/abs/2608.16884", "pdf_url": "https://arxiv.org/pdf/2608.16884", "code_url": "https://github.com/olliepro/LeanMMBound", "date_added": "2026-12-14"}, {"title": "Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model", "year": 2024, "venue": "International Conference on Machine Learning", "citations": 639, "citations_per_year": 213.0, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.", "arxiv_id": "2401.02051", "doi": "10.48550/arxiv.2401.02051", "url": "https://arxiv.org/abs/2401.02051", "pdf_url": "https://arxiv.org/pdf/2401.02051", "code_url": "https://github.com/FeiLiu36/EoH", "date_added": "2026-12-14"}, {"title": "ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution", "year": 2024, "venue": "neural information processing systems", "citations": 609, "citations_per_year": 203.0, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.", "arxiv_id": "2402.01145", "doi": "10.52202/079017-1381", "url": "https://arxiv.org/abs/2402.01145", "pdf_url": "https://arxiv.org/pdf/2402.01145", "code_url": "https://github.com/ai4co/reevo", "date_added": "2026-12-14"}, {"title": "LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics", "year": 2024, "venue": "IEEE Transactions on Evolutionary Computation", "citations": 323, "citations_per_year": 107.7, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.", "arxiv_id": "2405.20132", "doi": "10.1109/tevc.2024.3497793", "url": "https://arxiv.org/abs/2405.20132", "pdf_url": "https://arxiv.org/pdf/2405.20132", "code_url": "https://github.com/XAI-liacs/LLaMEA", "date_added": "2026-12-14"}, {"title": "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design", "year": 2025, "venue": "International Conference on Machine Learning", "citations": 175, "citations_per_year": 87.5, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.", "arxiv_id": "2501.08603", "doi": "10.48550/arxiv.2501.08603", "url": "https://arxiv.org/abs/2501.08603", "pdf_url": "https://arxiv.org/pdf/2501.08603", "code_url": "https://github.com/zz1358m/MCTS-AHD-master", "date_added": "2026-12-14"}, {"title": "Multi-Objective Evolution of Heuristic Using Large Language Model", "year": 2025, "venue": "Proceedings of the AAAI Conference on Artificial Intelligence", "citations": 140, "citations_per_year": 70.0, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.", "arxiv_id": "2409.16867", "doi": "10.1609/aaai.v39i25.34922", "url": "https://arxiv.org/abs/2409.16867", "pdf_url": "https://arxiv.org/pdf/2409.16867", "code_url": "https://github.com/Optima-CityU/LLM4AD", "date_added": "2026-12-14"}, {"title": "Understanding the Importance of Evolutionary Search in Automated Heuristic Design with Large Language Models", "year": 2024, "venue": "Lecture notes in computer science", "citations": 77, "citations_per_year": 25.7, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.", "arxiv_id": "2407.10873", "doi": "10.1007/978-3-031-70068-2_12", "url": "https://arxiv.org/abs/2407.10873", "pdf_url": "https://arxiv.org/pdf/2407.10873", "code_url": "https://github.com/zhichao-lu/llm-eps", "date_added": "2026-12-14"}, {"title": "FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch", "year": 2025, "venue": "International Conference on Machine Learning", "citations": 37, "citations_per_year": 18.5, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.", "arxiv_id": "2406.04824", "doi": "10.48550/arxiv.2406.04824", "url": "https://arxiv.org/abs/2406.04824", "pdf_url": "https://arxiv.org/pdf/2406.04824", "code_url": "", "date_added": "2026-12-14"}, {"title": "Planning of Heuristics: Strategic Planning on Large Language Models with Monte Carlo Tree Search for Automating Heuristic Optimization", "year": 2025, "venue": "arXiv", "citations": 19, "citations_per_year": 9.5, "category": "LLM-Driven Heuristic & Metaheuristic Design", "summary": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.", "arxiv_id": "2502.11422", "doi": "10.48550/arxiv.2502.11422", "url": "https://arxiv.org/abs/2502.11422", "pdf_url": "https://arxiv.org/pdf/2502.11422", "code_url": "https://github.com/hacklesequine-0a/spine", "date_added": "2026-12-14"}, {"title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery", "year": 2024, "venue": "arXiv", "citations": 2131, "citations_per_year": 710.3, "category": "Self-Improving Agent Architectures & Surveys", "summary": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.", "arxiv_id": "2408.06292", "doi": "10.48550/arxiv.2408.06292", "url": "https://arxiv.org/abs/2408.06292", "pdf_url": "https://arxiv.org/pdf/2408.06292", "code_url": "https://github.com/SakanaAI/AI-Scientist", "date_added": "2026-12-14"}, {"title": "Automated Design of Agentic Systems", "year": 2025, "venue": "International Conference on Learning Representations", "citations": 964, "citations_per_year": 482.0, "category": "Self-Improving Agent Architectures & Surveys", "summary": "Uses a meta-agent search loop to invent and archive executable agent architectures in code.", "arxiv_id": "2408.08435", "doi": "10.48550/arxiv.2408.08435", "url": "https://arxiv.org/abs/2408.08435", "pdf_url": "https://arxiv.org/pdf/2408.08435", "code_url": "https://github.com/ShengranHu/ADAS", "date_added": "2026-12-14"}, {"title": "Agent Laboratory: Using LLM Agents as Research Assistants", "year": 2025, "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)", "citations": 808, "citations_per_year": 404.0, "category": "Self-Improving Agent Architectures & Surveys", "summary": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.", "arxiv_id": "2501.04227", "doi": "10.18653/v1/2025.findings-emnlp.320", "url": "https://arxiv.org/abs/2501.04227", "pdf_url": "https://arxiv.org/pdf/2501.04227", "code_url": "https://github.com/SamuelSchmidgall/AgentLaboratory", "date_added": "2026-12-14"}, {"title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents", "year": 2025, "venue": "arXiv 2025", "citations": 585, "citations_per_year": 292.5, "category": "Self-Improving Agent Architectures & Surveys", "summary": "Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.", "arxiv_id": "2505.22954", "doi": "10.70777/si.v2i3.15063", "url": "https://arxiv.org/abs/2505.22954", "pdf_url": "https://arxiv.org/pdf/2505.22954", "code_url": "https://github.com/jennyzzt/dgm", "date_added": "2026-12-14"}, {"title": "A Systematic Survey on Large Language Models for Algorithm Design", "year": 2026, "venue": "ACM Computing Surveys", "citations": 187, "citations_per_year": 187.0, "category": "Self-Improving Agent Architectures & Surveys", "summary": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.", "arxiv_id": "2410.14716", "doi": "10.1145/3787585", "url": "https://arxiv.org/abs/2410.14716", "pdf_url": "https://arxiv.org/pdf/2410.14716", "code_url": "https://github.com/FeiLiu36/LLM4AlgorithmDesign", "date_added": "2026-12-14"}], "repos": [{"slug": "algorithmicsuperintelligence/openevolve", "url": "https://github.com/algorithmicsuperintelligence/openevolve", "stars": 8010, "category": "Open-Source Discovery Engines", "description": "Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery."}, {"slug": "SakanaAI/AI-Scientist", "url": "https://github.com/SakanaAI/AI-Scientist", "stars": 15120, "category": "Paper Implementations", "description": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop."}, {"slug": "gepa-ai/gepa", "url": "https://github.com/gepa-ai/gepa", "stars": 7813, "category": "Paper Implementations", "description": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines."}, {"slug": "SamuelSchmidgall/AgentLaboratory", "url": "https://github.com/SamuelSchmidgall/AgentLaboratory", "stars": 5965, "category": "Paper Implementations", "description": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows."}, {"slug": "jennyzzt/dgm", "url": "https://github.com/jennyzzt/dgm", "stars": 2611, "category": "Paper Implementations", "description": "Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents."}, {"slug": "ShengranHu/ADAS", "url": "https://github.com/ShengranHu/ADAS", "stars": 1676, "category": "Paper Implementations", "description": "Official implementation of Automated Design of Agentic Systems (ICLR 2025)."}, {"slug": "google-deepmind/funsearch", "url": "https://github.com/google-deepmind/funsearch", "stars": 1164, "category": "Paper Implementations", "description": "Official reference repository for FunSearch mathematical discoveries via LLM program search."}, {"slug": "Optima-CityU/LLM4AD", "url": "https://github.com/Optima-CityU/LLM4AD", "stars": 815, "category": "Paper Implementations", "description": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime."}, {"slug": "FeiLiu36/LLM4AlgorithmDesign", "url": "https://github.com/FeiLiu36/LLM4AlgorithmDesign", "stars": 415, "category": "Paper Implementations", "description": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains."}, {"slug": "FeiLiu36/EoH", "url": "https://github.com/FeiLiu36/EoH", "stars": 385, "category": "Paper Implementations", "description": "Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design."}, {"slug": "ai4co/reevo", "url": "https://github.com/ai4co/reevo", "stars": 313, "category": "Paper Implementations", "description": "Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics."}, {"slug": "google-deepmind/alphaevolve_results", "url": "https://github.com/google-deepmind/alphaevolve_results", "stars": 312, "category": "Paper Implementations", "description": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization."}, {"slug": "liugangcode/deepevolve", "url": "https://github.com/liugangcode/deepevolve", "stars": 147, "category": "Paper Implementations", "description": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery."}, {"slug": "XAI-liacs/LLaMEA", "url": "https://github.com/XAI-liacs/LLaMEA", "stars": 138, "category": "Paper Implementations", "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics."}, {"slug": "zz1358m/MCTS-AHD-master", "url": "https://github.com/zz1358m/MCTS-AHD-master", "stars": 92, "category": "Paper Implementations", "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."}, {"slug": "zhichao-lu/llm-eps", "url": "https://github.com/zhichao-lu/llm-eps", "stars": 13, "category": "Paper Implementations", "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks."}, {"slug": "olliepro/LeanMMBound", "url": "https://github.com/olliepro/LeanMMBound", "stars": 1, "category": "Paper Implementations", "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent."}, {"slug": "hacklesequine-0a/spine", "url": "https://github.com/hacklesequine-0a/spine", "stars": 0, "category": "Paper Implementations", "description": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans."}]};
+    const catSel = document.getElementById("cat");
+    [...new Set(DATA.papers.map(p => p.category).filter(Boolean))].forEach(c => {
+      const o = document.createElement("option"); o.value = c; o.textContent = c; catSel.appendChild(o);
+    });
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[m]);
+    }
+
+    function render() {
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      const cat = catSel.value;
+      const sort = document.getElementById("sort").value;
+      const codeOnly = document.getElementById("codeOnly").checked;
+
+      let list = DATA.papers.filter(p => {
+        if (cat && p.category !== cat) return false;
+        if (codeOnly && !p.code_url) return false;
+        if (q && !(p.title + " " + p.summary + " " + p.venue + " " + p.category).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (sort === "velocity") return (b.citations_per_year - a.citations_per_year) || (b.citations - a.citations);
+        if (sort === "year") return (Number(b.year) - Number(a.year)) || (b.citations - a.citations);
+        return (b.citations - a.citations) || (Number(b.year) - Number(a.year));
+      });
+
+      document.getElementById("count").textContent = `Showing ${list.length} of ${DATA.papers.length} papers`;
+      document.getElementById("papers").innerHTML = list.map(p => {
+        const pubDoi = p.doi && !p.doi.toLowerCase().startsWith("10.48550/arxiv.");
+        const primary = pubDoi ? `https://doi.org/${p.doi}` : (p.arxiv_id ? `https://arxiv.org/abs/${p.arxiv_id}` : p.url);
+        const pills = [];
+        if (pubDoi) pills.push(`<a class="pill pill-doi" href="https://doi.org/${esc(p.doi)}">DOI</a>`);
+        if (p.arxiv_id) {
+          pills.push(`<a class="pill pill-arxiv" href="https://arxiv.org/abs/${esc(p.arxiv_id)}">arXiv</a>`);
+          pills.push(`<a class="pill pill-pdf" href="https://arxiv.org/pdf/${esc(p.arxiv_id)}">PDF</a>`);
+        } else if (p.pdf_url) {
+          pills.push(`<a class="pill pill-pdf" href="${esc(p.pdf_url)}">PDF</a>`);
+        }
+        if (p.code_url) pills.push(`<a class="pill pill-code" href="${esc(p.code_url)}">Code</a>`);
+        pills.push(`<span class="pill pill-meta">${esc(p.venue || "arXiv")} &middot; ${esc(p.year)}</span>`);
+        pills.push(`<span class="pill pill-meta">${p.citations} cites (${p.citations_per_year}/yr)</span>`);
+        pills.push(`<span class="pill pill-meta">${esc(p.category)}</span>`);
+        return `<article class="card">
+          <div class="card-top"><a class="card-title" href="${esc(primary)}">${esc(p.title)}</a></div>
+          <p class="summary">${esc(p.summary)}</p>
+          <div class="pills">${pills.join("")}</div>
+        </article>`;
+      }).join("");
+    }
+
+    document.getElementById("repos").innerHTML = DATA.repos.map(r => `
+      <article class="card">
+        <div class="card-top">
+          <a class="card-title" href="${esc(r.url)}">${esc(r.slug)}</a>
+          <span class="pill pill-meta">&#9733; ${r.stars}</span>
+        </div>
+        <p class="summary">${esc(r.description)}</p>
+        <div class="pills"><span class="pill pill-meta">${esc(r.category)}</span></div>
+      </article>`).join("");
+
+    ["q", "cat", "sort", "codeOnly"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    render();
+  </script>
+</body>
+</html>
