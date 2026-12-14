@@ -8,7 +8,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery."
+    "description": "Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.",
+    "star_delta": 0
   },
   {
     "slug": "SakanaAI/AI-Scientist",
@@ -19,7 +20,8 @@
     "paper_key": "arxiv:2408.06292",
     "paper_name": "The AI Scientist",
     "paper_url": "https://arxiv.org/abs/2408.06292",
-    "description": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop."
+    "description": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.",
+    "star_delta": 0
   },
   {
     "slug": "gepa-ai/gepa",
@@ -30,7 +32,8 @@
     "paper_key": "arxiv:2507.19457",
     "paper_name": "GEPA",
     "paper_url": "https://arxiv.org/abs/2507.19457",
-    "description": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines."
+    "description": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.",
+    "star_delta": 0
   },
   {
     "slug": "SamuelSchmidgall/AgentLaboratory",
@@ -40,8 +43,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2501.04227",
     "paper_name": "Agent Laboratory",
-    "paper_url": "https://arxiv.org/abs/2501.04227",
-    "description": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows."
+    "paper_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
+    "description": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.",
+    "star_delta": 0
   },
   {
     "slug": "jennyzzt/dgm",
@@ -52,7 +56,8 @@
     "paper_key": "arxiv:2505.22954",
     "paper_name": "DGM",
     "paper_url": "https://arxiv.org/abs/2505.22954",
-    "description": "Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents."
+    "description": "Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.",
+    "star_delta": 0
   },
   {
     "slug": "ShengranHu/ADAS",
@@ -63,7 +68,8 @@
     "paper_key": "arxiv:2408.08435",
     "paper_name": "ADAS",
     "paper_url": "https://arxiv.org/abs/2408.08435",
-    "description": "Official implementation of Automated Design of Agentic Systems (ICLR 2025)."
+    "description": "Official implementation of Automated Design of Agentic Systems (ICLR 2025).",
+    "star_delta": 0
   },
   {
     "slug": "google-deepmind/funsearch",
@@ -74,7 +80,8 @@
     "paper_key": "doi:10.1038/s41586-023-06924-6",
     "paper_name": "FunSearch",
     "paper_url": "https://doi.org/10.1038/s41586-023-06924-6",
-    "description": "Official reference repository for FunSearch mathematical discoveries via LLM program search."
+    "description": "Official reference repository for FunSearch mathematical discoveries via LLM program search.",
+    "star_delta": 0
   },
   {
     "slug": "Optima-CityU/LLM4AD",
@@ -84,8 +91,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2409.16867",
     "paper_name": "MEoH",
-    "paper_url": "https://arxiv.org/abs/2409.16867",
-    "description": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime."
+    "paper_url": "https://doi.org/10.1609/aaai.v39i25.34922",
+    "description": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.",
+    "star_delta": 0
   },
   {
     "slug": "FeiLiu36/LLM4AlgorithmDesign",
@@ -95,8 +103,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2410.14716",
     "paper_name": "LLM4AD Survey",
-    "paper_url": "https://arxiv.org/abs/2410.14716",
-    "description": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains."
+    "paper_url": "https://doi.org/10.1145/3787585",
+    "description": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.",
+    "star_delta": 0
   },
   {
     "slug": "FeiLiu36/EoH",
@@ -107,7 +116,8 @@
     "paper_key": "arxiv:2401.02051",
     "paper_name": "EoH",
     "paper_url": "https://arxiv.org/abs/2401.02051",
-    "description": "Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design."
+    "description": "Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.",
+    "star_delta": 0
   },
   {
     "slug": "ai4co/reevo",
@@ -117,8 +127,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2402.01145",
     "paper_name": "ReEvo",
-    "paper_url": "https://arxiv.org/abs/2402.01145",
-    "description": "Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics."
+    "paper_url": "https://doi.org/10.52202/079017-1381",
+    "description": "Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics.",
+    "star_delta": 0
   },
   {
     "slug": "google-deepmind/alphaevolve_results",
@@ -129,7 +140,8 @@
     "paper_key": "arxiv:2506.13131",
     "paper_name": "AlphaEvolve",
     "paper_url": "https://arxiv.org/abs/2506.13131",
-    "description": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization."
+    "description": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.",
+    "star_delta": 0
   },
   {
     "slug": "google-deepmind/alphaevolve_repository_of_problems",
@@ -139,8 +151,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2511.02864",
     "paper_name": "AlphaEvolve Math Discovery",
-    "paper_url": "https://arxiv.org/abs/2511.02864",
-    "description": "Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems."
+    "paper_url": "https://doi.org/10.1073/pnas.2536158123",
+    "description": "Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems.",
+    "star_delta": 0
   },
   {
     "slug": "liugangcode/deepevolve",
@@ -151,7 +164,8 @@
     "paper_key": "arxiv:2510.06056",
     "paper_name": "AlphaEvolve + Deep Research",
     "paper_url": "https://arxiv.org/abs/2510.06056",
-    "description": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery."
+    "description": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.",
+    "star_delta": 0
   },
   {
     "slug": "XAI-liacs/LLaMEA",
@@ -161,8 +175,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2405.20132",
     "paper_name": "LLaMEA",
-    "paper_url": "https://arxiv.org/abs/2405.20132",
-    "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics."
+    "paper_url": "https://doi.org/10.1109/tevc.2024.3497793",
+    "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics.",
+    "star_delta": 0
   },
   {
     "slug": "zz1358m/MCTS-AHD-master",
@@ -173,7 +188,20 @@
     "paper_key": "arxiv:2501.08603",
     "paper_name": "MCTS-AHD",
     "paper_url": "https://arxiv.org/abs/2501.08603",
-    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
+    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
+    "star_delta": 0
+  },
+  {
+    "slug": "whxru/CALM",
+    "url": "https://github.com/whxru/CALM",
+    "stars": 22,
+    "stars_human": "22",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2505.12285",
+    "paper_name": "CALM",
+    "paper_url": "https://arxiv.org/abs/2505.12285",
+    "description": "Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation.",
+    "star_delta": 0
   },
   {
     "slug": "Challenger-XJTU/HiFo-Prompt",
@@ -184,7 +212,8 @@
     "paper_key": "arxiv:2508.13333",
     "paper_name": "HiFo-Prompt",
     "paper_url": "https://arxiv.org/abs/2508.13333",
-    "description": "Guides LLM heuristic mutation with hindsight summaries of failed evaluations and foresight search directions for combinatorial optimization."
+    "description": "Guides LLM heuristic mutation with hindsight summaries of failed evaluations and foresight search directions for combinatorial optimization.",
+    "star_delta": 0
   },
   {
     "slug": "zhichao-lu/llm-eps",
@@ -194,8 +223,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2407.10873",
     "paper_name": "Evolutionary Search in AHD",
-    "paper_url": "https://arxiv.org/abs/2407.10873",
-    "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks."
+    "paper_url": "https://doi.org/10.1007/978-3-031-70068-2_12",
+    "description": "Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.",
+    "star_delta": 0
   },
   {
     "slug": "olliepro/LeanMMBound",
@@ -206,7 +236,8 @@
     "paper_key": "arxiv:2608.16884",
     "paper_name": "AlphaEvolve-MM",
     "paper_url": "https://arxiv.org/abs/2608.16884",
-    "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent."
+    "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
+    "star_delta": 0
   },
   {
     "slug": "hacklesequine-0a/spine",
@@ -217,6 +248,7 @@
     "paper_key": "arxiv:2502.11422",
     "paper_name": "PoH",
     "paper_url": "https://arxiv.org/abs/2502.11422",
-    "description": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans."
+    "description": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.",
+    "star_delta": 0
   }
 ]

@@ -175,8 +175,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 192
       },
-      "url": "https://arxiv.org/abs/2511.02864",
-      "sameAs": "https://arxiv.org/abs/2511.02864",
+      "url": "https://doi.org/10.1073/pnas.2536158123",
+      "sameAs": "https://doi.org/10.1073/pnas.2536158123",
       "identifier": "https://doi.org/10.1073/pnas.2536158123",
       "publication": "Proceedings of the National Academy of Sciences",
       "codeRepository": "https://github.com/google-deepmind/alphaevolve_repository_of_problems"
@@ -263,10 +263,10 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 609
       },
-      "url": "https://arxiv.org/abs/2402.01145",
-      "sameAs": "https://arxiv.org/abs/2402.01145",
+      "url": "https://doi.org/10.52202/079017-1381",
+      "sameAs": "https://doi.org/10.52202/079017-1381",
       "identifier": "https://doi.org/10.52202/079017-1381",
-      "publication": "neural information processing systems",
+      "publication": "Advances in Neural Information Processing Systems",
       "codeRepository": "https://github.com/ai4co/reevo"
     },
     {
@@ -285,8 +285,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 323
       },
-      "url": "https://arxiv.org/abs/2405.20132",
-      "sameAs": "https://arxiv.org/abs/2405.20132",
+      "url": "https://doi.org/10.1109/tevc.2024.3497793",
+      "sameAs": "https://doi.org/10.1109/tevc.2024.3497793",
       "identifier": "https://doi.org/10.1109/tevc.2024.3497793",
       "publication": "IEEE Transactions on Evolutionary Computation",
       "codeRepository": "https://github.com/XAI-liacs/LLaMEA"
@@ -329,8 +329,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 140
       },
-      "url": "https://arxiv.org/abs/2409.16867",
-      "sameAs": "https://arxiv.org/abs/2409.16867",
+      "url": "https://doi.org/10.1609/aaai.v39i25.34922",
+      "sameAs": "https://doi.org/10.1609/aaai.v39i25.34922",
       "identifier": "https://doi.org/10.1609/aaai.v39i25.34922",
       "publication": "Proceedings of the AAAI Conference on Artificial Intelligence",
       "codeRepository": "https://github.com/Optima-CityU/LLM4AD"
@@ -351,10 +351,10 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 77
       },
-      "url": "https://arxiv.org/abs/2407.10873",
-      "sameAs": "https://arxiv.org/abs/2407.10873",
+      "url": "https://doi.org/10.1007/978-3-031-70068-2_12",
+      "sameAs": "https://doi.org/10.1007/978-3-031-70068-2_12",
       "identifier": "https://doi.org/10.1007/978-3-031-70068-2_12",
-      "publication": "Lecture notes in computer science",
+      "publication": "Lecture Notes in Computer Science",
       "codeRepository": "https://github.com/zhichao-lu/llm-eps"
     },
     {
@@ -376,7 +376,8 @@
       "url": "https://arxiv.org/abs/2505.12285",
       "sameAs": "https://arxiv.org/abs/2505.12285",
       "identifier": "https://doi.org/10.48550/arxiv.2505.12285",
-      "publication": "International Conference on Learning Representations"
+      "publication": "International Conference on Learning Representations",
+      "codeRepository": "https://github.com/whxru/CALM"
     },
     {
       "@type": "ScholarlyArticle",
@@ -503,8 +504,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 808
       },
-      "url": "https://arxiv.org/abs/2501.04227",
-      "sameAs": "https://arxiv.org/abs/2501.04227",
+      "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
+      "sameAs": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
       "identifier": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
       "publication": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
       "codeRepository": "https://github.com/SamuelSchmidgall/AgentLaboratory"
@@ -527,8 +528,8 @@
       },
       "url": "https://arxiv.org/abs/2505.22954",
       "sameAs": "https://arxiv.org/abs/2505.22954",
-      "identifier": "https://doi.org/10.70777/si.v2i3.15063",
-      "publication": "arXiv 2025",
+      "identifier": "arXiv:2505.22954",
+      "publication": "arXiv",
       "codeRepository": "https://github.com/jennyzzt/dgm"
     },
     {
@@ -547,8 +548,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 187
       },
-      "url": "https://arxiv.org/abs/2410.14716",
-      "sameAs": "https://arxiv.org/abs/2410.14716",
+      "url": "https://doi.org/10.1145/3787585",
+      "sameAs": "https://doi.org/10.1145/3787585",
       "identifier": "https://doi.org/10.1145/3787585",
       "publication": "ACM Computing Surveys",
       "codeRepository": "https://github.com/FeiLiu36/LLM4AlgorithmDesign"
@@ -780,6 +781,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-17",
+      "name": "whxru/CALM",
+      "codeRepository": "https://github.com/whxru/CALM",
+      "url": "https://github.com/whxru/CALM",
+      "applicationCategory": "Paper Implementations",
+      "description": "Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 22
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-18",
       "name": "Challenger-XJTU/HiFo-Prompt",
       "codeRepository": "https://github.com/Challenger-XJTU/HiFo-Prompt",
       "url": "https://github.com/Challenger-XJTU/HiFo-Prompt",
@@ -793,7 +808,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-19",
       "name": "zhichao-lu/llm-eps",
       "codeRepository": "https://github.com/zhichao-lu/llm-eps",
       "url": "https://github.com/zhichao-lu/llm-eps",
@@ -807,7 +822,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-20",
       "name": "olliepro/LeanMMBound",
       "codeRepository": "https://github.com/olliepro/LeanMMBound",
       "url": "https://github.com/olliepro/LeanMMBound",
@@ -821,7 +836,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-20",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-21",
       "name": "hacklesequine-0a/spine",
       "codeRepository": "https://github.com/hacklesequine-0a/spine",
       "url": "https://github.com/hacklesequine-0a/spine",

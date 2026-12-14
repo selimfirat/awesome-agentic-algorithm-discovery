@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-agentic-algorithm-discovery" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery/feed.xml</id>
-  <updated>2026-12-14T06:07:00Z</updated>
+  <updated>2026-12-14T06:27:28Z</updated>
   <entry>
     <title>GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning</title>
     <link href="https://arxiv.org/abs/2507.19457" rel="alternate"/>
@@ -39,7 +39,7 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2505.12285</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation. Venue: International Conference on Learning Representations (2026) | Citations: 54</summary>
+    <summary>Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation. Venue: International Conference on Learning Representations (2026) | Citations: 54 | Code: https://github.com/whxru/CALM</summary>
     <author><name>Huang, Ziyao, Weiwei Wu, Kui Wu, Wang, Jianping, Wei‐Bin Lee</name></author>
   </entry>
   <entry>
@@ -89,11 +89,11 @@
   </entry>
   <entry>
     <title>Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents</title>
-    <link href="https://doi.org/10.70777/si.v2i3.15063" rel="alternate"/>
+    <link href="https://arxiv.org/abs/2505.22954" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2505.22954</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Self-Improving Agent Architectures &amp; Surveys"/>
-    <summary>Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks. Venue: arXiv 2025 (2025) | Citations: 585 | Code: https://github.com/jennyzzt/dgm</summary>
+    <summary>Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks. Venue: arXiv (2025) | Citations: 585 | Code: https://github.com/jennyzzt/dgm</summary>
     <author><name>Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange, Jeff Clune</name></author>
   </entry>
   <entry>
@@ -165,7 +165,7 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2402.01145</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization. Venue: neural information processing systems (2024) | Citations: 609 | Code: https://github.com/ai4co/reevo</summary>
+    <summary>Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization. Venue: Advances in Neural Information Processing Systems (2024) | Citations: 609 | Code: https://github.com/ai4co/reevo</summary>
     <author><name>Haoran Ye, Jiarui Wang, Zhiguang Cao, Federico Berto, Chuanbo Hua et al.</name></author>
   </entry>
   <entry>
@@ -183,7 +183,7 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2407.10873</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks. Venue: Lecture notes in computer science (2024) | Citations: 77 | Code: https://github.com/zhichao-lu/llm-eps</summary>
+    <summary>Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks. Venue: Lecture Notes in Computer Science (2024) | Citations: 77 | Code: https://github.com/zhichao-lu/llm-eps</summary>
     <author><name>Rui Zhang, Fei Liu, Xi Lin, Zhenkun Wang, Zhichao Lu et al.</name></author>
   </entry>
   <entry>
