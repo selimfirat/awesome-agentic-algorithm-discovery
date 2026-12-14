@@ -1,8 +1,8 @@
 # Awesome Agentic Algorithm Discovery (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-agentic-algorithm-discovery
-Last Updated: 2026-12-13
-Counts: 12 papers, 9 open-source repositories
+Last Updated: 2026-12-14
+Counts: 12 papers, 13 open-source repositories
 Topics: algorithm-discovery, program-search, evolutionary-algorithms, llm-agents, hyper-heuristics, alphaevolve, funsearch, openevolve, automated-algorithm-design, awesome-list, machine-learning, research-papers, llms-txt
 
 Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery.
@@ -19,6 +19,7 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2025 | Venue: arXiv | Citations: 1930 | arXiv: 2506.13131 | DOI: 10.48550/arxiv.2506.13131
 - Paper URL: https://arxiv.org/abs/2506.13131
 - PDF URL: https://arxiv.org/pdf/2506.13131
+- Code URL: https://github.com/google-deepmind/alphaevolve_results
 - Summary: Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 
 ### Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research
@@ -32,6 +33,7 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2026 | Venue: arXiv | Citations: 26 | arXiv: 2608.16884 | DOI: 10.48550/arxiv.2608.16884
 - Paper URL: https://arxiv.org/abs/2608.16884
 - PDF URL: https://arxiv.org/pdf/2608.16884
+- Code URL: https://github.com/olliepro/LeanMMBound
 - Summary: Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.
 
 ## LLM-Driven Heuristic & Metaheuristic Design
@@ -61,12 +63,14 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2025 | Venue: International Conference on Machine Learning | Citations: 175 | arXiv: 2501.08603 | DOI: 10.48550/arxiv.2501.08603
 - Paper URL: https://arxiv.org/abs/2501.08603
 - PDF URL: https://arxiv.org/pdf/2501.08603
+- Code URL: https://github.com/XuzhaoLi/ro-arxiv-daily
 - Summary: Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
 
 ### FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch
 - Year: 2025 | Venue: International Conference on Machine Learning | Citations: 37 | arXiv: 2406.04824 | DOI: 10.48550/arxiv.2406.04824
 - Paper URL: https://arxiv.org/abs/2406.04824
 - PDF URL: https://arxiv.org/pdf/2406.04824
+- Code URL: https://github.com/theneao/CV-SAR-Seg-arxiv-daily
 - Summary: Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.
 
 ## Self-Improving Agent Architectures & Surveys
@@ -101,8 +105,12 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - FeiLiu36/LLM4AlgorithmDesign (FeiLiu36/LLM4AlgorithmDesign) | Stars: 415 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/LLM4AlgorithmDesign | Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
 - FeiLiu36/EoH (FeiLiu36/EoH) | Stars: 385 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/EoH | Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
 - ai4co/reevo (ai4co/reevo) | Stars: 313 | Category: Paper Implementations | URL: https://github.com/ai4co/reevo | Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
+- google-deepmind/alphaevolve_results (google-deepmind/alphaevolve_results) | Stars: 312 | Category: Paper Implementations | URL: https://github.com/google-deepmind/alphaevolve_results | Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 - liugangcode/deepevolve (liugangcode/deepevolve) | Stars: 147 | Category: Paper Implementations | URL: https://github.com/liugangcode/deepevolve | Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
 - XAI-liacs/LLaMEA (XAI-liacs/LLaMEA) | Stars: 138 | Category: Paper Implementations | URL: https://github.com/XAI-liacs/LLaMEA | Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
+- XuzhaoLi/ro-arxiv-daily (XuzhaoLi/ro-arxiv-daily) | Stars: 36 | Category: Paper Implementations | URL: https://github.com/XuzhaoLi/ro-arxiv-daily | Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.
+- theneao/CV-SAR-Seg-arxiv-daily (theneao/CV-SAR-Seg-arxiv-daily) | Stars: 4 | Category: Paper Implementations | URL: https://github.com/theneao/CV-SAR-Seg-arxiv-daily | Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.
+- olliepro/LeanMMBound (olliepro/LeanMMBound) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/olliepro/LeanMMBound | Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.
 
 ## Frequently Asked Questions
 

@@ -77,6 +77,17 @@
     "description": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization."
   },
   {
+    "slug": "google-deepmind/alphaevolve_results",
+    "url": "https://github.com/google-deepmind/alphaevolve_results",
+    "stars": 312,
+    "stars_human": "312",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2506.13131",
+    "paper_name": "AlphaEvolve",
+    "paper_url": "https://arxiv.org/abs/2506.13131",
+    "description": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization."
+  },
+  {
     "slug": "liugangcode/deepevolve",
     "url": "https://github.com/liugangcode/deepevolve",
     "stars": 147,
@@ -97,5 +108,38 @@
     "paper_name": "LLaMEA",
     "paper_url": "https://arxiv.org/abs/2405.20132",
     "description": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks."
+  },
+  {
+    "slug": "XuzhaoLi/ro-arxiv-daily",
+    "url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
+    "stars": 36,
+    "stars_human": "36",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2501.08603",
+    "paper_name": "MCTS-AHD",
+    "paper_url": "https://arxiv.org/abs/2501.08603",
+    "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
+  },
+  {
+    "slug": "theneao/CV-SAR-Seg-arxiv-daily",
+    "url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
+    "stars": 4,
+    "stars_human": "4",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2406.04824",
+    "paper_name": "FunBO",
+    "paper_url": "https://arxiv.org/abs/2406.04824",
+    "description": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks."
+  },
+  {
+    "slug": "olliepro/LeanMMBound",
+    "url": "https://github.com/olliepro/LeanMMBound",
+    "stars": 1,
+    "stars_human": "1",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2608.16884",
+    "paper_name": "AlphaEvolve-MM",
+    "paper_url": "https://arxiv.org/abs/2608.16884",
+    "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent."
   }
 ]

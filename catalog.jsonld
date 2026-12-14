@@ -7,7 +7,7 @@
       "name": "Awesome Agentic Algorithm Discovery",
       "description": "Curated, weekly-updated list of papers and open-source repos on agentic and evolutionary algorithm discovery (AlphaEvolve, FunSearch, EoH, ReEvo, LLaMEA, OpenEvolve, DGM).",
       "url": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "algorithm-discovery",
@@ -134,7 +134,8 @@
       "url": "https://arxiv.org/abs/2506.13131",
       "sameAs": "https://arxiv.org/abs/2506.13131",
       "identifier": "https://doi.org/10.48550/arxiv.2506.13131",
-      "publication": "arXiv"
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/google-deepmind/alphaevolve_results"
     },
     {
       "@type": "ScholarlyArticle",
@@ -177,7 +178,8 @@
       "url": "https://arxiv.org/abs/2608.16884",
       "sameAs": "https://arxiv.org/abs/2608.16884",
       "identifier": "https://doi.org/10.48550/arxiv.2608.16884",
-      "publication": "arXiv"
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/olliepro/LeanMMBound"
     },
     {
       "@type": "ScholarlyArticle",
@@ -264,7 +266,8 @@
       "url": "https://arxiv.org/abs/2501.08603",
       "sameAs": "https://arxiv.org/abs/2501.08603",
       "identifier": "https://doi.org/10.48550/arxiv.2501.08603",
-      "publication": "International Conference on Machine Learning"
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/XuzhaoLi/ro-arxiv-daily"
     },
     {
       "@type": "ScholarlyArticle",
@@ -285,7 +288,8 @@
       "url": "https://arxiv.org/abs/2406.04824",
       "sameAs": "https://arxiv.org/abs/2406.04824",
       "identifier": "https://doi.org/10.48550/arxiv.2406.04824",
-      "publication": "International Conference on Machine Learning"
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily"
     },
     {
       "@type": "ScholarlyArticle",
@@ -454,6 +458,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-8",
+      "name": "google-deepmind/alphaevolve_results",
+      "codeRepository": "https://github.com/google-deepmind/alphaevolve_results",
+      "url": "https://github.com/google-deepmind/alphaevolve_results",
+      "applicationCategory": "Paper Implementations",
+      "description": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 312
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-9",
       "name": "liugangcode/deepevolve",
       "codeRepository": "https://github.com/liugangcode/deepevolve",
       "url": "https://github.com/liugangcode/deepevolve",
@@ -467,7 +485,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-10",
       "name": "XAI-liacs/LLaMEA",
       "codeRepository": "https://github.com/XAI-liacs/LLaMEA",
       "url": "https://github.com/XAI-liacs/LLaMEA",
@@ -477,6 +495,48 @@
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
         "userInteractionCount": 138
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-11",
+      "name": "XuzhaoLi/ro-arxiv-daily",
+      "codeRepository": "https://github.com/XuzhaoLi/ro-arxiv-daily",
+      "url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
+      "applicationCategory": "Paper Implementations",
+      "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 36
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-12",
+      "name": "theneao/CV-SAR-Seg-arxiv-daily",
+      "codeRepository": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
+      "url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 4
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-13",
+      "name": "olliepro/LeanMMBound",
+      "codeRepository": "https://github.com/olliepro/LeanMMBound",
+      "url": "https://github.com/olliepro/LeanMMBound",
+      "applicationCategory": "Paper Implementations",
+      "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1
       }
     }
   ]

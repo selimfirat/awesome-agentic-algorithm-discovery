@@ -60,7 +60,7 @@
     "doi": "10.48550/arxiv.2506.13131",
     "url": "https://arxiv.org/abs/2506.13131",
     "pdf_url": "https://arxiv.org/pdf/2506.13131",
-    "code_url": "",
+    "code_url": "https://github.com/google-deepmind/alphaevolve_results",
     "category": "Evolutionary Program Search & Coding Agents",
     "summary": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.",
     "is_core_seed": true
@@ -110,7 +110,7 @@
     "doi": "10.48550/arxiv.2608.16884",
     "url": "https://arxiv.org/abs/2608.16884",
     "pdf_url": "https://arxiv.org/pdf/2608.16884",
-    "code_url": "",
+    "code_url": "https://github.com/olliepro/LeanMMBound",
     "category": "Evolutionary Program Search & Coding Agents",
     "summary": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
     "is_core_seed": true
@@ -204,7 +204,7 @@
     "doi": "10.48550/arxiv.2501.08603",
     "url": "https://arxiv.org/abs/2501.08603",
     "pdf_url": "https://arxiv.org/pdf/2501.08603",
-    "code_url": "",
+    "code_url": "https://github.com/XuzhaoLi/ro-arxiv-daily",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
     "is_core_seed": true
@@ -230,7 +230,7 @@
     "doi": "10.48550/arxiv.2406.04824",
     "url": "https://arxiv.org/abs/2406.04824",
     "pdf_url": "https://arxiv.org/pdf/2406.04824",
-    "code_url": "",
+    "code_url": "https://github.com/theneao/CV-SAR-Seg-arxiv-daily",
     "category": "LLM-Driven Heuristic & Metaheuristic Design",
     "summary": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.",
     "is_core_seed": true

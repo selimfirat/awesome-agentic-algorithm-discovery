@@ -1,6 +1,6 @@
 # Awesome Agentic Algorithm Discovery
 
-> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (12 papers, 9 open-source repositories; updated 2026-12-13).
+> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (12 papers, 13 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -45,6 +45,7 @@ Inclusion criteria:
 - [FeiLiu36/LLM4AlgorithmDesign](https://github.com/FeiLiu36/LLM4AlgorithmDesign) (415 stars, Paper Implementations): Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
 - [FeiLiu36/EoH](https://github.com/FeiLiu36/EoH) (385 stars, Paper Implementations): Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
 - [ai4co/reevo](https://github.com/ai4co/reevo) (313 stars, Paper Implementations): Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
+- [google-deepmind/alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) (312 stars, Paper Implementations): Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 - [liugangcode/deepevolve](https://github.com/liugangcode/deepevolve) (147 stars, Paper Implementations): Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.
 - [XAI-liacs/LLaMEA](https://github.com/XAI-liacs/LLaMEA) (138 stars, Paper Implementations): Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
 
