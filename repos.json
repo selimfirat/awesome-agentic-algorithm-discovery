@@ -24,7 +24,7 @@
   {
     "slug": "gepa-ai/gepa",
     "url": "https://github.com/gepa-ai/gepa",
-    "stars": 7815,
+    "stars": 7816,
     "stars_human": "7.8k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2507.19457",
@@ -132,6 +132,17 @@
     "description": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization."
   },
   {
+    "slug": "google-deepmind/alphaevolve_repository_of_problems",
+    "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems",
+    "stars": 246,
+    "stars_human": "246",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2511.02864",
+    "paper_name": "AlphaEvolve Math Discovery",
+    "paper_url": "https://arxiv.org/abs/2511.02864",
+    "description": "Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems."
+  },
+  {
     "slug": "liugangcode/deepevolve",
     "url": "https://github.com/liugangcode/deepevolve",
     "stars": 147,
@@ -163,6 +174,17 @@
     "paper_name": "MCTS-AHD",
     "paper_url": "https://arxiv.org/abs/2501.08603",
     "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages."
+  },
+  {
+    "slug": "Challenger-XJTU/HiFo-Prompt",
+    "url": "https://github.com/Challenger-XJTU/HiFo-Prompt",
+    "stars": 18,
+    "stars_human": "18",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2508.13333",
+    "paper_name": "HiFo-Prompt",
+    "paper_url": "https://arxiv.org/abs/2508.13333",
+    "description": "Guides LLM heuristic mutation with hindsight summaries of failed evaluations and foresight search directions for combinatorial optimization."
   },
   {
     "slug": "zhichao-lu/llm-eps",

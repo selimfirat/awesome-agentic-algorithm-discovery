@@ -107,6 +107,30 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2511.02864",
+    "short_name": "AlphaEvolve Math Discovery",
+    "title": "Mathematical discovery and exploration can be done at scale",
+    "authors": [
+      "Bogdan Georgiev",
+      "Javier Gómez-Serrano",
+      "Terence Tao",
+      "Adam Zsolt Wagner"
+    ],
+    "year": 2026,
+    "citations": 192,
+    "citations_per_year": 192.0,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "arxiv_id": "2511.02864",
+    "doi": "10.1073/pnas.2536158123",
+    "url": "https://arxiv.org/abs/2511.02864",
+    "pdf_url": "https://arxiv.org/pdf/2511.02864",
+    "code_url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2510.06056",
     "short_name": "AlphaEvolve + Deep Research",
     "title": "Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research",
@@ -315,6 +339,31 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2505.12285",
+    "short_name": "CALM",
+    "title": "CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design",
+    "authors": [
+      "Huang, Ziyao",
+      "Weiwei Wu",
+      "Kui Wu",
+      "Wang, Jianping",
+      "Wei‐Bin Lee"
+    ],
+    "year": 2026,
+    "citations": 54,
+    "citations_per_year": 54.0,
+    "venue": "International Conference on Learning Representations",
+    "arxiv_id": "2505.12285",
+    "doi": "10.48550/arxiv.2505.12285",
+    "url": "https://arxiv.org/abs/2505.12285",
+    "pdf_url": "https://arxiv.org/pdf/2505.12285",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2406.04824",
     "short_name": "FunBO",
     "title": "FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch",
@@ -341,6 +390,31 @@
     "summary": "Applies FunSearch evolutionary program search to discover acquisition functions tailored to Bayesian optimization benchmarks.",
     "date_added": "2026-12-14",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2508.13333",
+    "short_name": "HiFo-Prompt",
+    "title": "HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design",
+    "authors": [
+      "Chentong Chen",
+      "Mengyuan Zhong",
+      "Fan Ye",
+      "Jialong Shi",
+      "Jianyong Sun"
+    ],
+    "year": 2026,
+    "citations": 20,
+    "citations_per_year": 20.0,
+    "venue": "International Conference on Learning Representations",
+    "arxiv_id": "2508.13333",
+    "doi": "10.48550/arxiv.2508.13333",
+    "url": "https://arxiv.org/abs/2508.13333",
+    "pdf_url": "https://arxiv.org/pdf/2508.13333",
+    "code_url": "https://github.com/Challenger-XJTU/HiFo-Prompt",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Guides LLM heuristic mutation with hindsight summaries of failed evaluations and foresight search directions for combinatorial optimization.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
   },
   {
     "key": "arxiv:2502.11422",
