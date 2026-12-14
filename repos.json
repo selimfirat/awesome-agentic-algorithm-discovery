@@ -2,7 +2,7 @@
   {
     "slug": "algorithmicsuperintelligence/openevolve",
     "url": "https://github.com/algorithmicsuperintelligence/openevolve",
-    "stars": 8011,
+    "stars": 8018,
     "stars_human": "8k",
     "category": "Open-Source Discovery Engines",
     "paper_key": null,
@@ -14,7 +14,7 @@
   {
     "slug": "SakanaAI/AI-Scientist",
     "url": "https://github.com/SakanaAI/AI-Scientist",
-    "stars": 15121,
+    "stars": 15125,
     "stars_human": "15.1k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2408.06292",
@@ -26,7 +26,7 @@
   {
     "slug": "gepa-ai/gepa",
     "url": "https://github.com/gepa-ai/gepa",
-    "stars": 7816,
+    "stars": 7830,
     "stars_human": "7.8k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2507.19457",
@@ -38,7 +38,7 @@
   {
     "slug": "SamuelSchmidgall/AgentLaboratory",
     "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
-    "stars": 5965,
+    "stars": 5966,
     "stars_human": "6k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2501.04227",
@@ -50,7 +50,7 @@
   {
     "slug": "jennyzzt/dgm",
     "url": "https://github.com/jennyzzt/dgm",
-    "stars": 2611,
+    "stars": 2619,
     "stars_human": "2.6k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2505.22954",
@@ -74,7 +74,7 @@
   {
     "slug": "google-deepmind/funsearch",
     "url": "https://github.com/google-deepmind/funsearch",
-    "stars": 1164,
+    "stars": 1165,
     "stars_human": "1.2k",
     "category": "Paper Implementations",
     "paper_key": "doi:10.1038/s41586-023-06924-6",
