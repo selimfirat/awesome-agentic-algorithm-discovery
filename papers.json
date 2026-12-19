@@ -18,8 +18,8 @@
       "Alhussein Fawzi"
     ],
     "year": 2023,
-    "citations": 2573,
-    "citations_per_year": 643.2,
+    "citations": 2617,
+    "citations_per_year": 654.2,
     "venue": "Nature",
     "arxiv_id": null,
     "doi": "10.1038/s41586-023-06924-6",
@@ -30,7 +30,7 @@
     "summary": "Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 44
   },
   {
     "key": "arxiv:2506.13131",
@@ -43,7 +43,7 @@
       "Emilien Dupont",
       "Po-Sen Huang",
       "Adam Zsolt Wagner",
-      "S. Shirobokov",
+      "Sergey Shirobokov",
       "Borislav M. Kozlovskii",
       "Francisco J. R. Ruiz",
       "Abbas Mehrabian",
@@ -57,8 +57,8 @@
       "Matej Balog"
     ],
     "year": 2025,
-    "citations": 1935,
-    "citations_per_year": 967.5,
+    "citations": 1977,
+    "citations_per_year": 988.5,
     "venue": "arXiv",
     "arxiv_id": "2506.13131",
     "doi": "10.48550/arxiv.2506.13131",
@@ -69,7 +69,7 @@
     "summary": "Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 42
   },
   {
     "key": "arxiv:2507.19457",
@@ -86,7 +86,7 @@
       "Herumb Shandilya",
       "Michael J. Ryan",
       "Meng Jiang",
-      "Christopher E. Potts",
+      "Christopher Potts",
       "Koushik Sen",
       "Alexandros G. Dimakis",
       "Ion Gabriel Stoica",
@@ -95,8 +95,8 @@
       "Omar Khattab"
     ],
     "year": 2026,
-    "citations": 899,
-    "citations_per_year": 899.0,
+    "citations": 933,
+    "citations_per_year": 933.0,
     "venue": "International Conference on Learning Representations",
     "arxiv_id": "2507.19457",
     "doi": "10.48550/arxiv.2507.19457",
@@ -107,7 +107,7 @@
     "summary": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 34
   },
   {
     "key": "arxiv:2511.02864",
@@ -120,8 +120,8 @@
       "Adam Zsolt Wagner"
     ],
     "year": 2026,
-    "citations": 192,
-    "citations_per_year": 192.0,
+    "citations": 203,
+    "citations_per_year": 203.0,
     "venue": "Proceedings of the National Academy of Sciences",
     "arxiv_id": "2511.02864",
     "doi": "10.1073/pnas.2536158123",
@@ -132,7 +132,7 @@
     "summary": "Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems.",
     "date_added": "2026-12-14",
     "is_core_seed": false,
-    "citation_delta": 0
+    "citation_delta": 11
   },
   {
     "key": "arxiv:2510.06056",
@@ -176,8 +176,8 @@
       "Matej Balog"
     ],
     "year": 2026,
-    "citations": 26,
-    "citations_per_year": 26.0,
+    "citations": 28,
+    "citations_per_year": 28.0,
     "venue": "arXiv",
     "arxiv_id": "2608.16884",
     "doi": "10.48550/arxiv.2608.16884",
@@ -188,6 +188,258 @@
     "summary": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
+    "citation_delta": 2
+  },
+  {
+    "key": "arxiv:2605.15221",
+    "short_name": "Harness Engineering",
+    "title": "Effective Harness Engineering for Algorithm Discovery with Coding Agents",
+    "authors": [
+      "Yoichi Ishibashi",
+      "Taro Yano",
+      "Masafumi Oyamada"
+    ],
+    "year": 2026,
+    "citations": 12,
+    "citations_per_year": 12.0,
+    "venue": "arXiv",
+    "arxiv_id": "2605.15221",
+    "doi": "10.48550/arxiv.2605.15221",
+    "url": "https://arxiv.org/abs/2605.15221",
+    "pdf_url": "https://arxiv.org/pdf/2605.15221",
+    "code_url": "https://github.com/algorithmicsuperintelligence/openevolve",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Analyzes how evaluation harnesses, feedback loops, and execution sandboxes shape discovery success for LLM coding agents beyond raw model capability.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.36618",
+    "short_name": "Dream-COP",
+    "title": "Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World",
+    "authors": [
+      "Kuan Xu",
+      "Jianming Wang",
+      "Ni Zhang",
+      "Yaoxin Wu",
+      "Yong Wang",
+      "Zhiguang Cao"
+    ],
+    "year": 2026,
+    "citations": 7,
+    "citations_per_year": 7.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.36618",
+    "doi": "10.48550/arxiv.2610.36618",
+    "url": "https://arxiv.org/abs/2610.36618",
+    "pdf_url": "https://arxiv.org/pdf/2610.36618",
+    "code_url": "",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Builds an experience world model to guide LLM-based iterative program generation and evaluation for combinatorial optimization algorithm discovery.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2602.16932",
+    "short_name": "RankEvolve",
+    "title": "RankEvolve: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution",
+    "authors": [
+      "Jinming Nian",
+      "Fangchen Li",
+      "Dae Hoon Park",
+      "Yi Fang"
+    ],
+    "year": 2026,
+    "citations": 6,
+    "citations_per_year": 6.0,
+    "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "arxiv_id": "2602.16932",
+    "doi": "10.1145/3805712.3809962",
+    "url": "https://doi.org/10.1145/3805712.3809962",
+    "pdf_url": "https://arxiv.org/pdf/2602.16932",
+    "code_url": "https://github.com/fangchenli/ranking-evolved",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Applies LLM-driven evolutionary program search to discover novel first-stage lexical retrieval ranking formulas outperforming BM25 and query likelihood baselines.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2603.02787",
+    "short_name": "Code Similarity for AAD",
+    "title": "Rethinking Code Similarity for Automated Algorithm Design with LLMs",
+    "authors": [
+      "Rui Zhang",
+      "Zhichao Lu"
+    ],
+    "year": 2026,
+    "citations": 6,
+    "citations_per_year": 6.0,
+    "venue": "International Conference on Learning Representations",
+    "arxiv_id": "2603.02787",
+    "doi": "10.48550/arxiv.2603.02787",
+    "url": "https://arxiv.org/abs/2603.02787",
+    "pdf_url": "https://arxiv.org/pdf/2603.02787",
+    "code_url": "https://github.com/RayZhhh/behavesim",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Examines structural and behavioral code similarity metrics used to preserve diversity during LLM-based automated algorithm design.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2609.15820",
+    "short_name": "AlgoEvo",
+    "title": "AlgoEvo: Self-Evolving Agentic Search for Automated Algorithm Discovery",
+    "authors": [
+      "Junhao Qiu",
+      "Qinglong Hu",
+      "Ji Cheng",
+      "Xialiang Tong",
+      "Liyong Lin",
+      "Qingfu Zhang"
+    ],
+    "year": 2026,
+    "citations": 4,
+    "citations_per_year": 4.0,
+    "venue": "arXiv",
+    "arxiv_id": "2609.15820",
+    "doi": "10.48550/arxiv.2609.15820",
+    "url": "https://arxiv.org/abs/2609.15820",
+    "pdf_url": "https://arxiv.org/pdf/2609.15820",
+    "code_url": "",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Replaces rigid evolutionary search pipelines with a self-evolving agentic controller that adapts exploration and variation strategies during algorithm discovery.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2604.01210",
+    "short_name": "CliffSearch",
+    "title": "CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
+    "authors": [
+      "Youssef Mroueh",
+      "Carlos Andre Guerra Fonseca",
+      "Brian M. Belgodere",
+      "David Daniel Cox"
+    ],
+    "year": 2026,
+    "citations": 4,
+    "citations_per_year": 4.0,
+    "venue": "arXiv",
+    "arxiv_id": "2604.01210",
+    "doi": "10.48550/arxiv.2604.01210",
+    "url": "https://arxiv.org/abs/2604.01210",
+    "pdf_url": "https://arxiv.org/pdf/2604.01210",
+    "code_url": "",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Co-evolves theoretical hypotheses and executable algorithm implementations iteratively through structured stress-testing for scientific discovery.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.31326",
+    "short_name": "AgenticEvolve",
+    "title": "AgenticEvolve: Evolutionary Program Search with Persistent Language Model Agents that Design and Run Experiments",
+    "authors": [
+      "Ze-Yu Peng",
+      "Qing-Yu Lan",
+      "Zhan-He Wang",
+      "Jun Zhang",
+      "Yun-Song Piao"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.31326",
+    "doi": "10.48550/arxiv.2610.31326",
+    "url": "https://arxiv.org/abs/2610.31326",
+    "pdf_url": "https://arxiv.org/pdf/2610.31326",
+    "code_url": "https://github.com/pengzy-cosmo/AgenticEvolve",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Augments evolutionary program search with persistent coding agents that maintain memory, design diagnostic experiments, and execute iterative code refinements.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2607.28268",
+    "short_name": "Constraint Reformulation",
+    "title": "LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency",
+    "authors": [
+      "Kostis Michailidis",
+      "Dimosthenis C. Tsouros",
+      "Nguyen Dang",
+      "Tias Guns"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "arXiv",
+    "arxiv_id": "2607.28268",
+    "doi": "10.48550/arxiv.2607.28268",
+    "url": "https://arxiv.org/abs/2607.28268",
+    "pdf_url": "https://arxiv.org/pdf/2607.28268",
+    "code_url": "https://github.com/ML-KULeuven/CP-reform",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Uses LLM-guided evolutionary search to reformulate declarative constraint models automatically and accelerate downstream combinatorial solver runtime.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2612.04951",
+    "short_name": "Economics of Program Search",
+    "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+    "authors": [
+      "Tuyen Tran",
+      "Raffay Hamid"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "arXiv",
+    "arxiv_id": "2612.04951",
+    "doi": "10.48550/arxiv.2612.04951",
+    "url": "https://arxiv.org/abs/2612.04951",
+    "pdf_url": "https://arxiv.org/pdf/2612.04951",
+    "code_url": "https://github.com/Evaristesgun/Variatio",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2612.11438",
+    "short_name": "LLM-OpBench",
+    "title": "LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design",
+    "authors": [
+      "Iryna Kovalchyk",
+      "Koen Simonides",
+      "Thiago Rios",
+      "Thomas H.W. Bäck",
+      "Anna V. Kononova",
+      "Bas van Stein"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2612.11438",
+    "doi": "10.48550/arxiv.2612.11438",
+    "url": "https://arxiv.org/abs/2612.11438",
+    "pdf_url": "https://arxiv.org/pdf/2612.11438",
+    "code_url": "",
+    "category": "Evolutionary Program Search & Coding Agents",
+    "summary": "Provides a benchmark and selection procedure for evaluating prompt-based variation operators inside evolutionary algorithm discovery loops.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
     "citation_delta": 0
   },
   {
@@ -205,8 +457,8 @@
       "Qingfu Zhang"
     ],
     "year": 2024,
-    "citations": 639,
-    "citations_per_year": 213.0,
+    "citations": 646,
+    "citations_per_year": 215.3,
     "venue": "International Conference on Machine Learning",
     "arxiv_id": "2401.02051",
     "doi": "10.48550/arxiv.2401.02051",
@@ -217,7 +469,7 @@
     "summary": "Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 7
   },
   {
     "key": "arxiv:2402.01145",
@@ -234,8 +486,8 @@
       "Guojie Song"
     ],
     "year": 2024,
-    "citations": 609,
-    "citations_per_year": 203.0,
+    "citations": 616,
+    "citations_per_year": 205.3,
     "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "2402.01145",
     "doi": "10.52202/079017-1381",
@@ -246,7 +498,7 @@
     "summary": "Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 7
   },
   {
     "key": "arxiv:2405.20132",
@@ -254,11 +506,11 @@
     "title": "LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics",
     "authors": [
       "Bas van Stein",
-      "Thomas Bäck"
+      "Thomas H.W. Bäck"
     ],
     "year": 2024,
-    "citations": 323,
-    "citations_per_year": 107.7,
+    "citations": 324,
+    "citations_per_year": 108.0,
     "venue": "IEEE Transactions on Evolutionary Computation",
     "arxiv_id": "2405.20132",
     "doi": "10.1109/tevc.2024.3497793",
@@ -269,7 +521,7 @@
     "summary": "Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2501.08603",
@@ -282,8 +534,8 @@
       "Bryan Hooi"
     ],
     "year": 2025,
-    "citations": 175,
-    "citations_per_year": 87.5,
+    "citations": 176,
+    "citations_per_year": 88.0,
     "venue": "International Conference on Machine Learning",
     "arxiv_id": "2501.08603",
     "doi": "10.48550/arxiv.2501.08603",
@@ -294,7 +546,7 @@
     "summary": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2409.16867",
@@ -309,8 +561,8 @@
       "Qingfu Zhang"
     ],
     "year": 2025,
-    "citations": 140,
-    "citations_per_year": 70.0,
+    "citations": 141,
+    "citations_per_year": 70.5,
     "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
     "arxiv_id": "2409.16867",
     "doi": "10.1609/aaai.v39i25.34922",
@@ -321,7 +573,7 @@
     "summary": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2407.10873",
@@ -330,7 +582,7 @@
     "authors": [
       "Rui Zhang",
       "Fei Liu",
-      "Xi Lin",
+      "Xi Victoria Lin",
       "Zhenkun Wang",
       "Zhichao Lu",
       "Qingfu Zhang"
@@ -351,6 +603,30 @@
     "citation_delta": 0
   },
   {
+    "key": "arxiv:2410.16309",
+    "short_name": "LLaMEA-HPO",
+    "title": "In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics",
+    "authors": [
+      "Bas van Stein",
+      "Diederick Vermetten",
+      "Thomas H.W. Bäck"
+    ],
+    "year": 2026,
+    "citations": 73,
+    "citations_per_year": 73.0,
+    "venue": "ACM Transactions on Evolutionary Learning and Optimization",
+    "arxiv_id": "2410.16309",
+    "doi": "10.1145/3731567",
+    "url": "https://doi.org/10.1145/3731567",
+    "pdf_url": "https://arxiv.org/pdf/2410.16309",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Integrates in-the-loop hyper-parameter optimization into LLaMEA so LLMs focus on structural algorithm innovation rather than numerical parameter tuning.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:2505.12285",
     "short_name": "CALM",
     "title": "CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design",
@@ -362,8 +638,8 @@
       "Wei‐Bin Lee"
     ],
     "year": 2026,
-    "citations": 54,
-    "citations_per_year": 54.0,
+    "citations": 55,
+    "citations_per_year": 55.0,
     "venue": "International Conference on Learning Representations",
     "arxiv_id": "2505.12285",
     "doi": "10.48550/arxiv.2505.12285",
@@ -374,7 +650,7 @@
     "summary": "Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation.",
     "date_added": "2026-12-14",
     "is_core_seed": false,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2406.04824",
@@ -441,8 +717,8 @@
       "Chaoxu Mu"
     ],
     "year": 2025,
-    "citations": 19,
-    "citations_per_year": 9.5,
+    "citations": 20,
+    "citations_per_year": 10.0,
     "venue": "arXiv",
     "arxiv_id": "2502.11422",
     "doi": "10.48550/arxiv.2502.11422",
@@ -453,6 +729,321 @@
     "summary": "Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
+    "citation_delta": 1
+  },
+  {
+    "key": "arxiv:2505.21034",
+    "short_name": "LLaMEA-BO",
+    "title": "LLaMEA-BO: A Large Language Model Evolutionary Algorithm for Automatically Generating Bayesian Optimization Algorithms",
+    "authors": [
+      "Wenhu Li",
+      "Bas van Stein",
+      "Thomas H.W. Bäck",
+      "Elena Raponi"
+    ],
+    "year": 2026,
+    "citations": 19,
+    "citations_per_year": 19.0,
+    "venue": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "arxiv_id": "2505.21034",
+    "doi": "10.1145/3795095.3805059",
+    "url": "https://doi.org/10.1145/3795095.3805059",
+    "pdf_url": "https://arxiv.org/pdf/2505.21034",
+    "code_url": "https://github.com/Ewendawi/LLaMEA-BO",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Extends LLaMEA to automatically synthesize and evolve complete Bayesian optimization algorithms for expensive black-box optimization problems.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2507.03605",
+    "short_name": "Behaviour Space Analysis",
+    "title": "Behaviour Space Analysis of LLM-Driven Meta-Heuristic Discovery",
+    "authors": [
+      "Bas van Stein",
+      "Haoran Yin",
+      "Anna V. Kononova",
+      "Thomas H.W. Bäck",
+      "Gabriela Ochoa"
+    ],
+    "year": 2026,
+    "citations": 12,
+    "citations_per_year": 12.0,
+    "venue": "Communications in computer and information science",
+    "arxiv_id": "2507.03605",
+    "doi": "10.1007/978-3-032-15635-8_23",
+    "url": "https://doi.org/10.1007/978-3-032-15635-8_23",
+    "pdf_url": "https://arxiv.org/pdf/2507.03605",
+    "code_url": "https://github.com/XAI-liacs/LLaMEA",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Maps the behavioral diversity of metaheuristic optimization algorithms generated by LLM-driven evolutionary frameworks across black-box benchmarks.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2507.20541",
+    "short_name": "MeLA",
+    "title": "MeLA: A metacognitive LLM-driven architecture for automatic heuristic design",
+    "authors": [
+      "Zishang Qiu",
+      "Xinan Chen",
+      "Long Chen",
+      "Wenjie Yi",
+      "Ruibin Bai"
+    ],
+    "year": 2026,
+    "citations": 6,
+    "citations_per_year": 6.0,
+    "venue": "Expert Systems with Applications",
+    "arxiv_id": "2507.20541",
+    "doi": "10.1016/j.eswa.2026.133022",
+    "url": "https://doi.org/10.1016/j.eswa.2026.133022",
+    "pdf_url": "https://arxiv.org/pdf/2507.20541",
+    "code_url": "https://github.com/Qzs1335/MeLA",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Adds a metacognitive planning and reflection layer above evolutionary code generation to steer LLM-driven automatic heuristic design.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2607.11358",
+    "short_name": "RefineEvo",
+    "title": "RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience",
+    "authors": [
+      "Yang Wu",
+      "Junran Pan",
+      "Yifan Zhang",
+      "Ning Xu",
+      "Fanshuo Zeng",
+      "Jian Cheng"
+    ],
+    "year": 2026,
+    "citations": 5,
+    "citations_per_year": 5.0,
+    "venue": "International Conference on Machine Learning",
+    "arxiv_id": "2607.11358",
+    "doi": "10.48550/arxiv.2607.11358",
+    "url": "https://arxiv.org/abs/2607.11358",
+    "pdf_url": "https://arxiv.org/pdf/2607.11358",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Combines planning-guided variation with bidirectional positive and negative search experience to evolve combinatorial optimization heuristics.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2608.03636",
+    "short_name": "MuEvo",
+    "title": "MuEvo: LLM-Driven Evolution of Multi-Heuristic Ensemble",
+    "authors": [
+      "Haoze Lv",
+      "Ning Lu",
+      "Shengcai Liu",
+      "Shaofeng Zhang",
+      "Ke Tang"
+    ],
+    "year": 2026,
+    "citations": 4,
+    "citations_per_year": 4.0,
+    "venue": "arXiv",
+    "arxiv_id": "2608.03636",
+    "doi": "10.48550/arxiv.2608.03636",
+    "url": "https://arxiv.org/abs/2608.03636",
+    "pdf_url": "https://arxiv.org/pdf/2608.03636",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Evolves complementary ensembles of multiple heuristics jointly rather than optimizing a single standalone heuristic for combinatorial optimization.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.31048",
+    "short_name": "Directing to Diversify",
+    "title": "Directing to Diversify: Multi-Directional Search for Automatic Heuristic Design",
+    "authors": [
+      "Jianghan Zhu",
+      "Jianan Zhou",
+      "Fei Liu",
+      "Ni Zhang",
+      "Yaoxin Wu",
+      "Zhuoyi Lin",
+      "Zhiguang Cao"
+    ],
+    "year": 2026,
+    "citations": 3,
+    "citations_per_year": 3.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.31048",
+    "doi": "10.48550/arxiv.2610.31048",
+    "url": "https://arxiv.org/abs/2610.31048",
+    "pdf_url": "https://arxiv.org/pdf/2610.31048",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Uses multi-directional guidance during evolutionary search to maintain population diversity and escape local optima in automatic heuristic design.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2601.22896",
+    "short_name": "Game-Theoretic Co-Evolution",
+    "title": "Game-Theoretic Co-Evolution for LLM-Based Heuristic Discovery",
+    "authors": [
+      "Xinyi Ke",
+      "Kai Li",
+      "Junliang Xing",
+      "YiFan Zhang",
+      "Jian Cheng"
+    ],
+    "year": 2026,
+    "citations": 3,
+    "citations_per_year": 3.0,
+    "venue": "International Conference on Machine Learning",
+    "arxiv_id": "2601.22896",
+    "doi": "10.48550/arxiv.2601.22896",
+    "url": "https://arxiv.org/abs/2601.22896",
+    "pdf_url": "https://arxiv.org/pdf/2601.22896",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Replaces static benchmark evaluation with game-theoretic co-evolution between generated heuristics and adversarial problem instances.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2609.00023",
+    "short_name": "ES-AHD",
+    "title": "ES-AHD: An Evolution Strategy Framework for Automatic Heuristic Design",
+    "authors": [
+      "Yutao Lai",
+      "Kezhao Lai",
+      "Hai-Lin Liu",
+      "Yuping Wang",
+      "Ping Guo"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "International Conference on Information Science and Technology",
+    "arxiv_id": "2609.00023",
+    "doi": "10.1109/icist71072.2026.11727670",
+    "url": "https://doi.org/10.1109/icist71072.2026.11727670",
+    "pdf_url": "https://arxiv.org/pdf/2609.00023",
+    "code_url": "https://github.com/Mriya0306/ES-AHD",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Integrates evolution strategies into LLM-driven automatic heuristic design to improve sample efficiency over standard genetic prompting loops.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2512.03762",
+    "short_name": "RoCo",
+    "title": "RoCo: Role-Based LLMs Collaboration for Automatic Heuristic Design",
+    "authors": [
+      "Jia-Wei Xu",
+      "Feng-Feng Wei",
+      "Wei–Neng Chen"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "arxiv_id": "2512.03762",
+    "doi": "10.1109/tai.2026.3730656",
+    "url": "https://doi.org/10.1109/tai.2026.3730656",
+    "pdf_url": "https://arxiv.org/pdf/2512.03762",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Assigns specialized proposer, critic, and refiner roles to collaborating LLMs for automated heuristic design on combinatorial optimization tasks.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2605.10634",
+    "short_name": "Teacher-Aware Evolution",
+    "title": "Teacher-Aware Evolution of Heuristic Programs from Learned Optimization Policies",
+    "authors": [
+      "Minyu Chen",
+      "Song Qin",
+      "Ling-I Wu",
+      "Jianxin Xue",
+      "Guoqiang Li"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "NeruIPS 2026",
+    "arxiv_id": "2605.10634",
+    "doi": "10.48550/arxiv.2605.10634",
+    "url": "https://arxiv.org/abs/2605.10634",
+    "pdf_url": "https://arxiv.org/pdf/2605.10634",
+    "code_url": "https://github.com/Minkow/Teacher-Aware-Evolution",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Distills intermediate guidance from learned optimization policies into LLM-driven evolutionary synthesis of executable heuristic programs.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2604.12898",
+    "short_name": "BEAM",
+    "title": "BEAM: Bi-level Memory-adaptive algorithmic evolution for LLM-powered heuristic design",
+    "authors": [
+      "Chuyang Xiang",
+      "Yichen Wei",
+      "Jiale Ma",
+      "Handing Wang",
+      "Junchi Yan"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "Machine Learning for Computational Science and Engineering",
+    "arxiv_id": "2604.12898",
+    "doi": "10.1007/s44379-026-00108-5",
+    "url": "https://doi.org/10.1007/s44379-026-00108-5",
+    "pdf_url": "https://arxiv.org/pdf/2604.12898",
+    "code_url": "",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Maintains bi-level adaptive memory across evolutionary generations to transfer algorithmic patterns in LLM-based hyper-heuristic design.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2609.36303",
+    "short_name": "HeurEvo",
+    "title": "HeurEvo: Agentic Evolution of Hybrid Solver-Augmented Heuristics for Time-Critical Mathematical Optimization",
+    "authors": [
+      "Feijie Wu",
+      "Hugo Barbalho",
+      "Konstantina Mellou",
+      "Marco Molinaro",
+      "Jing Gao",
+      "Ishai Menache",
+      "Zhang, Xinzhi",
+      "Sirui Li"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "arXiv",
+    "arxiv_id": "2609.36303",
+    "doi": "10.48550/arxiv.2609.36303",
+    "url": "https://arxiv.org/abs/2609.36303",
+    "pdf_url": "https://arxiv.org/pdf/2609.36303",
+    "code_url": "https://github.com/SonnyChecksIn/GoCheckYourself-Releases",
+    "category": "LLM-Driven Heuristic & Metaheuristic Design",
+    "summary": "Evolves hybrid heuristics that invoke mathematical optimization solvers inside agentic search loops under strict runtime budgets.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
     "citation_delta": 0
   },
   {
@@ -463,13 +1054,13 @@
       "Chris J. J. Lu",
       "Cong Lu",
       "Robert Tjarko Lange",
-      "Jakob Foerster",
+      "Jakob Nicolaus Foerster",
       "Jeff Clune",
       "David Ha"
     ],
     "year": 2024,
-    "citations": 2137,
-    "citations_per_year": 712.3,
+    "citations": 2170,
+    "citations_per_year": 723.3,
     "venue": "arXiv",
     "arxiv_id": "2408.06292",
     "doi": "10.48550/arxiv.2408.06292",
@@ -480,7 +1071,7 @@
     "summary": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 33
   },
   {
     "key": "arxiv:2408.08435",
@@ -492,8 +1083,8 @@
       "Jeff Clune"
     ],
     "year": 2025,
-    "citations": 967,
-    "citations_per_year": 483.5,
+    "citations": 996,
+    "citations_per_year": 498.0,
     "venue": "International Conference on Learning Representations",
     "arxiv_id": "2408.08435",
     "doi": "10.48550/arxiv.2408.08435",
@@ -504,7 +1095,7 @@
     "summary": "Uses a meta-agent search loop to invent and archive executable agent architectures in code.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 29
   },
   {
     "key": "arxiv:2501.04227",
@@ -523,8 +1114,8 @@
       "Emad Barsoum"
     ],
     "year": 2025,
-    "citations": 808,
-    "citations_per_year": 404.0,
+    "citations": 817,
+    "citations_per_year": 408.5,
     "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
     "arxiv_id": "2501.04227",
     "doi": "10.18653/v1/2025.findings-emnlp.320",
@@ -535,7 +1126,7 @@
     "summary": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 9
   },
   {
     "key": "arxiv:2505.22954",
@@ -549,8 +1140,8 @@
       "Jeff Clune"
     ],
     "year": 2025,
-    "citations": 587,
-    "citations_per_year": 293.5,
+    "citations": 602,
+    "citations_per_year": 301.0,
     "venue": "arXiv",
     "arxiv_id": "2505.22954",
     "doi": null,
@@ -561,7 +1152,7 @@
     "summary": "Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 15
   },
   {
     "key": "arxiv:2410.14716",
@@ -572,7 +1163,7 @@
       "Yiming Yao",
       "Ping Guo",
       "Zhiyuan Yang",
-      "Xi Lin",
+      "Xi Victoria Lin",
       "Zhe Zhao",
       "Xialiang Tong",
       "Kun Mao",
@@ -594,6 +1185,92 @@
     "summary": "Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.33046",
+    "short_name": "Organon",
+    "title": "Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
+    "authors": [
+      "Cheikh Ahmed",
+      "Zhiyu Zhang",
+      "Kun Mao",
+      "Yong Zhang",
+      "Zirui Zhou"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.33046",
+    "doi": "10.48550/arxiv.2610.33046",
+    "url": "https://arxiv.org/abs/2610.33046",
+    "pdf_url": "https://arxiv.org/pdf/2610.33046",
+    "code_url": "https://github.com/cheikh025/Organon",
+    "category": "Self-Improving Agent Architectures & Surveys",
+    "summary": "Moves beyond fixed evolutionary loops by enabling agents to recursively revise their own research methodologies and search procedures during discovery.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.29303",
+    "short_name": "ExpEvolve",
+    "title": "ExpEvolve: Structuring and Reusing Experience for Open-Ended Discovery",
+    "authors": [
+      "Yongqiang Chen",
+      "Chenxi Liu",
+      "Deyu Zou",
+      "Zhenhao Chen",
+      "Tongliang Liu",
+      "Bo Han",
+      "Kun Zhang"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.29303",
+    "doi": "10.66977/xsci.2611.0004",
+    "url": "https://doi.org/10.66977/xsci.2611.0004",
+    "pdf_url": "https://arxiv.org/pdf/2610.29303",
+    "code_url": "",
+    "category": "Self-Improving Agent Architectures & Surveys",
+    "summary": "Structures past evolutionary trials into reusable experience records to accelerate open-ended scientific discovery by LLM coding agents.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2611.23068",
+    "short_name": "The Resolution Hypothesis",
+    "title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+    "authors": [
+      "Yuanhao Zeng",
+      "Shaocheng Lan",
+      "Ao Lu",
+      "Kuang Yan",
+      "Heng Lin",
+      "Xinang Xu",
+      "Yuan Luo",
+      "Yueting Wang",
+      "Yexin Li",
+      "善若",
+      "Kan Ren"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "arXiv",
+    "arxiv_id": "2611.23068",
+    "doi": "10.48550/arxiv.2611.23068",
+    "url": "https://arxiv.org/abs/2611.23068",
+    "pdf_url": "https://arxiv.org/pdf/2611.23068",
+    "code_url": "https://github.com/liujin99/rsi-insights",
+    "category": "Self-Improving Agent Architectures & Surveys",
+    "summary": "Shows that reliable improvement detection, rather than candidate proposal diversity alone, is the primary bottleneck in iterative agent evolution.",
+    "date_added": "2026-12-19",
+    "is_core_seed": false,
     "citation_delta": 0
   }
 ]

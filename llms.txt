@@ -1,6 +1,6 @@
 # Awesome Agentic Algorithm Discovery
 
-> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (21 papers, 21 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery. Maintained at https://github.com/selimfirat/awesome-agentic-algorithm-discovery (47 papers, 33 open-source repositories; updated 2026-12-19).
 
 ## Machine-Readable Endpoints
 
@@ -14,9 +14,9 @@
 
 ## Taxonomy & Scope
 
-- **Evolutionary Program Search & Coding Agents**: 6 papers
-- **LLM-Driven Heuristic & Metaheuristic Design**: 10 papers
-- **Self-Improving Agent Architectures & Surveys**: 5 papers
+- **Evolutionary Program Search & Coding Agents**: 16 papers
+- **LLM-Driven Heuristic & Metaheuristic Design**: 23 papers
+- **Self-Improving Agent Architectures & Surveys**: 8 papers
 
 Inclusion criteria:
 - Evolutionary program search with LLMs guided by automated evaluators (FunSearch, AlphaEvolve, OpenEvolve)
@@ -26,28 +26,28 @@ Inclusion criteria:
 
 ## Highest-Cited Papers
 
-- [Mathematical discoveries from program search with large language models](https://doi.org/10.1038/s41586-023-06924-6) (2023, Nature, 2573 citations): Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.
-- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) (2024, arXiv, 2137 citations): Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
-- [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) (2025, arXiv, 1935 citations): Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
-- [Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435) (2025, International Conference on Learning Representations, 967 citations): Uses a meta-agent search loop to invent and archive executable agent architectures in code.
-- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) (2026, International Conference on Learning Representations, 899 citations): Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
-- [Agent Laboratory: Using LLM Agents as Research Assistants](https://doi.org/10.18653/v1/2025.findings-emnlp.320) (2025, Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP), 808 citations): Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
-- [Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model](https://arxiv.org/abs/2401.02051) (2024, International Conference on Machine Learning, 639 citations): Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
-- [ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution](https://doi.org/10.52202/079017-1381) (2024, Advances in Neural Information Processing Systems, 609 citations): Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
-- [Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) (2025, arXiv, 587 citations): Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.
-- [LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics](https://doi.org/10.1109/tevc.2024.3497793) (2024, IEEE Transactions on Evolutionary Computation, 323 citations): Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
+- [Mathematical discoveries from program search with large language models](https://doi.org/10.1038/s41586-023-06924-6) (2023, Nature, 2617 citations): Pairs a pretrained LLM with an island-based evolutionary program database and deterministic evaluator to discover new cap-set and bin-packing constructions.
+- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) (2024, arXiv, 2170 citations): Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
+- [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) (2025, arXiv, 1977 citations): Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
+- [Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435) (2025, International Conference on Learning Representations, 996 citations): Uses a meta-agent search loop to invent and archive executable agent architectures in code.
+- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) (2026, International Conference on Learning Representations, 933 citations): Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
+- [Agent Laboratory: Using LLM Agents as Research Assistants](https://doi.org/10.18653/v1/2025.findings-emnlp.320) (2025, Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP), 817 citations): Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
+- [Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model](https://arxiv.org/abs/2401.02051) (2024, International Conference on Machine Learning, 646 citations): Co-evolves natural-language algorithm thoughts and executable code simultaneously to synthesize combinatorial optimization heuristics.
+- [ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution](https://doi.org/10.52202/079017-1381) (2024, Advances in Neural Information Processing Systems, 616 citations): Introduces short- and long-term verbal reflection inside an evolutionary hyper-heuristic loop for combinatorial optimization.
+- [Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) (2025, arXiv, 602 citations): Maintains an open-ended archive of self-modifying coding agents validated empirically on software engineering benchmarks.
+- [LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics](https://doi.org/10.1109/tevc.2024.3497793) (2024, IEEE Transactions on Evolutionary Computation, 324 citations): Generates and iteratively mutates complete black-box optimization metaheuristics evaluated on BBOB benchmarks.
 
 ## Top Open-Source Repositories
 
-- [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) (15125 stars, Paper Implementations): Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
-- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) (8018 stars, Open-Source Discovery Engines): Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
-- [gepa-ai/gepa](https://github.com/gepa-ai/gepa) (7830 stars, Paper Implementations): Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
-- [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) (5966 stars, Paper Implementations): Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
-- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) (2619 stars, Paper Implementations): Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
+- [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) (15155 stars, Paper Implementations): Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
+- [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) (8057 stars, Open-Source Discovery Engines): Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
+- [gepa-ai/gepa](https://github.com/gepa-ai/gepa) (7898 stars, Paper Implementations): Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
+- [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) (5973 stars, Paper Implementations): Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
+- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) (2630 stars, Paper Implementations): Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
 - [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS) (1676 stars, Paper Implementations): Official implementation of Automated Design of Agentic Systems (ICLR 2025).
-- [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) (1165 stars, Paper Implementations): Official reference repository for FunSearch mathematical discoveries via LLM program search.
-- [Optima-CityU/LLM4AD](https://github.com/Optima-CityU/LLM4AD) (815 stars, Paper Implementations): Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.
-- [FeiLiu36/LLM4AlgorithmDesign](https://github.com/FeiLiu36/LLM4AlgorithmDesign) (415 stars, Paper Implementations): Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
+- [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) (1167 stars, Paper Implementations): Official reference repository for FunSearch mathematical discoveries via LLM program search.
+- [Optima-CityU/LLM4AD](https://github.com/Optima-CityU/LLM4AD) (816 stars, Paper Implementations): Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.
+- [FeiLiu36/LLM4AlgorithmDesign](https://github.com/FeiLiu36/LLM4AlgorithmDesign) (416 stars, Paper Implementations): Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
 - [FeiLiu36/EoH](https://github.com/FeiLiu36/EoH) (385 stars, Paper Implementations): Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.
 
 ## Key Questions
