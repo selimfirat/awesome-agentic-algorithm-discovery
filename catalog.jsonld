@@ -7,7 +7,7 @@
       "name": "Awesome Agentic Algorithm Discovery",
       "description": "Curated, weekly-updated list of papers and open-source repos on agentic and evolutionary algorithm discovery (AlphaEvolve, FunSearch, EoH, ReEvo, LLaMEA, OpenEvolve, DGM).",
       "url": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-20",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "algorithm-discovery",
@@ -107,7 +107,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 2617
+        "userInteractionCount": 2845
       },
       "url": "https://doi.org/10.1038/s41586-023-06924-6",
       "sameAs": "https://doi.org/10.1038/s41586-023-06924-6",
@@ -129,7 +129,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 1977
+        "userInteractionCount": 2144
       },
       "url": "https://arxiv.org/abs/2506.13131",
       "sameAs": "https://arxiv.org/abs/2506.13131",
@@ -151,7 +151,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 933
+        "userInteractionCount": 981
       },
       "url": "https://arxiv.org/abs/2507.19457",
       "sameAs": "https://arxiv.org/abs/2507.19457",
@@ -173,7 +173,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 203
+        "userInteractionCount": 260
       },
       "url": "https://doi.org/10.1073/pnas.2536158123",
       "sameAs": "https://doi.org/10.1073/pnas.2536158123",
@@ -184,6 +184,28 @@
     {
       "@type": "ScholarlyArticle",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-5",
+      "name": "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve",
+      "headline": "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 36
+      },
+      "url": "https://arxiv.org/abs/2608.16884",
+      "sameAs": "https://arxiv.org/abs/2608.16884",
+      "identifier": "https://doi.org/10.48550/arxiv.2608.16884",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/olliepro/LeanMMBound"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-6",
       "name": "Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research",
       "headline": "Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research",
       "datePublished": "2025",
@@ -205,29 +227,50 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-6",
-      "name": "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve",
-      "headline": "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve",
-      "datePublished": "2026",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-7",
+      "name": "Partition to Evolve: Niching-enhanced Evolution with LLMs for Automated Algorithm Discovery",
+      "headline": "Partition to Evolve: Niching-enhanced Evolution with LLMs for Automated Algorithm Discovery",
+      "datePublished": "2025",
       "isPartOf": {
         "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
       },
       "about": "Evolutionary Program Search & Coding Agents",
-      "description": "Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.",
+      "description": "Introduces niching-enhanced population partitioning for LLM-guided evolutionary search to preserve behavioral diversity during automated algorithm discovery.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 28
+        "userInteractionCount": 27
       },
-      "url": "https://arxiv.org/abs/2608.16884",
-      "sameAs": "https://arxiv.org/abs/2608.16884",
-      "identifier": "https://doi.org/10.48550/arxiv.2608.16884",
-      "publication": "arXiv",
-      "codeRepository": "https://github.com/olliepro/LeanMMBound"
+      "url": "https://doi.org/10.52202/085713-5177",
+      "sameAs": "https://doi.org/10.52202/085713-5177",
+      "identifier": "https://doi.org/10.52202/085713-5177",
+      "publication": "Advances in Neural Information Processing Systems"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-7",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-8",
+      "name": "Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection",
+      "headline": "Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Applies LLM-guided evolutionary program search under physical domain constraints to discover signal-processing algorithms for gravitational-wave detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 20
+      },
+      "url": "https://arxiv.org/abs/2508.03661",
+      "sameAs": "https://arxiv.org/abs/2508.03661",
+      "identifier": "https://doi.org/10.48550/arxiv.2508.03661",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/iphysresearch/evo-mcts"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-9",
       "name": "Effective Harness Engineering for Algorithm Discovery with Coding Agents",
       "headline": "Effective Harness Engineering for Algorithm Discovery with Coding Agents",
       "datePublished": "2026",
@@ -239,7 +282,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 12
+        "userInteractionCount": 14
       },
       "url": "https://arxiv.org/abs/2605.15221",
       "sameAs": "https://arxiv.org/abs/2605.15221",
@@ -249,7 +292,29 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-8",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-10",
+      "name": "LLM-Guided Search for Deletion-Correcting Codes",
+      "headline": "LLM-Guided Search for Deletion-Correcting Codes",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Adapts FunSearch evolutionary program search to discover priority functions that construct improved deletion-correcting codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 12
+      },
+      "url": "https://arxiv.org/abs/2504.00613",
+      "sameAs": "https://arxiv.org/abs/2504.00613",
+      "identifier": "https://doi.org/10.48550/arxiv.2504.00613",
+      "publication": "Transactions on machine learning research",
+      "codeRepository": "https://github.com/MLI-lab/DistributedFunSearch"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-11",
       "name": "Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World",
       "headline": "Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World",
       "datePublished": "2026",
@@ -270,7 +335,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-9",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-12",
       "name": "RankEvolve: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution",
       "headline": "RankEvolve: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution",
       "datePublished": "2026",
@@ -292,7 +357,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-10",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-13",
       "name": "Rethinking Code Similarity for Automated Algorithm Design with LLMs",
       "headline": "Rethinking Code Similarity for Automated Algorithm Design with LLMs",
       "datePublished": "2026",
@@ -314,7 +379,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-11",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-14",
+      "name": "CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
+      "headline": "CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Co-evolves theoretical hypotheses and executable algorithm implementations iteratively through structured stress-testing for scientific discovery.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 5
+      },
+      "url": "https://arxiv.org/abs/2604.01210",
+      "sameAs": "https://arxiv.org/abs/2604.01210",
+      "identifier": "https://doi.org/10.48550/arxiv.2604.01210",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-15",
       "name": "AlgoEvo: Self-Evolving Agentic Search for Automated Algorithm Discovery",
       "headline": "AlgoEvo: Self-Evolving Agentic Search for Automated Algorithm Discovery",
       "datePublished": "2026",
@@ -335,28 +421,29 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-12",
-      "name": "CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
-      "headline": "CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-16",
+      "name": "LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency",
+      "headline": "LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency",
       "datePublished": "2026",
       "isPartOf": {
         "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
       },
       "about": "Evolutionary Program Search & Coding Agents",
-      "description": "Co-evolves theoretical hypotheses and executable algorithm implementations iteratively through structured stress-testing for scientific discovery.",
+      "description": "Uses LLM-guided evolutionary search to reformulate declarative constraint models automatically and accelerate downstream combinatorial solver runtime.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 4
+        "userInteractionCount": 3
       },
-      "url": "https://arxiv.org/abs/2604.01210",
-      "sameAs": "https://arxiv.org/abs/2604.01210",
-      "identifier": "https://doi.org/10.48550/arxiv.2604.01210",
-      "publication": "arXiv"
+      "url": "https://arxiv.org/abs/2607.28268",
+      "sameAs": "https://arxiv.org/abs/2607.28268",
+      "identifier": "https://doi.org/10.48550/arxiv.2607.28268",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/ML-KULeuven/CP-reform"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-13",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-17",
       "name": "AgenticEvolve: Evolutionary Program Search with Persistent Language Model Agents that Design and Run Experiments",
       "headline": "AgenticEvolve: Evolutionary Program Search with Persistent Language Model Agents that Design and Run Experiments",
       "datePublished": "2026",
@@ -378,29 +465,29 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-14",
-      "name": "LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency",
-      "headline": "LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-18",
+      "name": "CVEvolve: Autonomous Algorithm Discovery for Unstructured Scientific Data Processing",
+      "headline": "CVEvolve: Autonomous Algorithm Discovery for Unstructured Scientific Data Processing",
       "datePublished": "2026",
       "isPartOf": {
         "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
       },
       "about": "Evolutionary Program Search & Coding Agents",
-      "description": "Uses LLM-guided evolutionary search to reformulate declarative constraint models automatically and accelerate downstream combinatorial solver runtime.",
+      "description": "Combines lineage-aware stochastic sampling, code execution tools, and holdout test tracking in an agentic harness for scientific image-processing algorithm discovery.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 2
       },
-      "url": "https://arxiv.org/abs/2607.28268",
-      "sameAs": "https://arxiv.org/abs/2607.28268",
-      "identifier": "https://doi.org/10.48550/arxiv.2607.28268",
+      "url": "https://arxiv.org/abs/2605.11359",
+      "sameAs": "https://arxiv.org/abs/2605.11359",
+      "identifier": "https://doi.org/10.48550/arxiv.2605.11359",
       "publication": "arXiv",
-      "codeRepository": "https://github.com/ML-KULeuven/CP-reform"
+      "codeRepository": "https://github.com/AdvancedPhotonSource/CVEvolve"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-15",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-19",
       "name": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
       "headline": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
       "datePublished": "2026",
@@ -422,7 +509,51 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-16",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-20",
+      "name": "Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean",
+      "headline": "Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Couples LLM algorithm synthesis with Lean theorem proving to propose evolutionary algorithms alongside machine-checked runtime guarantees.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2610.35595",
+      "sameAs": "https://arxiv.org/abs/2610.35595",
+      "identifier": "https://doi.org/10.48550/arxiv.2610.35595",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/algleaner/algleaner"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-21",
+      "name": "How Good Are Coding Agents at Automatic Algorithm Design?",
+      "headline": "How Good Are Coding Agents at Automatic Algorithm Design?",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Evaluates autonomous coding agents against predefined LLM evolutionary pipelines on combinatorial optimization solver synthesis.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2611.36339",
+      "sameAs": "https://arxiv.org/abs/2611.36339",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.36339",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/Antoniano1963/Agentic-AAD"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-22",
       "name": "LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design",
       "headline": "LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design",
       "datePublished": "2026",
@@ -443,7 +574,72 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-17",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-23",
+      "name": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
+      "headline": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Coordinates latent agent swarms to parallelize hypothesis generation and solution recombination in LLM-guided evolutionary discovery.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2611.08483",
+      "sameAs": "https://arxiv.org/abs/2611.08483",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.08483",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/Qile-J/SwarmEvolve"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-24",
+      "name": "The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design",
+      "headline": "The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Demonstrates that standard black-box optimization benchmarks induce centre bias in LLM-discovered algorithms and evaluates generalization under shifted optima.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2611.35819",
+      "sameAs": "https://arxiv.org/abs/2611.35819",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.35819",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-25",
+      "name": "Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs",
+      "headline": "Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Evolutionary Program Search & Coding Agents",
+      "description": "Integrates tree-structured candidate sampling into reinforcement learning post-training for LLM-based automated algorithm design.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2611.39893",
+      "sameAs": "https://arxiv.org/abs/2611.39893",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.39893",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/RayZhhh/atpo-aad"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-26",
       "name": "Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model",
       "headline": "Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model",
       "datePublished": "2024",
@@ -455,7 +651,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 646
+        "userInteractionCount": 661
       },
       "url": "https://arxiv.org/abs/2401.02051",
       "sameAs": "https://arxiv.org/abs/2401.02051",
@@ -465,7 +661,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-18",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-27",
       "name": "ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution",
       "headline": "ReEvo: Large Language Models as Hyper-Heuristics with Reflective Evolution",
       "datePublished": "2024",
@@ -477,7 +673,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 616
+        "userInteractionCount": 628
       },
       "url": "https://doi.org/10.52202/079017-1381",
       "sameAs": "https://doi.org/10.52202/079017-1381",
@@ -487,7 +683,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-19",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-28",
       "name": "LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics",
       "headline": "LLaMEA: A Large Language Model Evolutionary Algorithm for Automatically Generating Metaheuristics",
       "datePublished": "2024",
@@ -499,7 +695,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 324
+        "userInteractionCount": 332
       },
       "url": "https://doi.org/10.1109/tevc.2024.3497793",
       "sameAs": "https://doi.org/10.1109/tevc.2024.3497793",
@@ -509,7 +705,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-20",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-29",
       "name": "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design",
       "headline": "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design",
       "datePublished": "2025",
@@ -521,7 +717,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 176
+        "userInteractionCount": 179
       },
       "url": "https://arxiv.org/abs/2501.08603",
       "sameAs": "https://arxiv.org/abs/2501.08603",
@@ -531,7 +727,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-21",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-30",
       "name": "Multi-Objective Evolution of Heuristic Using Large Language Model",
       "headline": "Multi-Objective Evolution of Heuristic Using Large Language Model",
       "datePublished": "2025",
@@ -543,7 +739,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 141
+        "userInteractionCount": 143
       },
       "url": "https://doi.org/10.1609/aaai.v39i25.34922",
       "sameAs": "https://doi.org/10.1609/aaai.v39i25.34922",
@@ -553,7 +749,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-22",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-31",
       "name": "Understanding the Importance of Evolutionary Search in Automated Heuristic Design with Large Language Models",
       "headline": "Understanding the Importance of Evolutionary Search in Automated Heuristic Design with Large Language Models",
       "datePublished": "2024",
@@ -565,7 +761,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 77
+        "userInteractionCount": 81
       },
       "url": "https://doi.org/10.1007/978-3-031-70068-2_12",
       "sameAs": "https://doi.org/10.1007/978-3-031-70068-2_12",
@@ -575,7 +771,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-23",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-32",
       "name": "In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics",
       "headline": "In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics",
       "datePublished": "2026",
@@ -587,7 +783,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 73
+        "userInteractionCount": 74
       },
       "url": "https://doi.org/10.1145/3731567",
       "sameAs": "https://doi.org/10.1145/3731567",
@@ -596,7 +792,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-24",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-33",
       "name": "CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design",
       "headline": "CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design",
       "datePublished": "2026",
@@ -608,7 +804,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 55
+        "userInteractionCount": 56
       },
       "url": "https://arxiv.org/abs/2505.12285",
       "sameAs": "https://arxiv.org/abs/2505.12285",
@@ -618,7 +814,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-25",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-34",
       "name": "FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch",
       "headline": "FunBO: Discovering Acquisition Functions for Bayesian Optimization with FunSearch",
       "datePublished": "2025",
@@ -639,7 +835,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-26",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-35",
       "name": "HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design",
       "headline": "HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design",
       "datePublished": "2026",
@@ -651,7 +847,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 20
+        "userInteractionCount": 21
       },
       "url": "https://arxiv.org/abs/2508.13333",
       "sameAs": "https://arxiv.org/abs/2508.13333",
@@ -661,7 +857,29 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-27",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-36",
+      "name": "LLaMEA-BO: A Large Language Model Evolutionary Algorithm for Automatically Generating Bayesian Optimization Algorithms",
+      "headline": "LLaMEA-BO: A Large Language Model Evolutionary Algorithm for Automatically Generating Bayesian Optimization Algorithms",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Extends LLaMEA to automatically synthesize and evolve complete Bayesian optimization algorithms for expensive black-box optimization problems.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 21
+      },
+      "url": "https://doi.org/10.1145/3795095.3805059",
+      "sameAs": "https://doi.org/10.1145/3795095.3805059",
+      "identifier": "https://doi.org/10.1145/3795095.3805059",
+      "publication": "Genetic and Evolutionary Computation Conference (GECCO)",
+      "codeRepository": "https://github.com/XAI-liacs/LLaMEA"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-37",
       "name": "Planning of Heuristics: Strategic Planning on Large Language Models with Monte Carlo Tree Search for Automating Heuristic Optimization",
       "headline": "Planning of Heuristics: Strategic Planning on Large Language Models with Monte Carlo Tree Search for Automating Heuristic Optimization",
       "datePublished": "2025",
@@ -683,29 +901,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-28",
-      "name": "LLaMEA-BO: A Large Language Model Evolutionary Algorithm for Automatically Generating Bayesian Optimization Algorithms",
-      "headline": "LLaMEA-BO: A Large Language Model Evolutionary Algorithm for Automatically Generating Bayesian Optimization Algorithms",
-      "datePublished": "2026",
-      "isPartOf": {
-        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
-      },
-      "about": "LLM-Driven Heuristic & Metaheuristic Design",
-      "description": "Extends LLaMEA to automatically synthesize and evolve complete Bayesian optimization algorithms for expensive black-box optimization problems.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 19
-      },
-      "url": "https://doi.org/10.1145/3795095.3805059",
-      "sameAs": "https://doi.org/10.1145/3795095.3805059",
-      "identifier": "https://doi.org/10.1145/3795095.3805059",
-      "publication": "Genetic and Evolutionary Computation Conference (GECCO)",
-      "codeRepository": "https://github.com/Ewendawi/LLaMEA-BO"
-    },
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-29",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-38",
       "name": "Behaviour Space Analysis of LLM-Driven Meta-Heuristic Discovery",
       "headline": "Behaviour Space Analysis of LLM-Driven Meta-Heuristic Discovery",
       "datePublished": "2026",
@@ -717,7 +913,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 12
+        "userInteractionCount": 13
       },
       "url": "https://doi.org/10.1007/978-3-032-15635-8_23",
       "sameAs": "https://doi.org/10.1007/978-3-032-15635-8_23",
@@ -727,7 +923,29 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-30",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-39",
+      "name": "QUBE: Enhancing Automatic Heuristic Design via Quality-Uncertainty Balanced Evolution",
+      "headline": "QUBE: Enhancing Automatic Heuristic Design via Quality-Uncertainty Balanced Evolution",
+      "datePublished": "2024",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Balances heuristic solution quality against performance uncertainty during evolutionary selection to improve robustness in LLM-driven heuristic design.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 12
+      },
+      "url": "https://arxiv.org/abs/2412.20694",
+      "sameAs": "https://arxiv.org/abs/2412.20694",
+      "identifier": "https://doi.org/10.48550/arxiv.2412.20694",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/zzjchen/QUBE_code"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-40",
       "name": "MeLA: A metacognitive LLM-driven architecture for automatic heuristic design",
       "headline": "MeLA: A metacognitive LLM-driven architecture for automatic heuristic design",
       "datePublished": "2026",
@@ -739,7 +957,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 6
+        "userInteractionCount": 7
       },
       "url": "https://doi.org/10.1016/j.eswa.2026.133022",
       "sameAs": "https://doi.org/10.1016/j.eswa.2026.133022",
@@ -749,7 +967,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-31",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-41",
       "name": "RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience",
       "headline": "RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience",
       "datePublished": "2026",
@@ -770,7 +988,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-32",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-42",
+      "name": "Game-Theoretic Co-Evolution for LLM-Based Heuristic Discovery",
+      "headline": "Game-Theoretic Co-Evolution for LLM-Based Heuristic Discovery",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Replaces static benchmark evaluation with game-theoretic co-evolution between generated heuristics and adversarial problem instances.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 4
+      },
+      "url": "https://arxiv.org/abs/2601.22896",
+      "sameAs": "https://arxiv.org/abs/2601.22896",
+      "identifier": "https://doi.org/10.48550/arxiv.2601.22896",
+      "publication": "International Conference on Machine Learning"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-43",
       "name": "MuEvo: LLM-Driven Evolution of Multi-Heuristic Ensemble",
       "headline": "MuEvo: LLM-Driven Evolution of Multi-Heuristic Ensemble",
       "datePublished": "2026",
@@ -791,7 +1030,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-33",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-44",
       "name": "Directing to Diversify: Multi-Directional Search for Automatic Heuristic Design",
       "headline": "Directing to Diversify: Multi-Directional Search for Automatic Heuristic Design",
       "datePublished": "2026",
@@ -812,28 +1051,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-34",
-      "name": "Game-Theoretic Co-Evolution for LLM-Based Heuristic Discovery",
-      "headline": "Game-Theoretic Co-Evolution for LLM-Based Heuristic Discovery",
-      "datePublished": "2026",
-      "isPartOf": {
-        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
-      },
-      "about": "LLM-Driven Heuristic & Metaheuristic Design",
-      "description": "Replaces static benchmark evaluation with game-theoretic co-evolution between generated heuristics and adversarial problem instances.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 3
-      },
-      "url": "https://arxiv.org/abs/2601.22896",
-      "sameAs": "https://arxiv.org/abs/2601.22896",
-      "identifier": "https://doi.org/10.48550/arxiv.2601.22896",
-      "publication": "International Conference on Machine Learning"
-    },
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-35",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-45",
       "name": "ES-AHD: An Evolution Strategy Framework for Automatic Heuristic Design",
       "headline": "ES-AHD: An Evolution Strategy Framework for Automatic Heuristic Design",
       "datePublished": "2026",
@@ -855,7 +1073,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-36",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-46",
       "name": "RoCo: Role-Based LLMs Collaboration for Automatic Heuristic Design",
       "headline": "RoCo: Role-Based LLMs Collaboration for Automatic Heuristic Design",
       "datePublished": "2026",
@@ -876,7 +1094,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-37",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-47",
       "name": "Teacher-Aware Evolution of Heuristic Programs from Learned Optimization Policies",
       "headline": "Teacher-Aware Evolution of Heuristic Programs from Learned Optimization Policies",
       "datePublished": "2026",
@@ -898,7 +1116,28 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-38",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-48",
+      "name": "CogMCTS: A Novel Cognitive-Guided Monte Carlo Tree Search Framework for Iterative Heuristic Evolution with Large Language Models",
+      "headline": "CogMCTS: A Novel Cognitive-Guided Monte Carlo Tree Search Framework for Iterative Heuristic Evolution with Large Language Models",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Guides Monte Carlo tree search over candidate heuristic programs using structured cognitive feedback during iterative LLM evolution.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 2
+      },
+      "url": "https://arxiv.org/abs/2512.08609",
+      "sameAs": "https://arxiv.org/abs/2512.08609",
+      "identifier": "https://doi.org/10.48550/arxiv.2512.08609",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-49",
       "name": "BEAM: Bi-level Memory-adaptive algorithmic evolution for LLM-powered heuristic design",
       "headline": "BEAM: Bi-level Memory-adaptive algorithmic evolution for LLM-powered heuristic design",
       "datePublished": "2026",
@@ -919,7 +1158,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-39",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-50",
       "name": "HeurEvo: Agentic Evolution of Hybrid Solver-Augmented Heuristics for Time-Critical Mathematical Optimization",
       "headline": "HeurEvo: Agentic Evolution of Hybrid Solver-Augmented Heuristics for Time-Critical Mathematical Optimization",
       "datePublished": "2026",
@@ -941,7 +1180,94 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-40",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-51",
+      "name": "LLM-Driven Evolutionary Generation of Multi-Objective Bayesian Optimization Algorithms",
+      "headline": "LLM-Driven Evolutionary Generation of Multi-Objective Bayesian Optimization Algorithms",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Uses LLM-driven evolutionary search to automatically synthesize complete multi-objective Bayesian optimization algorithms.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 1
+      },
+      "url": "https://arxiv.org/abs/2607.08791",
+      "sameAs": "https://arxiv.org/abs/2607.08791",
+      "identifier": "https://doi.org/10.48550/arxiv.2607.08791",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/XAI-liacs/LLaMEA"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-52",
+      "name": "Budget-Efficient Automatic Algorithm Design via Code Graph",
+      "headline": "Budget-Efficient Automatic Algorithm Design via Code Graph",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Represents candidate heuristics as modular code graphs so LLM variation operators edit targeted subcomponents instead of rewriting full programs.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2605.10598",
+      "sameAs": "https://arxiv.org/abs/2605.10598",
+      "identifier": "https://doi.org/10.48550/arxiv.2605.10598",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4math"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-53",
+      "name": "From Search to Signal: Search-Value Credit for Evolutionary Automatic Heuristic Design",
+      "headline": "From Search to Signal: Search-Value Credit for Evolutionary Automatic Heuristic Design",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Assigns search-value credit from evolutionary candidate evaluations to guide online post-training of LLMs for automatic heuristic design.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2609.39383",
+      "sameAs": "https://arxiv.org/abs/2609.39383",
+      "identifier": "https://doi.org/10.48550/arxiv.2609.39383",
+      "publication": "arXiv"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-54",
+      "name": "TRACE: Tackling Real-World Resource Assignment Problems via Agentic Heuristic Design",
+      "headline": "TRACE: Tackling Real-World Resource Assignment Problems via Agentic Heuristic Design",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "LLM-Driven Heuristic & Metaheuristic Design",
+      "description": "Applies agentic heuristic design to synthesize interpretable real-time resource assignment schedulers for heterogeneous computing clusters.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2610.01887",
+      "sameAs": "https://arxiv.org/abs/2610.01887",
+      "identifier": "https://doi.org/10.48550/arxiv.2610.01887",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-55",
       "name": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
       "headline": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
       "datePublished": "2024",
@@ -953,7 +1279,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 2170
+        "userInteractionCount": 2409
       },
       "url": "https://arxiv.org/abs/2408.06292",
       "sameAs": "https://arxiv.org/abs/2408.06292",
@@ -963,7 +1289,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-41",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-56",
       "name": "Automated Design of Agentic Systems",
       "headline": "Automated Design of Agentic Systems",
       "datePublished": "2025",
@@ -975,7 +1301,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 996
+        "userInteractionCount": 1070
       },
       "url": "https://arxiv.org/abs/2408.08435",
       "sameAs": "https://arxiv.org/abs/2408.08435",
@@ -985,7 +1311,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-42",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-57",
       "name": "Agent Laboratory: Using LLM Agents as Research Assistants",
       "headline": "Agent Laboratory: Using LLM Agents as Research Assistants",
       "datePublished": "2025",
@@ -997,7 +1323,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 817
+        "userInteractionCount": 849
       },
       "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
       "sameAs": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
@@ -1007,7 +1333,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-43",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-58",
       "name": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
       "headline": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
       "datePublished": "2025",
@@ -1019,7 +1345,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 602
+        "userInteractionCount": 762
       },
       "url": "https://arxiv.org/abs/2505.22954",
       "sameAs": "https://arxiv.org/abs/2505.22954",
@@ -1029,7 +1355,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-44",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-59",
       "name": "A Systematic Survey on Large Language Models for Algorithm Design",
       "headline": "A Systematic Survey on Large Language Models for Algorithm Design",
       "datePublished": "2026",
@@ -1041,7 +1367,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 187
+        "userInteractionCount": 193
       },
       "url": "https://doi.org/10.1145/3787585",
       "sameAs": "https://doi.org/10.1145/3787585",
@@ -1051,7 +1377,29 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-45",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-60",
+      "name": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+      "headline": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Self-Improving Agent Architectures & Surveys",
+      "description": "Shows that reliable improvement detection, rather than candidate proposal diversity alone, is the primary bottleneck in iterative agent evolution.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 3
+      },
+      "url": "https://arxiv.org/abs/2611.23068",
+      "sameAs": "https://arxiv.org/abs/2611.23068",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.23068",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/liujin99/rsi-insights"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-61",
       "name": "Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
       "headline": "Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
       "datePublished": "2026",
@@ -1073,7 +1421,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-46",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-62",
       "name": "ExpEvolve: Structuring and Reusing Experience for Open-Ended Discovery",
       "headline": "ExpEvolve: Structuring and Reusing Experience for Open-Ended Discovery",
       "datePublished": "2026",
@@ -1094,25 +1442,112 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-47",
-      "name": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
-      "headline": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-63",
+      "name": "Artificial intelligence-based automated algorithm discovery: A systematic literature review",
+      "headline": "Artificial intelligence-based automated algorithm discovery: A systematic literature review",
       "datePublished": "2026",
       "isPartOf": {
         "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
       },
       "about": "Self-Improving Agent Architectures & Surveys",
-      "description": "Shows that reliable improvement detection, rather than candidate proposal diversity alone, is the primary bottleneck in iterative agent evolution.",
+      "description": "Provides a systematic literature review of AI-based automated algorithm discovery methods, benchmarks, and evaluation practices.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/CiteAction",
-        "userInteractionCount": 1
+        "userInteractionCount": 0
       },
-      "url": "https://arxiv.org/abs/2611.23068",
-      "sameAs": "https://arxiv.org/abs/2611.23068",
-      "identifier": "https://doi.org/10.48550/arxiv.2611.23068",
+      "url": "https://doi.org/10.1016/j.asoc.2026.116823",
+      "sameAs": "https://doi.org/10.1016/j.asoc.2026.116823",
+      "identifier": "https://doi.org/10.1016/j.asoc.2026.116823",
+      "publication": "Applied Soft Computing"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-64",
+      "name": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "headline": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Self-Improving Agent Architectures & Surveys",
+      "description": "Enforces anytime-valid statistical gating and sandboxed meta-optimization boundaries on multi-generation self-modifying agent architectures.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2612.11856",
+      "sameAs": "https://arxiv.org/abs/2612.11856",
+      "identifier": "https://doi.org/10.48550/arxiv.2612.11856",
       "publication": "arXiv",
-      "codeRepository": "https://github.com/liujin99/rsi-insights"
+      "codeRepository": "https://github.com/Marontis/agentic-engineering"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-65",
+      "name": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+      "headline": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Self-Improving Agent Architectures & Surveys",
+      "description": "Evolves tool-using agent packages of prompts and skills without external verifiers by requiring candidate revisions to win strict comparative evaluations.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2612.21080",
+      "sameAs": "https://arxiv.org/abs/2612.21080",
+      "identifier": "https://doi.org/10.48550/arxiv.2612.21080",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/AIDAChip-Inc/Onus"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-66",
+      "name": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+      "headline": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Self-Improving Agent Architectures & Surveys",
+      "description": "Incorporates causality-driven exploration into recursively self-improving LLM agents to avoid reward-hacking and spurious self-modifications.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2611.39123",
+      "sameAs": "https://arxiv.org/abs/2611.39123",
+      "identifier": "https://doi.org/10.48550/arxiv.2611.39123",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/Marontis/agentic-engineering"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#paper-67",
+      "name": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+      "headline": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#dataset"
+      },
+      "about": "Self-Improving Agent Architectures & Surveys",
+      "description": "Evaluates whether recursively self-improving LLM agents maintain beneficial adaptation or drift off-objective under non-stationary environments.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 0
+      },
+      "url": "https://arxiv.org/abs/2612.21771",
+      "sameAs": "https://arxiv.org/abs/2612.21771",
+      "identifier": "https://doi.org/10.48550/arxiv.2612.21771",
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/SAIL-Research-Lab/RSI-Drift"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -1125,7 +1560,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 8057
+        "userInteractionCount": 8072
       }
     },
     {
@@ -1139,7 +1574,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 15155
+        "userInteractionCount": 15157
       }
     },
     {
@@ -1153,7 +1588,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 7898
+        "userInteractionCount": 7907
       }
     },
     {
@@ -1181,7 +1616,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 2630
+        "userInteractionCount": 2631
       }
     },
     {
@@ -1195,7 +1630,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 1676
+        "userInteractionCount": 1677
       }
     },
     {
@@ -1223,7 +1658,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 816
+        "userInteractionCount": 815
       }
     },
     {
@@ -1341,6 +1776,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-17",
+      "name": "Qile-J/SwarmEvolve",
+      "codeRepository": "https://github.com/Qile-J/SwarmEvolve",
+      "url": "https://github.com/Qile-J/SwarmEvolve",
+      "applicationCategory": "Paper Implementations",
+      "description": "Coordinates latent agent swarms to parallelize hypothesis generation and solution recombination in LLM-guided evolutionary discovery.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 73
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-18",
       "name": "whxru/CALM",
       "codeRepository": "https://github.com/whxru/CALM",
       "url": "https://github.com/whxru/CALM",
@@ -1354,7 +1803,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-19",
       "name": "Challenger-XJTU/HiFo-Prompt",
       "codeRepository": "https://github.com/Challenger-XJTU/HiFo-Prompt",
       "url": "https://github.com/Challenger-XJTU/HiFo-Prompt",
@@ -1368,7 +1817,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-20",
       "name": "RayZhhh/behavesim",
       "codeRepository": "https://github.com/RayZhhh/behavesim",
       "url": "https://github.com/RayZhhh/behavesim",
@@ -1382,12 +1831,40 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-20",
-      "name": "Ewendawi/LLaMEA-BO",
-      "codeRepository": "https://github.com/Ewendawi/LLaMEA-BO",
-      "url": "https://github.com/Ewendawi/LLaMEA-BO",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-21",
+      "name": "iphysresearch/evo-mcts",
+      "codeRepository": "https://github.com/iphysresearch/evo-mcts",
+      "url": "https://github.com/iphysresearch/evo-mcts",
       "applicationCategory": "Paper Implementations",
-      "description": "Extends LLaMEA to automatically synthesize and evolve complete Bayesian optimization algorithms for expensive black-box optimization problems.",
+      "description": "Applies LLM-guided evolutionary program search under physical domain constraints to discover signal-processing algorithms for gravitational-wave detection.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 15
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-22",
+      "name": "YuzeHao2023/daily-arxiv-ai4math",
+      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4math",
+      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4math",
+      "applicationCategory": "Paper Implementations",
+      "description": "Represents candidate heuristics as modular code graphs so LLM variation operators edit targeted subcomponents instead of rewriting full programs.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 15
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-23",
+      "name": "Antoniano1963/Agentic-AAD",
+      "codeRepository": "https://github.com/Antoniano1963/Agentic-AAD",
+      "url": "https://github.com/Antoniano1963/Agentic-AAD",
+      "applicationCategory": "Paper Implementations",
+      "description": "Evaluates autonomous coding agents against predefined LLM evolutionary pipelines on combinatorial optimization solver synthesis.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -1396,7 +1873,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-21",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-24",
       "name": "zhichao-lu/llm-eps",
       "codeRepository": "https://github.com/zhichao-lu/llm-eps",
       "url": "https://github.com/zhichao-lu/llm-eps",
@@ -1410,7 +1887,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-22",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-25",
       "name": "fangchenli/ranking-evolved",
       "codeRepository": "https://github.com/fangchenli/ranking-evolved",
       "url": "https://github.com/fangchenli/ranking-evolved",
@@ -1424,7 +1901,63 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-23",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-26",
+      "name": "algleaner/algleaner",
+      "codeRepository": "https://github.com/algleaner/algleaner",
+      "url": "https://github.com/algleaner/algleaner",
+      "applicationCategory": "Paper Implementations",
+      "description": "Couples LLM algorithm synthesis with Lean theorem proving to propose evolutionary algorithms alongside machine-checked runtime guarantees.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 8
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-27",
+      "name": "MLI-lab/DistributedFunSearch",
+      "codeRepository": "https://github.com/MLI-lab/DistributedFunSearch",
+      "url": "https://github.com/MLI-lab/DistributedFunSearch",
+      "applicationCategory": "Paper Implementations",
+      "description": "Adapts FunSearch evolutionary program search to discover priority functions that construct improved deletion-correcting codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 7
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-28",
+      "name": "zzjchen/QUBE_code",
+      "codeRepository": "https://github.com/zzjchen/QUBE_code",
+      "url": "https://github.com/zzjchen/QUBE_code",
+      "applicationCategory": "Paper Implementations",
+      "description": "Balances heuristic solution quality against performance uncertainty during evolutionary selection to improve robustness in LLM-driven heuristic design.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 5
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-29",
+      "name": "Marontis/agentic-engineering",
+      "codeRepository": "https://github.com/Marontis/agentic-engineering",
+      "url": "https://github.com/Marontis/agentic-engineering",
+      "applicationCategory": "Paper Implementations",
+      "description": "Enforces anytime-valid statistical gating and sandboxed meta-optimization boundaries on multi-generation self-modifying agent architectures.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 4
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-30",
       "name": "Qzs1335/MeLA",
       "codeRepository": "https://github.com/Qzs1335/MeLA",
       "url": "https://github.com/Qzs1335/MeLA",
@@ -1438,7 +1971,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-24",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-31",
       "name": "pengzy-cosmo/AgenticEvolve",
       "codeRepository": "https://github.com/pengzy-cosmo/AgenticEvolve",
       "url": "https://github.com/pengzy-cosmo/AgenticEvolve",
@@ -1452,7 +1985,63 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-25",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-32",
+      "name": "SAIL-Research-Lab/RSI-Drift",
+      "codeRepository": "https://github.com/SAIL-Research-Lab/RSI-Drift",
+      "url": "https://github.com/SAIL-Research-Lab/RSI-Drift",
+      "applicationCategory": "Paper Implementations",
+      "description": "Evaluates whether recursively self-improving LLM agents maintain beneficial adaptation or drift off-objective under non-stationary environments.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 3
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-33",
+      "name": "AdvancedPhotonSource/CVEvolve",
+      "codeRepository": "https://github.com/AdvancedPhotonSource/CVEvolve",
+      "url": "https://github.com/AdvancedPhotonSource/CVEvolve",
+      "applicationCategory": "Paper Implementations",
+      "description": "Combines lineage-aware stochastic sampling, code execution tools, and holdout test tracking in an agentic harness for scientific image-processing algorithm discovery.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-34",
+      "name": "RayZhhh/atpo-aad",
+      "codeRepository": "https://github.com/RayZhhh/atpo-aad",
+      "url": "https://github.com/RayZhhh/atpo-aad",
+      "applicationCategory": "Paper Implementations",
+      "description": "Integrates tree-structured candidate sampling into reinforcement learning post-training for LLM-based automated algorithm design.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-35",
+      "name": "AIDAChip-Inc/Onus",
+      "codeRepository": "https://github.com/AIDAChip-Inc/Onus",
+      "url": "https://github.com/AIDAChip-Inc/Onus",
+      "applicationCategory": "Paper Implementations",
+      "description": "Evolves tool-using agent packages of prompts and skills without external verifiers by requiring candidate revisions to win strict comparative evaluations.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-36",
       "name": "cheikh025/Organon",
       "codeRepository": "https://github.com/cheikh025/Organon",
       "url": "https://github.com/cheikh025/Organon",
@@ -1466,7 +2055,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-26",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-37",
+      "name": "InsomaniacElf/sg-tamil-tts-resources-",
+      "codeRepository": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-",
+      "url": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies agentic heuristic design to synthesize interpretable real-time resource assignment schedulers for heterogeneous computing clusters.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-38",
       "name": "liujin99/rsi-insights",
       "codeRepository": "https://github.com/liujin99/rsi-insights",
       "url": "https://github.com/liujin99/rsi-insights",
@@ -1480,7 +2083,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-27",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-39",
       "name": "Mriya0306/ES-AHD",
       "codeRepository": "https://github.com/Mriya0306/ES-AHD",
       "url": "https://github.com/Mriya0306/ES-AHD",
@@ -1494,7 +2097,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-28",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-40",
       "name": "olliepro/LeanMMBound",
       "codeRepository": "https://github.com/olliepro/LeanMMBound",
       "url": "https://github.com/olliepro/LeanMMBound",
@@ -1508,7 +2111,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-29",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-41",
       "name": "Evaristesgun/Variatio",
       "codeRepository": "https://github.com/Evaristesgun/Variatio",
       "url": "https://github.com/Evaristesgun/Variatio",
@@ -1522,7 +2125,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-30",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-42",
       "name": "hacklesequine-0a/spine",
       "codeRepository": "https://github.com/hacklesequine-0a/spine",
       "url": "https://github.com/hacklesequine-0a/spine",
@@ -1536,7 +2139,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-31",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-43",
       "name": "Minkow/Teacher-Aware-Evolution",
       "codeRepository": "https://github.com/Minkow/Teacher-Aware-Evolution",
       "url": "https://github.com/Minkow/Teacher-Aware-Evolution",
@@ -1550,7 +2153,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-32",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-44",
       "name": "ML-KULeuven/CP-reform",
       "codeRepository": "https://github.com/ML-KULeuven/CP-reform",
       "url": "https://github.com/ML-KULeuven/CP-reform",
@@ -1564,7 +2167,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-33",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-45",
       "name": "SonnyChecksIn/GoCheckYourself-Releases",
       "codeRepository": "https://github.com/SonnyChecksIn/GoCheckYourself-Releases",
       "url": "https://github.com/SonnyChecksIn/GoCheckYourself-Releases",
