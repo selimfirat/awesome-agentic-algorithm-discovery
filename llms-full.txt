@@ -1,8 +1,8 @@
 # Awesome Agentic Algorithm Discovery (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-agentic-algorithm-discovery
-Last Updated: 2026-12-20
-Counts: 67 papers, 45 open-source repositories
+Last Updated: 2026-12-21
+Counts: 67 papers, 43 open-source repositories
 Topics: algorithm-discovery, program-search, evolutionary-algorithms, llm-agents, hyper-heuristics, alphaevolve, funsearch, openevolve, automated-algorithm-design, awesome-list, machine-learning, research-papers, llms-txt
 
 Curated research papers, benchmarks, and open-source repositories on LLM-driven evolutionary program search and automated algorithm discovery.
@@ -133,7 +133,7 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2026 | Venue: arXiv | Citations: 1 | arXiv: 2612.04951 | DOI: 10.48550/arxiv.2612.04951 | Added: 2026-12-19
 - Paper URL: https://arxiv.org/abs/2612.04951
 - PDF URL: https://arxiv.org/pdf/2612.04951
-- Code URL: https://github.com/Evaristesgun/Variatio
+- Code URL: https://github.com/tejasvi/super-logarithmic-gaps-non-commutative-rank-lean
 - Summary: Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.
 
 ### Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean
@@ -355,7 +355,6 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2605.10598 | DOI: 10.48550/arxiv.2605.10598 | Added: 2026-12-19
 - Paper URL: https://arxiv.org/abs/2605.10598
 - PDF URL: https://arxiv.org/pdf/2605.10598
-- Code URL: https://github.com/YuzeHao2023/daily-arxiv-ai4math
 - Summary: Represents candidate heuristics as modular code graphs so LLM variation operators edit targeted subcomponents instead of rewriting full programs.
 
 ### From Search to Signal: Search-Value Credit for Evolutionary Automatic Heuristic Design
@@ -368,7 +367,6 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2610.01887 | DOI: 10.48550/arxiv.2610.01887 | Added: 2026-12-19
 - Paper URL: https://arxiv.org/abs/2610.01887
 - PDF URL: https://arxiv.org/pdf/2610.01887
-- Code URL: https://github.com/InsomaniacElf/sg-tamil-tts-resources-
 - Summary: Applies agentic heuristic design to synthesize interpretable real-time resource assignment schedulers for heterogeneous computing clusters.
 
 ## Self-Improving Agent Architectures & Surveys
@@ -463,16 +461,16 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 
 ## Open-Source Repositories
 
-- SakanaAI/AI-Scientist (SakanaAI/AI-Scientist) | Stars: 15157 | Category: Paper Implementations | URL: https://github.com/SakanaAI/AI-Scientist | Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
-- algorithmicsuperintelligence/openevolve (algorithmicsuperintelligence/openevolve) | Stars: 8072 | Category: Open-Source Discovery Engines | URL: https://github.com/algorithmicsuperintelligence/openevolve | Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
-- gepa-ai/gepa (gepa-ai/gepa) | Stars: 7907 | Category: Paper Implementations | URL: https://github.com/gepa-ai/gepa | Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
-- SamuelSchmidgall/AgentLaboratory (SamuelSchmidgall/AgentLaboratory) | Stars: 5973 | Category: Paper Implementations | URL: https://github.com/SamuelSchmidgall/AgentLaboratory | Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
-- jennyzzt/dgm (jennyzzt/dgm) | Stars: 2631 | Category: Paper Implementations | URL: https://github.com/jennyzzt/dgm | Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
+- SakanaAI/AI-Scientist (SakanaAI/AI-Scientist) | Stars: 15160 | Category: Paper Implementations | URL: https://github.com/SakanaAI/AI-Scientist | Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.
+- algorithmicsuperintelligence/openevolve (algorithmicsuperintelligence/openevolve) | Stars: 8074 | Category: Open-Source Discovery Engines | URL: https://github.com/algorithmicsuperintelligence/openevolve | Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.
+- gepa-ai/gepa (gepa-ai/gepa) | Stars: 7910 | Category: Paper Implementations | URL: https://github.com/gepa-ai/gepa | Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.
+- SamuelSchmidgall/AgentLaboratory (SamuelSchmidgall/AgentLaboratory) | Stars: 5974 | Category: Paper Implementations | URL: https://github.com/SamuelSchmidgall/AgentLaboratory | Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.
+- jennyzzt/dgm (jennyzzt/dgm) | Stars: 2632 | Category: Paper Implementations | URL: https://github.com/jennyzzt/dgm | Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.
 - ShengranHu/ADAS (ShengranHu/ADAS) | Stars: 1677 | Category: Paper Implementations | URL: https://github.com/ShengranHu/ADAS | Official implementation of Automated Design of Agentic Systems (ICLR 2025).
 - google-deepmind/funsearch (google-deepmind/funsearch) | Stars: 1167 | Category: Paper Implementations | URL: https://github.com/google-deepmind/funsearch | Official reference repository for FunSearch mathematical discoveries via LLM program search.
 - Optima-CityU/LLM4AD (Optima-CityU/LLM4AD) | Stars: 815 | Category: Paper Implementations | URL: https://github.com/Optima-CityU/LLM4AD | Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.
-- FeiLiu36/LLM4AlgorithmDesign (FeiLiu36/LLM4AlgorithmDesign) | Stars: 416 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/LLM4AlgorithmDesign | Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
-- FeiLiu36/EoH (FeiLiu36/EoH) | Stars: 385 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/EoH | Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.
+- FeiLiu36/LLM4AlgorithmDesign (FeiLiu36/LLM4AlgorithmDesign) | Stars: 417 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/LLM4AlgorithmDesign | Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains.
+- FeiLiu36/EoH (FeiLiu36/EoH) | Stars: 386 | Category: Paper Implementations | URL: https://github.com/FeiLiu36/EoH | Official implementation of Evolution of Heuristics (ICML 2024) for LLM-based algorithm design.
 - ai4co/reevo (ai4co/reevo) | Stars: 313 | Category: Paper Implementations | URL: https://github.com/ai4co/reevo | Official implementation of ReEvo (NeurIPS 2024) reflective evolutionary hyper-heuristics.
 - google-deepmind/alphaevolve_results (google-deepmind/alphaevolve_results) | Stars: 312 | Category: Paper Implementations | URL: https://github.com/google-deepmind/alphaevolve_results | Evolves full multi-file codebases via LLM diffs and automated evaluators to improve matrix multiplication, scheduling, and kernel optimization.
 - google-deepmind/alphaevolve_repository_of_problems (google-deepmind/alphaevolve_repository_of_problems) | Stars: 246 | Category: Paper Implementations | URL: https://github.com/google-deepmind/alphaevolve_repository_of_problems | Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems.
@@ -484,7 +482,6 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - Challenger-XJTU/HiFo-Prompt (Challenger-XJTU/HiFo-Prompt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/Challenger-XJTU/HiFo-Prompt | Guides LLM heuristic mutation with hindsight summaries of failed evaluations and foresight search directions for combinatorial optimization.
 - RayZhhh/behavesim (RayZhhh/behavesim) | Stars: 16 | Category: Paper Implementations | URL: https://github.com/RayZhhh/behavesim | Examines structural and behavioral code similarity metrics used to preserve diversity during LLM-based automated algorithm design.
 - iphysresearch/evo-mcts (iphysresearch/evo-mcts) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/iphysresearch/evo-mcts | Applies LLM-guided evolutionary program search under physical domain constraints to discover signal-processing algorithms for gravitational-wave detection.
-- YuzeHao2023/daily-arxiv-ai4math (YuzeHao2023/daily-arxiv-ai4math) | Stars: 15 | Category: Paper Implementations | URL: https://github.com/YuzeHao2023/daily-arxiv-ai4math | Represents candidate heuristics as modular code graphs so LLM variation operators edit targeted subcomponents instead of rewriting full programs.
 - Antoniano1963/Agentic-AAD (Antoniano1963/Agentic-AAD) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/Antoniano1963/Agentic-AAD | Evaluates autonomous coding agents against predefined LLM evolutionary pipelines on combinatorial optimization solver synthesis.
 - zhichao-lu/llm-eps (zhichao-lu/llm-eps) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/zhichao-lu/llm-eps | Ablates population management, mutation operators, and evolutionary selection in LLM-driven heuristic generation on combinatorial tasks.
 - fangchenli/ranking-evolved (fangchenli/ranking-evolved) | Stars: 10 | Category: Paper Implementations | URL: https://github.com/fangchenli/ranking-evolved | Applies LLM-driven evolutionary program search to discover novel first-stage lexical retrieval ranking formulas outperforming BM25 and query likelihood baselines.
@@ -499,15 +496,14 @@ Curated research papers, benchmarks, and open-source repositories on LLM-driven 
 - RayZhhh/atpo-aad (RayZhhh/atpo-aad) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/RayZhhh/atpo-aad | Integrates tree-structured candidate sampling into reinforcement learning post-training for LLM-based automated algorithm design.
 - AIDAChip-Inc/Onus (AIDAChip-Inc/Onus) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/AIDAChip-Inc/Onus | Evolves tool-using agent packages of prompts and skills without external verifiers by requiring candidate revisions to win strict comparative evaluations.
 - cheikh025/Organon (cheikh025/Organon) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/cheikh025/Organon | Moves beyond fixed evolutionary loops by enabling agents to recursively revise their own research methodologies and search procedures during discovery.
-- InsomaniacElf/sg-tamil-tts-resources- (InsomaniacElf/sg-tamil-tts-resources-) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/InsomaniacElf/sg-tamil-tts-resources- | Applies agentic heuristic design to synthesize interpretable real-time resource assignment schedulers for heterogeneous computing clusters.
 - liujin99/rsi-insights (liujin99/rsi-insights) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/liujin99/rsi-insights | Shows that reliable improvement detection, rather than candidate proposal diversity alone, is the primary bottleneck in iterative agent evolution.
+- Minkow/Teacher-Aware-Evolution (Minkow/Teacher-Aware-Evolution) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/Minkow/Teacher-Aware-Evolution | Distills intermediate guidance from learned optimization policies into LLM-driven evolutionary synthesis of executable heuristic programs.
 - Mriya0306/ES-AHD (Mriya0306/ES-AHD) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/Mriya0306/ES-AHD | Integrates evolution strategies into LLM-driven automatic heuristic design to improve sample efficiency over standard genetic prompting loops.
 - olliepro/LeanMMBound (olliepro/LeanMMBound) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/olliepro/LeanMMBound | Combines modern continuous optimization with AlphaEvolve program search to tighten upper bounds on the matrix multiplication exponent.
-- Evaristesgun/Variatio (Evaristesgun/Variatio) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/Evaristesgun/Variatio | Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.
 - hacklesequine-0a/spine (hacklesequine-0a/spine) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/hacklesequine-0a/spine | Replaces uniform evolutionary mutation with Monte Carlo tree search over high-level heuristic refinement plans.
-- Minkow/Teacher-Aware-Evolution (Minkow/Teacher-Aware-Evolution) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/Minkow/Teacher-Aware-Evolution | Distills intermediate guidance from learned optimization policies into LLM-driven evolutionary synthesis of executable heuristic programs.
 - ML-KULeuven/CP-reform (ML-KULeuven/CP-reform) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/ML-KULeuven/CP-reform | Uses LLM-guided evolutionary search to reformulate declarative constraint models automatically and accelerate downstream combinatorial solver runtime.
 - SonnyChecksIn/GoCheckYourself-Releases (SonnyChecksIn/GoCheckYourself-Releases) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/SonnyChecksIn/GoCheckYourself-Releases | Evolves hybrid heuristics that invoke mathematical optimization solvers inside agentic search loops under strict runtime budgets.
+- tejasvi/super-logarithmic-gaps-non-commutative-rank-lean (tejasvi/super-logarithmic-gaps-non-commutative-rank-lean) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/tejasvi/super-logarithmic-gaps-non-commutative-rank-lean | Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.
 
 ## Datasets & Benchmarks
 

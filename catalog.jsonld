@@ -7,7 +7,7 @@
       "name": "Awesome Agentic Algorithm Discovery",
       "description": "Curated, weekly-updated list of papers and open-source repos on agentic and evolutionary algorithm discovery (AlphaEvolve, FunSearch, EoH, ReEvo, LLaMEA, OpenEvolve, DGM).",
       "url": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-21",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "algorithm-discovery",
@@ -505,7 +505,7 @@
       "sameAs": "https://arxiv.org/abs/2612.04951",
       "identifier": "https://doi.org/10.48550/arxiv.2612.04951",
       "publication": "arXiv",
-      "codeRepository": "https://github.com/Evaristesgun/Variatio"
+      "codeRepository": "https://github.com/tejasvi/super-logarithmic-gaps-non-commutative-rank-lean"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1219,8 +1219,7 @@
       "url": "https://arxiv.org/abs/2605.10598",
       "sameAs": "https://arxiv.org/abs/2605.10598",
       "identifier": "https://doi.org/10.48550/arxiv.2605.10598",
-      "publication": "arXiv",
-      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4math"
+      "publication": "arXiv"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1262,8 +1261,7 @@
       "url": "https://arxiv.org/abs/2610.01887",
       "sameAs": "https://arxiv.org/abs/2610.01887",
       "identifier": "https://doi.org/10.48550/arxiv.2610.01887",
-      "publication": "arXiv",
-      "codeRepository": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-"
+      "publication": "arXiv"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1560,7 +1558,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 8072
+        "userInteractionCount": 8074
       }
     },
     {
@@ -1574,7 +1572,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 15157
+        "userInteractionCount": 15160
       }
     },
     {
@@ -1588,7 +1586,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 7907
+        "userInteractionCount": 7910
       }
     },
     {
@@ -1602,7 +1600,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 5973
+        "userInteractionCount": 5974
       }
     },
     {
@@ -1616,7 +1614,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 2631
+        "userInteractionCount": 2632
       }
     },
     {
@@ -1672,7 +1670,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 416
+        "userInteractionCount": 417
       }
     },
     {
@@ -1686,7 +1684,7 @@
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 385
+        "userInteractionCount": 386
       }
     },
     {
@@ -1846,20 +1844,6 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-22",
-      "name": "YuzeHao2023/daily-arxiv-ai4math",
-      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4math",
-      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4math",
-      "applicationCategory": "Paper Implementations",
-      "description": "Represents candidate heuristics as modular code graphs so LLM variation operators edit targeted subcomponents instead of rewriting full programs.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 15
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-23",
       "name": "Antoniano1963/Agentic-AAD",
       "codeRepository": "https://github.com/Antoniano1963/Agentic-AAD",
       "url": "https://github.com/Antoniano1963/Agentic-AAD",
@@ -1873,7 +1857,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-24",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-23",
       "name": "zhichao-lu/llm-eps",
       "codeRepository": "https://github.com/zhichao-lu/llm-eps",
       "url": "https://github.com/zhichao-lu/llm-eps",
@@ -1887,7 +1871,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-25",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-24",
       "name": "fangchenli/ranking-evolved",
       "codeRepository": "https://github.com/fangchenli/ranking-evolved",
       "url": "https://github.com/fangchenli/ranking-evolved",
@@ -1901,7 +1885,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-26",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-25",
       "name": "algleaner/algleaner",
       "codeRepository": "https://github.com/algleaner/algleaner",
       "url": "https://github.com/algleaner/algleaner",
@@ -1915,7 +1899,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-27",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-26",
       "name": "MLI-lab/DistributedFunSearch",
       "codeRepository": "https://github.com/MLI-lab/DistributedFunSearch",
       "url": "https://github.com/MLI-lab/DistributedFunSearch",
@@ -1929,7 +1913,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-28",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-27",
       "name": "zzjchen/QUBE_code",
       "codeRepository": "https://github.com/zzjchen/QUBE_code",
       "url": "https://github.com/zzjchen/QUBE_code",
@@ -1943,7 +1927,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-29",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-28",
       "name": "Marontis/agentic-engineering",
       "codeRepository": "https://github.com/Marontis/agentic-engineering",
       "url": "https://github.com/Marontis/agentic-engineering",
@@ -1957,7 +1941,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-30",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-29",
       "name": "Qzs1335/MeLA",
       "codeRepository": "https://github.com/Qzs1335/MeLA",
       "url": "https://github.com/Qzs1335/MeLA",
@@ -1971,7 +1955,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-31",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-30",
       "name": "pengzy-cosmo/AgenticEvolve",
       "codeRepository": "https://github.com/pengzy-cosmo/AgenticEvolve",
       "url": "https://github.com/pengzy-cosmo/AgenticEvolve",
@@ -1985,7 +1969,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-32",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-31",
       "name": "SAIL-Research-Lab/RSI-Drift",
       "codeRepository": "https://github.com/SAIL-Research-Lab/RSI-Drift",
       "url": "https://github.com/SAIL-Research-Lab/RSI-Drift",
@@ -1999,7 +1983,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-33",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-32",
       "name": "AdvancedPhotonSource/CVEvolve",
       "codeRepository": "https://github.com/AdvancedPhotonSource/CVEvolve",
       "url": "https://github.com/AdvancedPhotonSource/CVEvolve",
@@ -2013,7 +1997,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-34",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-33",
       "name": "RayZhhh/atpo-aad",
       "codeRepository": "https://github.com/RayZhhh/atpo-aad",
       "url": "https://github.com/RayZhhh/atpo-aad",
@@ -2027,7 +2011,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-35",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-34",
       "name": "AIDAChip-Inc/Onus",
       "codeRepository": "https://github.com/AIDAChip-Inc/Onus",
       "url": "https://github.com/AIDAChip-Inc/Onus",
@@ -2041,7 +2025,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-36",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-35",
       "name": "cheikh025/Organon",
       "codeRepository": "https://github.com/cheikh025/Organon",
       "url": "https://github.com/cheikh025/Organon",
@@ -2055,21 +2039,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-37",
-      "name": "InsomaniacElf/sg-tamil-tts-resources-",
-      "codeRepository": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-",
-      "url": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-",
-      "applicationCategory": "Paper Implementations",
-      "description": "Applies agentic heuristic design to synthesize interpretable real-time resource assignment schedulers for heterogeneous computing clusters.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 1
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-38",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-36",
       "name": "liujin99/rsi-insights",
       "codeRepository": "https://github.com/liujin99/rsi-insights",
       "url": "https://github.com/liujin99/rsi-insights",
@@ -2083,7 +2053,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-39",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-37",
+      "name": "Minkow/Teacher-Aware-Evolution",
+      "codeRepository": "https://github.com/Minkow/Teacher-Aware-Evolution",
+      "url": "https://github.com/Minkow/Teacher-Aware-Evolution",
+      "applicationCategory": "Paper Implementations",
+      "description": "Distills intermediate guidance from learned optimization policies into LLM-driven evolutionary synthesis of executable heuristic programs.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-38",
       "name": "Mriya0306/ES-AHD",
       "codeRepository": "https://github.com/Mriya0306/ES-AHD",
       "url": "https://github.com/Mriya0306/ES-AHD",
@@ -2097,7 +2081,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-40",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-39",
       "name": "olliepro/LeanMMBound",
       "codeRepository": "https://github.com/olliepro/LeanMMBound",
       "url": "https://github.com/olliepro/LeanMMBound",
@@ -2111,21 +2095,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-41",
-      "name": "Evaristesgun/Variatio",
-      "codeRepository": "https://github.com/Evaristesgun/Variatio",
-      "url": "https://github.com/Evaristesgun/Variatio",
-      "applicationCategory": "Paper Implementations",
-      "description": "Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 0
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-42",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-40",
       "name": "hacklesequine-0a/spine",
       "codeRepository": "https://github.com/hacklesequine-0a/spine",
       "url": "https://github.com/hacklesequine-0a/spine",
@@ -2139,21 +2109,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-43",
-      "name": "Minkow/Teacher-Aware-Evolution",
-      "codeRepository": "https://github.com/Minkow/Teacher-Aware-Evolution",
-      "url": "https://github.com/Minkow/Teacher-Aware-Evolution",
-      "applicationCategory": "Paper Implementations",
-      "description": "Distills intermediate guidance from learned optimization policies into LLM-driven evolutionary synthesis of executable heuristic programs.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 0
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-44",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-41",
       "name": "ML-KULeuven/CP-reform",
       "codeRepository": "https://github.com/ML-KULeuven/CP-reform",
       "url": "https://github.com/ML-KULeuven/CP-reform",
@@ -2167,12 +2123,26 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-45",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-42",
       "name": "SonnyChecksIn/GoCheckYourself-Releases",
       "codeRepository": "https://github.com/SonnyChecksIn/GoCheckYourself-Releases",
       "url": "https://github.com/SonnyChecksIn/GoCheckYourself-Releases",
       "applicationCategory": "Paper Implementations",
       "description": "Evolves hybrid heuristics that invoke mathematical optimization solvers inside agentic search loops under strict runtime budgets.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-agentic-algorithm-discovery#repo-43",
+      "name": "tejasvi/super-logarithmic-gaps-non-commutative-rank-lean",
+      "codeRepository": "https://github.com/tejasvi/super-logarithmic-gaps-non-commutative-rank-lean",
+      "url": "https://github.com/tejasvi/super-logarithmic-gaps-non-commutative-rank-lean",
+      "applicationCategory": "Paper Implementations",
+      "description": "Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
