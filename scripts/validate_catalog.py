@@ -296,9 +296,13 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
         stats["repos_checked"] += 1
         code, body = http_get(f"https://api.github.com/repos/{slug}", gh_headers)
         if code == 200:
-            stats["repos_ok"] += 1
             try:
                 repo_obj = json.loads(body)
+                if repo_obj.get("private"):
+                    errors.append(f"GitHub repository '{slug}' is private and must not be referenced")
+                    time.sleep(delay)
+                    continue
+                stats["repos_ok"] += 1
                 full_name = (repo_obj.get("full_name") or "").strip()
                 if full_name and full_name.lower() != slug.lower():
                     warnings.append(f"GitHub repository '{slug}' redirected to canonical slug '{full_name}'")

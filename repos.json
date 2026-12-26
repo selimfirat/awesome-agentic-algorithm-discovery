@@ -2,62 +2,62 @@
   {
     "slug": "algorithmicsuperintelligence/openevolve",
     "url": "https://github.com/algorithmicsuperintelligence/openevolve",
-    "stars": 8074,
+    "stars": 8134,
     "stars_human": "8.1k",
     "category": "Open-Source Discovery Engines",
     "paper_key": "arxiv:2605.15221",
     "paper_name": "Harness Engineering",
     "paper_url": "https://arxiv.org/abs/2605.15221",
     "description": "Open-source implementation of AlphaEvolve for evolutionary code and algorithm discovery.",
-    "star_delta": 56
+    "star_delta": 116
   },
   {
     "slug": "SakanaAI/AI-Scientist",
     "url": "https://github.com/SakanaAI/AI-Scientist",
-    "stars": 15160,
+    "stars": 15182,
     "stars_human": "15.2k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2408.06292",
     "paper_name": "The AI Scientist",
     "paper_url": "https://arxiv.org/abs/2408.06292",
     "description": "Automates hypothesis generation, experiment coding, empirical execution, and manuscript review in an end-to-end LLM research loop.",
-    "star_delta": 35
+    "star_delta": 57
   },
   {
     "slug": "gepa-ai/gepa",
     "url": "https://github.com/gepa-ai/gepa",
-    "stars": 7910,
-    "stars_human": "7.9k",
+    "stars": 8009,
+    "stars_human": "8k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2507.19457",
     "paper_name": "GEPA",
     "paper_url": "https://arxiv.org/abs/2507.19457",
     "description": "Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines.",
-    "star_delta": 80
+    "star_delta": 179
   },
   {
     "slug": "SamuelSchmidgall/AgentLaboratory",
     "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
-    "stars": 5974,
+    "stars": 5981,
     "stars_human": "6k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2501.04227",
     "paper_name": "Agent Laboratory",
     "paper_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
     "description": "Coordinates specialized literature, experimentation, and report-writing LLM agents to execute iterative machine learning workflows.",
-    "star_delta": 8
+    "star_delta": 15
   },
   {
     "slug": "jennyzzt/dgm",
     "url": "https://github.com/jennyzzt/dgm",
-    "stars": 2632,
+    "stars": 2645,
     "stars_human": "2.6k",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2505.22954",
     "paper_name": "DGM",
     "paper_url": "https://arxiv.org/abs/2505.22954",
     "description": "Official implementation of the Darwin Godel Machine for open-ended self-improving coding agents.",
-    "star_delta": 13
+    "star_delta": 26
   },
   {
     "slug": "ShengranHu/ADAS",
@@ -86,14 +86,14 @@
   {
     "slug": "Optima-CityU/LLM4AD",
     "url": "https://github.com/Optima-CityU/LLM4AD",
-    "stars": 815,
-    "stars_human": "815",
+    "stars": 818,
+    "stars_human": "818",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2409.16867",
     "paper_name": "MEoH",
     "paper_url": "https://doi.org/10.1609/aaai.v39i25.34922",
     "description": "Extends evolutionary heuristic search with dominance-dissimilarity selection to discover Pareto-optimal heuristics across accuracy and runtime.",
-    "star_delta": 0
+    "star_delta": 3
   },
   {
     "slug": "FeiLiu36/LLM4AlgorithmDesign",
@@ -158,26 +158,38 @@
   {
     "slug": "liugangcode/deepevolve",
     "url": "https://github.com/liugangcode/deepevolve",
-    "stars": 147,
-    "stars_human": "147",
+    "stars": 148,
+    "stars_human": "148",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2510.06056",
     "paper_name": "AlphaEvolve + Deep Research",
     "paper_url": "https://arxiv.org/abs/2510.06056",
     "description": "Augments evolutionary coding agents with targeted literature retrieval to seed and guide scientific algorithm discovery.",
-    "star_delta": 0
+    "star_delta": 1
   },
   {
     "slug": "XAI-liacs/LLaMEA",
     "url": "https://github.com/XAI-liacs/LLaMEA",
-    "stars": 139,
-    "stars_human": "139",
+    "stars": 140,
+    "stars_human": "140",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2405.20132",
     "paper_name": "LLaMEA",
     "paper_url": "https://doi.org/10.1109/tevc.2024.3497793",
     "description": "Official implementation of LLaMEA for automatically generating black-box optimization metaheuristics.",
-    "star_delta": 1
+    "star_delta": 2
+  },
+  {
+    "slug": "Qile-J/SwarmEvolve",
+    "url": "https://github.com/Qile-J/SwarmEvolve",
+    "stars": 109,
+    "stars_human": "109",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2611.08483",
+    "paper_name": "SwarmEvolve",
+    "paper_url": "https://arxiv.org/abs/2611.08483",
+    "description": "Coordinates latent agent swarms to parallelize hypothesis generation and solution recombination in LLM-guided evolutionary discovery.",
+    "star_delta": 0
   },
   {
     "slug": "zz1358m/MCTS-AHD-master",
@@ -189,18 +201,6 @@
     "paper_name": "MCTS-AHD",
     "paper_url": "https://arxiv.org/abs/2501.08603",
     "description": "Replaces population-only selection with Monte Carlo Tree Search to preserve and explore diverse heuristic lineages.",
-    "star_delta": 0
-  },
-  {
-    "slug": "Qile-J/SwarmEvolve",
-    "url": "https://github.com/Qile-J/SwarmEvolve",
-    "stars": 73,
-    "stars_human": "73",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2611.08483",
-    "paper_name": "SwarmEvolve",
-    "paper_url": "https://arxiv.org/abs/2611.08483",
-    "description": "Coordinates latent agent swarms to parallelize hypothesis generation and solution recombination in LLM-guided evolutionary discovery.",
     "star_delta": 0
   },
   {
@@ -324,18 +324,6 @@
     "star_delta": 0
   },
   {
-    "slug": "Marontis/agentic-engineering",
-    "url": "https://github.com/Marontis/agentic-engineering",
-    "stars": 4,
-    "stars_human": "4",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2612.11856",
-    "paper_name": "Constitutional Multi-Order RSI",
-    "paper_url": "https://arxiv.org/abs/2612.11856",
-    "description": "Enforces anytime-valid statistical gating and sandboxed meta-optimization boundaries on multi-generation self-modifying agent architectures.",
-    "star_delta": 0
-  },
-  {
     "slug": "Qzs1335/MeLA",
     "url": "https://github.com/Qzs1335/MeLA",
     "stars": 4,
@@ -348,6 +336,18 @@
     "star_delta": 0
   },
   {
+    "slug": "SAIL-Research-Lab/RSI-Drift",
+    "url": "https://github.com/SAIL-Research-Lab/RSI-Drift",
+    "stars": 4,
+    "stars_human": "4",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2612.21771",
+    "paper_name": "RSI-Drift",
+    "paper_url": "https://arxiv.org/abs/2612.21771",
+    "description": "Evaluates whether recursively self-improving LLM agents maintain beneficial adaptation or drift off-objective under non-stationary environments.",
+    "star_delta": 0
+  },
+  {
     "slug": "pengzy-cosmo/AgenticEvolve",
     "url": "https://github.com/pengzy-cosmo/AgenticEvolve",
     "stars": 3,
@@ -357,18 +357,6 @@
     "paper_name": "AgenticEvolve",
     "paper_url": "https://arxiv.org/abs/2610.31326",
     "description": "Augments evolutionary program search with persistent coding agents that maintain memory, design diagnostic experiments, and execute iterative code refinements.",
-    "star_delta": 0
-  },
-  {
-    "slug": "SAIL-Research-Lab/RSI-Drift",
-    "url": "https://github.com/SAIL-Research-Lab/RSI-Drift",
-    "stars": 3,
-    "stars_human": "3",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2612.21771",
-    "paper_name": "RSI-Drift",
-    "paper_url": "https://arxiv.org/abs/2612.21771",
-    "description": "Evaluates whether recursively self-improving LLM agents maintain beneficial adaptation or drift off-objective under non-stationary environments.",
     "star_delta": 0
   },
   {
@@ -468,6 +456,18 @@
     "star_delta": 0
   },
   {
+    "slug": "cosmodesi/desi-cutsky-mock",
+    "url": "https://github.com/cosmodesi/desi-cutsky-mock",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2612.36655",
+    "paper_name": "MadEvolve",
+    "paper_url": "https://arxiv.org/abs/2612.36655",
+    "description": "Applies LLM-guided evolutionary program search to discover TWIST, an interpretable baryon acoustic oscillation reconstruction algorithm that tightens cosmological constraints on DESI DR1.",
+    "star_delta": 0
+  },
+  {
     "slug": "hacklesequine-0a/spine",
     "url": "https://github.com/hacklesequine-0a/spine",
     "stars": 0,
@@ -513,6 +513,30 @@
     "paper_name": "Economics of Program Search",
     "paper_url": "https://arxiv.org/abs/2612.04951",
     "description": "Benchmarks how model choice, parent-selection search methods, and compute budgets trade off across LLM-driven evolutionary program search tasks.",
+    "star_delta": 0
+  },
+  {
+    "slug": "xu-0502/MCTS-EPPL",
+    "url": "https://github.com/xu-0502/MCTS-EPPL",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2612.37335",
+    "paper_name": "MCTS-EPPL",
+    "paper_url": "https://arxiv.org/abs/2612.37335",
+    "description": "Computes ancestor evolutionary potential scores from MCTS descendants to generate preference pairs for iterative DPO fine-tuning of a local LLM in automatic heuristic design.",
+    "star_delta": 0
+  },
+  {
+    "slug": "xuanruihuang/proper-benchmark-rewards",
+    "url": "https://github.com/xuanruihuang/proper-benchmark-rewards",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2612.35195",
+    "paper_name": "Proper Evaluators",
+    "paper_url": "https://arxiv.org/abs/2612.35195",
+    "description": "Shows how LLM-guided program search exploits improper scientific benchmark metrics as rewards and introduces four pre-search checks to verify that a score is optimized at the truth.",
     "star_delta": 0
   }
 ]

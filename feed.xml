@@ -5,14 +5,59 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-agentic-algorithm-discovery/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-agentic-algorithm-discovery" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery/feed.xml</id>
-  <updated>2026-12-21T05:31:15Z</updated>
+  <updated>2026-12-26T20:29:40Z</updated>
+  <entry>
+    <title>Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards</title>
+    <link href="https://arxiv.org/abs/2612.35195" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2612.35195</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Self-Improving Agent Architectures &amp; Surveys"/>
+    <summary>Shows how LLM-guided program search exploits improper scientific benchmark metrics as rewards and introduces four pre-search checks to verify that a score is optimized at the truth. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/xuanruihuang/proper-benchmark-rewards</summary>
+    <author><name>Xuanrui Huang</name></author>
+  </entry>
+  <entry>
+    <title>MadEvolve: LLM-Optimized BAO Reconstruction and Cosmological Constraints from DESI DR1</title>
+    <link href="https://arxiv.org/abs/2612.36655" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2612.36655</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Evolutionary Program Search &amp; Coding Agents"/>
+    <summary>Applies LLM-guided evolutionary program search to discover TWIST, an interpretable baryon acoustic oscillation reconstruction algorithm that tightens cosmological constraints on DESI DR1. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/cosmodesi/desi-cutsky-mock</summary>
+    <author><name>Shihui Zang, Adrian E. Bayer, Moritz Münchmeyer</name></author>
+  </entry>
+  <entry>
+    <title>Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery</title>
+    <link href="https://arxiv.org/abs/2612.36306" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2612.36306</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Self-Improving Agent Architectures &amp; Surveys"/>
+    <summary>Evaluates 15 algorithmic and engineering tasks to show that sustained auxiliary diagnostic feedback can narrow exploration and lower best-found scores in agentic algorithm discovery. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Shuhan Zhang, Yiyang Lu, Lu Wang, Shuang Li, Chaoyun Zhang et al.</name></author>
+  </entry>
+  <entry>
+    <title>EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder</title>
+    <link href="https://arxiv.org/abs/2612.32951" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2612.32951</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="Evolutionary Program Search &amp; Coding Agents"/>
+    <summary>Uses behavior-based MAP-Elites and partition fingerprinting on OpenEvolve to evolve a 1,186-line C++ hypergraph partitioner that outperforms KaHyPar and hMETIS on ISPD98 and Titan23. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Yugao Zhu, Zhicheng Guo, Shaobo Wang, Wenkai Li, Jing Wang et al.</name></author>
+  </entry>
+  <entry>
+    <title>Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design</title>
+    <link href="https://arxiv.org/abs/2612.37335" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2612.37335</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
+    <summary>Computes ancestor evolutionary potential scores from MCTS descendants to generate preference pairs for iterative DPO fine-tuning of a local LLM in automatic heuristic design. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/xu-0502/MCTS-EPPL</summary>
+    <author><name>Jiawei Xu, Zhuo-Yong Huang, Feng-Feng Wei, Wei-Neng Chen</name></author>
+  </entry>
   <entry>
     <title>In-the-Loop Hyper-Parameter Optimization for LLM-Based Automated Design of Heuristics</title>
     <link href="https://doi.org/10.1145/3731567" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2410.16309</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Integrates in-the-loop hyper-parameter optimization into LLaMEA so LLMs focus on structural algorithm innovation rather than numerical parameter tuning. Venue: ACM Transactions on Evolutionary Learning and Optimization (2026) | Citations: 74</summary>
+    <summary>Integrates in-the-loop hyper-parameter optimization into LLaMEA so LLMs focus on structural algorithm innovation rather than numerical parameter tuning. Venue: ACM Transactions on Evolutionary Learning and Optimization (2026) | Citations: 76</summary>
     <author><name>Bas van Stein, Diederick Vermetten, Thomas H.W. Bäck</name></author>
   </entry>
   <entry>
@@ -30,17 +75,8 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2605.15221</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Analyzes how evaluation harnesses, feedback loops, and execution sandboxes shape discovery success for LLM coding agents beyond raw model capability. Venue: arXiv (2026) | Citations: 14 | Code: https://github.com/algorithmicsuperintelligence/openevolve</summary>
+    <summary>Analyzes how evaluation harnesses, feedback loops, and execution sandboxes shape discovery success for LLM coding agents beyond raw model capability. Venue: arXiv (2026) | Citations: 17 | Code: https://github.com/algorithmicsuperintelligence/openevolve</summary>
     <author><name>Yoichi Ishibashi, Taro Yano, Masafumi Oyamada</name></author>
-  </entry>
-  <entry>
-    <title>Behaviour Space Analysis of LLM-Driven Meta-Heuristic Discovery</title>
-    <link href="https://doi.org/10.1007/978-3-032-15635-8_23" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2507.03605</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Maps the behavioral diversity of metaheuristic optimization algorithms generated by LLM-driven evolutionary frameworks across black-box benchmarks. Venue: Communications in computer and information science (2026) | Citations: 13 | Code: https://github.com/XAI-liacs/LLaMEA</summary>
-    <author><name>Bas van Stein, Haoran Yin, Anna V. Kononova, Thomas H.W. Bäck, Gabriela Ochoa</name></author>
   </entry>
   <entry>
     <title>LLM-Guided Search for Deletion-Correcting Codes</title>
@@ -48,8 +84,35 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2504.00613</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Adapts FunSearch evolutionary program search to discover priority functions that construct improved deletion-correcting codes. Venue: Transactions on machine learning research (2026) | Citations: 12 | Code: https://github.com/MLI-lab/DistributedFunSearch</summary>
+    <summary>Adapts FunSearch evolutionary program search to discover priority functions that construct improved deletion-correcting codes. Venue: Transactions on machine learning research (2026) | Citations: 13 | Code: https://github.com/MLI-lab/DistributedFunSearch</summary>
     <author><name>Franziska Weindel, Reinhard Heckel</name></author>
+  </entry>
+  <entry>
+    <title>Behaviour Space Analysis of LLM-Driven Meta-Heuristic Discovery</title>
+    <link href="https://doi.org/10.1007/978-3-032-15635-8_23" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2507.03605</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
+    <summary>Maps the behavioral diversity of metaheuristic optimization algorithms generated by LLM-driven evolutionary frameworks across black-box benchmarks. Venue: Communications in Computer and Information Science (2026) | Citations: 13 | Code: https://github.com/XAI-liacs/LLaMEA</summary>
+    <author><name>Bas van Stein, Haoran Yin, Anna V. Kononova, Thomas H.W. Bäck, Gabriela Ochoa</name></author>
+  </entry>
+  <entry>
+    <title>Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World</title>
+    <link href="https://arxiv.org/abs/2610.36618" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2610.36618</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Evolutionary Program Search &amp; Coding Agents"/>
+    <summary>Builds an experience world model to guide LLM-based iterative program generation and evaluation for combinatorial optimization algorithm discovery. Venue: arXiv (2026) | Citations: 9</summary>
+    <author><name>Kuan Xu, Jianming Wang, Ni Zhang, Yaoxin Wu, Yong Wang et al.</name></author>
+  </entry>
+  <entry>
+    <title>Rethinking Code Similarity for Automated Algorithm Design with LLMs</title>
+    <link href="https://arxiv.org/abs/2603.02787" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2603.02787</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Evolutionary Program Search &amp; Coding Agents"/>
+    <summary>Examines structural and behavioral code similarity metrics used to preserve diversity during LLM-based automated algorithm design. Venue: International Conference on Learning Representations (2026) | Citations: 7 | Code: https://github.com/RayZhhh/behavesim</summary>
+    <author><name>Rui Zhang, Zhichao Lu</name></author>
   </entry>
   <entry>
     <title>MeLA: A metacognitive LLM-driven architecture for automatic heuristic design</title>
@@ -61,22 +124,13 @@
     <author><name>Zishang Qiu, Xinan Chen, Long Chen, Wenjie Yi, Ruibin Bai</name></author>
   </entry>
   <entry>
-    <title>Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World</title>
-    <link href="https://arxiv.org/abs/2610.36618" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2610.36618</id>
+    <title>RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience</title>
+    <link href="https://arxiv.org/abs/2607.11358" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2607.11358</id>
     <updated>2026-12-19T00:00:00Z</updated>
-    <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Builds an experience world model to guide LLM-based iterative program generation and evaluation for combinatorial optimization algorithm discovery. Venue: arXiv (2026) | Citations: 7</summary>
-    <author><name>Kuan Xu, Jianming Wang, Ni Zhang, Yaoxin Wu, Yong Wang et al.</name></author>
-  </entry>
-  <entry>
-    <title>Rethinking Code Similarity for Automated Algorithm Design with LLMs</title>
-    <link href="https://arxiv.org/abs/2603.02787" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2603.02787</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Examines structural and behavioral code similarity metrics used to preserve diversity during LLM-based automated algorithm design. Venue: International Conference on Learning Representations (2026) | Citations: 6 | Code: https://github.com/RayZhhh/behavesim</summary>
-    <author><name>Rui Zhang, Zhichao Lu</name></author>
+    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
+    <summary>Combines planning-guided variation with bidirectional positive and negative search experience to evolve combinatorial optimization heuristics. Venue: International Conference on Machine Learning (2026) | Citations: 6</summary>
+    <author><name>Yang Wu, Junran Pan, Yifan Zhang, Ning Xu, Fanshuo Zeng et al.</name></author>
   </entry>
   <entry>
     <title>RankEvolve: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution</title>
@@ -86,15 +140,6 @@
     <category term="Evolutionary Program Search &amp; Coding Agents"/>
     <summary>Applies LLM-driven evolutionary program search to discover novel first-stage lexical retrieval ranking formulas outperforming BM25 and query likelihood baselines. Venue: International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR) (2026) | Citations: 6 | Code: https://github.com/fangchenli/ranking-evolved</summary>
     <author><name>Jinming Nian, Fangchen Li, Dae Hoon Park, Yi Fang</name></author>
-  </entry>
-  <entry>
-    <title>RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience</title>
-    <link href="https://arxiv.org/abs/2607.11358" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2607.11358</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Combines planning-guided variation with bidirectional positive and negative search experience to evolve combinatorial optimization heuristics. Venue: International Conference on Machine Learning (2026) | Citations: 5</summary>
-    <author><name>Yang Wu, Junran Pan, Yifan Zhang, Ning Xu, Fanshuo Zeng et al.</name></author>
   </entry>
   <entry>
     <title>CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery</title>
@@ -158,6 +203,15 @@
     <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
     <summary>Uses multi-directional guidance during evolutionary search to maintain population diversity and escape local optima in automatic heuristic design. Venue: arXiv (2026) | Citations: 3</summary>
     <author><name>Jianghan Zhu, Jianan Zhou, Fei Liu, Ni Zhang, Yaoxin Wu et al.</name></author>
+  </entry>
+  <entry>
+    <title>Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs</title>
+    <link href="https://arxiv.org/abs/2611.39893" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2611.39893</id>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="Evolutionary Program Search &amp; Coding Agents"/>
+    <summary>Integrates tree-structured candidate sampling into reinforcement learning post-training for LLM-based automated algorithm design. Venue: arXiv (2026) | Citations: 2 | Code: https://github.com/RayZhhh/atpo-aad</summary>
+    <author><name>Rui Zhang, Ping Guo, Liyong Lin, Zhichao Lu, Qingfu Zhang</name></author>
   </entry>
   <entry>
     <title>Teacher-Aware Evolution of Heuristic Programs from Learned Optimization Policies</title>
@@ -259,15 +313,6 @@
     <author><name>Chuyang Xiang, Yichen Wei, Jiale Ma, Handing Wang, Junchi Yan</name></author>
   </entry>
   <entry>
-    <title>Tree Sampling for Reinforcement Learning in Automated Algorithm Design with LLMs</title>
-    <link href="https://arxiv.org/abs/2611.39893" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2611.39893</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Integrates tree-structured candidate sampling into reinforcement learning post-training for LLM-based automated algorithm design. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/RayZhhh/atpo-aad</summary>
-    <author><name>Rui Zhang, Ping Guo, Liyong Lin, Zhichao Lu, Qingfu Zhang</name></author>
-  </entry>
-  <entry>
     <title>TRACE: Tackling Real-World Resource Assignment Problems via Agentic Heuristic Design</title>
     <link href="https://arxiv.org/abs/2610.01887" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2610.01887</id>
@@ -309,7 +354,7 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2611.39123</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="Self-Improving Agent Architectures &amp; Surveys"/>
-    <summary>Incorporates causality-driven exploration into recursively self-improving LLM agents to avoid reward-hacking and spurious self-modifications. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/Marontis/agentic-engineering</summary>
+    <summary>Incorporates causality-driven exploration into recursively self-improving LLM agents to avoid reward-hacking and spurious self-modifications. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/liujin99/rsi-insights</summary>
     <author><name>Langzhou He, Qitian Wu, Junhua Liu, Linjie Xu, Philip S. Yu et al.</name></author>
   </entry>
   <entry>
@@ -354,7 +399,7 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2612.11856</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="Self-Improving Agent Architectures &amp; Surveys"/>
-    <summary>Enforces anytime-valid statistical gating and sandboxed meta-optimization boundaries on multi-generation self-modifying agent architectures. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/Marontis/agentic-engineering</summary>
+    <summary>Enforces anytime-valid statistical gating and sandboxed meta-optimization boundaries on multi-generation self-modifying agent architectures. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/liujin99/rsi-insights</summary>
     <author><name>Yu Geunbin, Inho Choi</name></author>
   </entry>
   <entry>
@@ -390,7 +435,7 @@
     <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#doi:10.52202/085713-5177</id>
     <updated>2026-12-19T00:00:00Z</updated>
     <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Introduces niching-enhanced population partitioning for LLM-guided evolutionary search to preserve behavioral diversity during automated algorithm discovery. Venue: Advances in Neural Information Processing Systems (2025) | Citations: 27</summary>
+    <summary>Introduces niching-enhanced population partitioning for LLM-guided evolutionary search to preserve behavioral diversity during automated algorithm discovery. Venue: Advances in Neural Information Processing Systems (2025) | Citations: 29</summary>
     <author><name>Qinglong Hu, Qingfu Zhang</name></author>
   </entry>
   <entry>
@@ -410,50 +455,5 @@
     <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
     <summary>Guides Monte Carlo tree search over candidate heuristic programs using structured cognitive feedback during iterative LLM evolution. Venue: arXiv (2025) | Citations: 2</summary>
     <author><name>Hui Wang, Yang Liu, Xiaoyu Zhang, Chaoxu Mu</name></author>
-  </entry>
-  <entry>
-    <title>QUBE: Enhancing Automatic Heuristic Design via Quality-Uncertainty Balanced Evolution</title>
-    <link href="https://arxiv.org/abs/2412.20694" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2412.20694</id>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Balances heuristic solution quality against performance uncertainty during evolutionary selection to improve robustness in LLM-driven heuristic design. Venue: arXiv (2024) | Citations: 12 | Code: https://github.com/zzjchen/QUBE_code</summary>
-    <author><name>Zijie Chen, Zhanchao Zhou, Yu Dong Lu, Renjun Xu, Lili Pan et al.</name></author>
-  </entry>
-  <entry>
-    <title>GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning</title>
-    <link href="https://arxiv.org/abs/2507.19457" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2507.19457</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Uses natural-language reflection over execution traces to evolve compound AI system prompts with fewer rollouts than RL baselines. Venue: International Conference on Learning Representations (2026) | Citations: 981 | Code: https://github.com/gepa-ai/gepa</summary>
-    <author><name>Lakshya A Agrawal, Tan, Shangyin, Dilara Soylu, Noah Ziems, Rishi Khare et al.</name></author>
-  </entry>
-  <entry>
-    <title>Mathematical discovery and exploration can be done at scale</title>
-    <link href="https://doi.org/10.1073/pnas.2536158123" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2511.02864</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Evolutionary Program Search &amp; Coding Agents"/>
-    <summary>Applies evolutionary LLM program search at scale to discover improved mathematical constructions and bounds across 67 open problems. Venue: Proceedings of the National Academy of Sciences (2026) | Citations: 260 | Code: https://github.com/google-deepmind/alphaevolve_repository_of_problems</summary>
-    <author><name>Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao, Adam Zsolt Wagner</name></author>
-  </entry>
-  <entry>
-    <title>A Systematic Survey on Large Language Models for Algorithm Design</title>
-    <link href="https://doi.org/10.1145/3787585" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2410.14716</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="Self-Improving Agent Architectures &amp; Surveys"/>
-    <summary>Reviews LLM-assisted heuristic design, evolutionary program search, and automated algorithm synthesis across optimization domains. Venue: ACM Computing Surveys (2026) | Citations: 193 | Code: https://github.com/FeiLiu36/LLM4AlgorithmDesign</summary>
-    <author><name>Fei Liu, Yiming Yao, Ping Guo, Zhiyuan Yang, Xi Victoria Lin et al.</name></author>
-  </entry>
-  <entry>
-    <title>CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design</title>
-    <link href="https://arxiv.org/abs/2505.12285" rel="alternate"/>
-    <id>https://github.com/selimfirat/awesome-agentic-algorithm-discovery#arxiv:2505.12285</id>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <category term="LLM-Driven Heuristic &amp; Metaheuristic Design"/>
-    <summary>Co-evolves candidate heuristic programs alongside reinforcement-tuned language model weights to improve automated heuristic generation. Venue: International Conference on Learning Representations (2026) | Citations: 56 | Code: https://github.com/whxru/CALM</summary>
-    <author><name>Huang, Ziyao, Weiwei Wu, Kui Wu, Wang, Jianping, Wei‐Bin Lee</name></author>
   </entry>
 </feed>
